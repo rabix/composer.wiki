@@ -1,7 +1,5 @@
-# Introduction to Rabix and Rabix Composer
-
-## Navigate this page:
-1. [About Rabix](#About-Rabix)
+## On this page:
+1. [About Rabix](#introduction-to-rabix-and-rabix-composer_about-rabix)
 1. [About CWL](#About-CWL)
 1. [About tools, workflows and apps](#About-tools-workflows-and-apps)
 1. [About Rabix Composer](#About-Rabix-Composer)
