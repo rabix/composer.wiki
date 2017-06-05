@@ -77,6 +77,8 @@ If you are creating new tools or workflows, we recommend that you use CWL V1.0 i
  
 Read more about the [differences between CWL sbg:draft-2 and CWL v1.0](#CWL sbg:draft-2 and CWL v1.0 differences)
 
+
+
 ## CWL sbg:draft-2 and CWL v1.0 differences
 
 Coming shortly.
