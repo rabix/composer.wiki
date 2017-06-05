@@ -54,15 +54,15 @@ The Seven Bridges Platform brings the power, efficiency and security of cloud in
  
 ## About the CGC
 
-The [Cancer Genomics Cloud (CGC)](# http://www.cancergenomicscloud.org/) offers similar functionality to the Seven Bridges Platform, but for academic users. It is funded by the National Cancer Institute, and includes The Cancer Genomics Atlas (TGCA) data. 
+The [Cancer Genomics Cloud (CGC)](http://www.cancergenomicscloud.org/) offers similar functionality to the Seven Bridges Platform, but for academic users. It is funded by the National Cancer Institute, and includes The Cancer Genomics Atlas (TGCA) data. 
  
 If you do not have a platform account, you can sign up for a free CGC account with a small amount of computational credit. You can connect your CGC account to Rabix Composer and use that to explore the platform integration features. 
  
-Note that CGC accounts are intended for academic users. If you like what you see, and want to continue using the functionality on the CGC platform for ongoing commercial purposes, you can [contact Seven Bridges Genomics](#https://www.sevenbridges.com/contact/) and discuss a paid-for account on the Seven Bridges platform.
+Note that CGC accounts are intended for academic users. If you like what you see, and want to continue using the functionality on the CGC platform for ongoing commercial purposes, you can [contact Seven Bridges Genomics](https://www.sevenbridges.com/contact/) and discuss a paid-for account on the Seven Bridges platform.
  
 ## About Cavatica
 
-[Cavatica](# http://www.cavatica.org/) also offers similar functionality to the Seven Bridges Platform, but is focussed on data analysis of pediatric cancers and rare diseases. It is accessible by licensed users only.
+[Cavatica](http://www.cavatica.org/) also offers similar functionality to the Seven Bridges Platform, but is focussed on data analysis of pediatric cancers and rare diseases. It is accessible by licensed users only.
 
 ## About CWL formats and versions
 
