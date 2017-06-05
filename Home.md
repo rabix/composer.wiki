@@ -14,7 +14,7 @@ Rabix Composer allows you to mix CWL 1.0 and CWL sbg:draft-2 components in the s
 
 CWL is a specification for describing analysis tools and workflows in a way that makes them portable and scalable across a variety of software and hardware environments, from workstations to cluster, cloud, and high performance computing environments. CWL is designed to meet the needs of data-intensive science, such as bioinformatics, medical imaging, astronomy, physics, and chemistry.
  
-CWL is developed by an informal, multi-vendor working group consisting of organizations and individuals aiming to enable scientists to share data analysis workflows. The [CWL project is on GitHub](https://github.com/common-workflow-language/common-workflow-language) and builds on technologies such as [JSON-LD](http://json-ld.org/) for data modeling and [Docker](http://docker.com/)  for portable runtime environments. You can read more about CWL [here](http://www.commonwl.org/). 
+CWL is developed by an informal, multi-vendor working group consisting of organizations and individuals aiming to enable scientists to share data analysis workflows. The [CWL project is on GitHub](https://github.com/common-workflow-language/common-workflow-language) and builds on technologies such as [JSON-LD](http://json-ld.org/) for data modeling and [Docker](http://docker.com/) for portable runtime environments. You can read more about CWL [here](http://www.commonwl.org/). 
 
 ## About tools, workflows and apps
 
@@ -28,7 +28,7 @@ Collectively, tools and workflows are often referred to as apps.
 
 Rabix Composer is the tool and workflow editor for Rabix. It allows you to browse and edit tools and workflows using a GUI graph view or the CWL code view. 
  
-Rabix Composer runs as an application on your local machine. You can use Rabix Composer to create and edit CWL tools and workflows (apps) locally and also to access and edit apps from the supported cloud platforms (the [Seven Bridges Platform](# About the Seven Bridges Platform), the [Cancer Genomics Cloud (CGC)](# About the CGC) and [Cavatica](# About Cavatica)). 
+Rabix Composer runs as an application on your local machine. You can use Rabix Composer to create and edit CWL tools and workflows (apps) locally and also to access and edit apps from the supported cloud platforms (the [Seven Bridges Platform](#About-the-Seven-Bridges-Platform), the [Cancer Genomics Cloud (CGC)](#About-the-CGC) and [Cavatica](#About-Cavatica)). 
  
 Local apps can be uploaded to any of these platforms and executed there as usual, but they can also be executed and tested locally using the [Rabix Executor](https://github.com/rabix/bunny) or another suitable CWL executor, for example, [CWL Tool](https://github.com/common-workflow-language/cwltool/tree/master/cwltool). When you are developing and testing an app, this is a major advantage, as it is more efficient, and saves platform time and execution costs. Because you are working locally, you can store your apps safely in your source control system while you are developing them, then upload them to your platform when they are completed.
  
@@ -46,6 +46,7 @@ develop and test new tools and workflows locally, efficiently and without comput
 Rabix Executor allows you to execute CWL apps locally from the command line. You can use Rabix Executor to test apps locally you have developed using Rabix Composer. 
  
 You can find more information about Rabix executor [here](https://github.com/rabix/bunny).
+
 ## About the Seven Bridges Platform
 
 The [Seven Bridges Platform](https://www.sevenbridges.com/platform/) is a cloud-based environment for analyzing genomics data. It provides cloud-based access to public genomics reference files and datasets, and to public tools and workflows. You can also add your own data, tools and workflows and use them to build new workflows in combination with the publicly available tools and data.
