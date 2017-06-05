@@ -75,9 +75,7 @@ The Rabix Composer workflow editor and tool editor allow you to create either CW
 
 If you are creating new tools or workflows, we recommend that you use CWL V1.0 if possible, as this is the current standard and your tools and workflows will execute reliably on all platforms.
  
-Read more about the [differences between CWL sbg:draft-2 and CWL v1.0](#CWL sbg:draft-2 and CWL v1.0 differences)
-
-
+Read more about the [differences between CWL sbg:draft-2 and CWL v1.0](##cwl-sbgdraft-2-and-cwl-v10-differences)
 
 ## CWL sbg:draft-2 and CWL v1.0 differences
 
