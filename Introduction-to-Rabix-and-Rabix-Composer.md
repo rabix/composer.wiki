@@ -22,13 +22,13 @@ The Rabix suite supports both the older CWL version sbg:draft-2 (which includes 
 
 Rabix Composer allows you to mix CWL 1.0 and CWL sbg:draft-2 components in the same workflow. Rabix Executor can execute these mixed workflows, but note that many other CWL executors don’t currently support mixed workflows.
 
-## About CWL
+### About CWL
 
 CWL is a specification for describing analysis tools and workflows in a way that makes them portable and scalable across a variety of software and hardware environments, from workstations to cluster, cloud, and high performance computing environments. CWL is designed to meet the needs of data-intensive science, such as bioinformatics, medical imaging, astronomy, physics, and chemistry.
 
 CWL is developed by an informal, multi-vendor working group consisting of organizations and individuals aiming to enable scientists to share data analysis workflows. The [CWL project is on GitHub](https://github.com/common-workflow-language/common-workflow-language) and builds on technologies such as [JSON-LD](http://json-ld.org/) for data modeling and [Docker](http://docker.com/) for portable runtime environments. You can read more about CWL [here](http://www.commonwl.org/).
 
-## About tools, workflows and apps
+### About tools, workflows and apps
 
 A tool is a CWL description of an individual command line utility, and its options, inputs and outputs. The CWL specification allows tools to be described in a standard and portable way.
 
@@ -36,7 +36,7 @@ Tools can be executed in isolation, or built into workflows, which are chains of
 
 Collectively, tools and workflows are often referred to as apps.
 
-## About Rabix Composer
+### About Rabix Composer
 
 Rabix Composer is the tool and workflow editor for Rabix. It allows you to browse and edit tools and workflows using a GUI graph view or the CWL code view.
 
@@ -53,19 +53,19 @@ access public tools and workflows from the platform
 access, edit and run tools and workflows from your platform projects
 develop and test new tools and workflows locally, efficiently and without computation charges, then upload them to the platform to use in your platform projects when they are ready.
 
-## About Rabix Executor
+### About Rabix Executor
 
 Rabix Executor allows you to execute CWL apps locally from the command line. You can use Rabix Executor to test apps locally you have developed using Rabix Composer.
 
 You can find more information about Rabix executor [here](https://github.com/rabix/bunny).
 
-## About the Seven Bridges Platform
+### About the Seven Bridges Platform
 
 The [Seven Bridges Platform](https://www.sevenbridges.com/platform/) is a cloud-based environment for analyzing genomics data. It provides cloud-based access to public genomics reference files and datasets, and to public tools and workflows. You can also add your own data, tools and workflows and use them to build new workflows in combination with the publicly available tools and data.
 
 The Seven Bridges Platform brings the power, efficiency and security of cloud infrastructure to your bioinformatics analyses. You can share your tools, data and results with your colleagues, and analyses are repeatable and reproducible.
 
-## About the CGC
+### About the CGC
 
 The [Cancer Genomics Cloud (CGC)](http://www.cancergenomicscloud.org/) offers similar functionality to the Seven Bridges Platform, but for academic users. It is funded by the National Cancer Institute, and includes The Cancer Genomics Atlas (TGCA) data.
 
@@ -73,11 +73,11 @@ If you do not have a platform account, you can sign up for a free CGC account wi
 
 Note that CGC accounts are intended for academic users. If you like what you see, and want to continue using the functionality on the CGC platform for ongoing commercial purposes, you can [contact Seven Bridges Genomics](https://www.sevenbridges.com/contact/) and discuss a paid-for account on the Seven Bridges platform.
 
-## About Cavatica
+### About Cavatica
 
 [Cavatica](http://www.cavatica.org/) also offers similar functionality to the Seven Bridges Platform, but is focussed on data analysis of pediatric cancers and rare diseases. It is accessible by licensed users only.
 
-## About CWL formats and versions
+### About CWL formats and versions
 
 The Rabix Composer workflow editor and tool editor allow you to create either CWL v1.0 or CWL sbg:draft-2, in either JSON or YAML format. When choosing the CWL version and format, you should be aware that:
 * YAML is generally easier to view and edit if you want to work at the code level.
@@ -90,6 +90,6 @@ If you are creating new tools or workflows, we recommend that you use CWL V1.0 i
 
 Read more about the [differences between CWL sbg:draft-2 and CWL v1.0](##cwl-sbgdraft-2-and-cwl-v10-differences)
 
-## CWL sbg:draft-2 and CWL v1.0 differences
+### CWL sbg:draft-2 and CWL v1.0 differences
 
 Coming shortly.
