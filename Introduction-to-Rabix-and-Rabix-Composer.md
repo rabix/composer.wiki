@@ -3,7 +3,7 @@
 1. [About CWL](#about-cwl)
 1. [About tools, workflows and apps](#about-tools-workflows-and-apps)
 1. [About Rabix Composer](#about-rabix-composer)
-1. [About Rabix Executor](#about-rabix-excutor)
+1. [About Rabix Executor](#about-rabix-executor)
 2. [About the Seven Bridges Platform](#about-the-seven-bridges-platform)
 4. [About the CGC](#about-the-cgc)
 5. [About Cavatica](#about-cavatica)
