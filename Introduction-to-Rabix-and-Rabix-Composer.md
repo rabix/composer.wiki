@@ -1,13 +1,14 @@
 ### On this page:
-1. [About Rabix](#introduction-to-rabix-and-rabix-composer#about-rabix)
+1. [About Rabix](#about-rabix)
 1. [About CWL](#about-cwl)
-1. [About tools, workflows and apps](#About-tools-workflows-and-apps)
-1. [About Rabix Composer](#About-Rabix-Composer)
-1. [Gollum code block reference](#code-blocks)
-1. [Gollum macro reference](#macros)
-1. [Gollum diagram reference](#diagrams)
-1. [Integrating mathematics](#mathematics)
-
+1. [About tools, workflows and apps](#about-tools,-workflows-and-apps)
+1. [About Rabix Composer](#about-rabix-composer)
+1. [About Rabix Executor](#about-rabix-eecutor)
+2. [About the Seven Bridges Platform](#About-the-seven-bridges-platform)
+4. [About the CGC](#about-the-cgc)
+5. [About Cavatica](#about-cavatica)
+6. [About CWL formats and versions](#about-cwl-formats-and versions)
+7. [CWL sbg:draft-2 and CWL v1.0 differences](#cwl-sbg:draft-2-and-CWL-v1.0-differences)
 
 [[_TOC_]]
 
