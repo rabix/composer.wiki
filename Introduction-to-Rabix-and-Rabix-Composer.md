@@ -2,11 +2,12 @@
 
 ### About Rabix
 
-Rabix (Reproducible Analyses for BIX) is an open-source development kit from Seven Bridges for creating and running computational workflows in the Common Workflow Language (CWL) on your local machine. Rabix consists of the Rabix Composer (Project Cottontail) and the Rabix Executor (Project Bunny).
+Rabix (Reproducible Analyses for Bioinformatics) is an open-source development kit from Seven Bridges for creating and running computational workflows in the Common Workflow Language (CWL) on your local machine. Rabix consists of the Rabix Composer and the Rabix Executor.
 
 Rabix Composer provides an intuitive, visual editor to view and edit CWL tools and workflows. Rabix Executor allows you to execute and test CWL tools and workflows from the command line. The Rabix suite aims to make it easier than ever to write and run CWL.
 
-The Rabix suite supports both the older CWL version sbg:draft-2 (which includes extensions to CWL draft-2 that are specific to Seven Bridges) and the more recent CWL v1.0 (which includes most of the Seven Bridges extensions from CWL sbg:draft-2 as part of the standard specification).
+The Rabix suite supports both the older CWL version, sbg:draft-2, and the more recent CWL version, v1.0. CWL sbg:draft-2 includes extensions to CWL draft-2 that are specific to Seven Bridges. CWL v1.0
+includes most of the Seven Bridges extensions from CWL sbg:draft-2 as part of the standard specification and is fully portable to other CWL v1.0-conformant executors.
 
 Rabix Composer allows you to mix CWL 1.0 and CWL sbg:draft-2 components in the same workflow. Rabix Executor can execute these mixed workflows, but note that many other CWL executors don’t currently support mixed workflows.
 
@@ -68,15 +69,20 @@ Note that CGC accounts are intended for academic users. If you like what you see
 ### About CWL formats and versions
 
 The Rabix Composer workflow editor and tool editor allow you to create either CWL v1.0 or CWL sbg:draft-2, in either JSON or YAML format. When choosing the CWL version and format, you should be aware that:
+
 * YAML is generally easier to view and edit if you want to work at the code level.
+
 * The platform always generates JSON format CWL. You can publish a locally-created YAML app to the platform, but it will be converted to JSON when it is published on the platform.
-* The platform only partially supports CWL 1.0 apps at present. You can run CWL 1.0 tools and workflows, but not edit them yet, although platform support for CWL 1.0 is coming soon. If you want to work interchangeably in Rabix Composer and on the platform, you should choose CWL sbg:draft-2 format for now.
-* A few features that are supported in the earlier CWL sbg:draft-2 have not been included in CWL 1.0. For example, CWL v1.0 does not allow [dynamic expressions](http://127.0.0.1:4567/Introduction-to-tool-wrapping#about-dynamic-expressions) in base commands when wrapping tools, whereas CWL sbg:draft-2 does. If you would like to include a dynamic expression as part of a base command in CWL v1.0, you should put the dynamic expression in an [argument](#Arguments) instead as you can include dynamic expressions in arguments.
+
+* The platform only partially supports CWL 1.0 apps at present. You can run CWL 1.0 tools and workflows, but not edit them yet, although platform support for CWL 1.0 is coming soon. If you want to edit your apps in Rabix Composer and on the platform, you should choose CWL sbg:draft-2 format for now.
+
+* A few features that are supported in the earlier CWL sbg:draft-2 have not been included in CWL 1.0. For example, CWL v1.0 does not allow [dynamic expressions](Introduction-to-tool-wrapping#about-dynamic-expressions) in base commands when wrapping tools, whereas CWL sbg:draft-2 does. If you would like to include a dynamic expression as part of a base command in CWL v1.0, you should put the dynamic expression in an [argument](#Arguments) instead as you can include dynamic expressions in arguments.
+
 * Subject to the restrictions above, both CWL V1.0 and CWL sbg:draft-2 workflows can include a mix of CWL V1.0 and CWL sbg:draft-2 apps, and mixed workflows can be edited in Rabix Composer, executed in Rabix Executor, and executed on the platform. Note that other CWL executors may not support mixed workflows.
 
 If you are creating new tools or workflows, we recommend that you use CWL V1.0 if possible, as this is the current standard and your tools and workflows will execute reliably on all platforms.
 
-Read more about the [differences between CWL sbg:draft-2 and CWL v1.0](##wl-sbgdraft-2-and-cwl-v10-differences)
+Read more about the [differences between CWL sbg:draft-2 and CWL v1.0](#Cl-sbgdraft-2-and-cwl-v10-differences)
 
 ### CWL sbg:draft-2 and CWL v1.0 differences
 

@@ -3,9 +3,12 @@
 ## System Requirements
 
 Rabix runs on the following environments:
-Mac OS, version 10.9 and above
-Ubuntu Linux, version 12.04 and above.
-Windows 7, 8 and 10.
+
+* Mac OS, version 10.9 and above
+
+* Ubuntu Linux, version 12.04 and above.
+
+* Windows 7, 8 and 10.
 
 ## Installing Rabix Composer
 
@@ -14,7 +17,7 @@ Once the download has completed, unpack the downloaded archive.
 
 ## Setting up Rabix Composer
 
-Before you can use Rabix Composer, you must either [add a local workspace](#Adding a local workspace) or [connect a platform account](#Connecting a platform account), or both. Your local workspace is where you create and store your local apps and data files. Your platform account connection allows you to access and edit apps from your platform projects, and also to access public apps from the platform.
+Before you can use Rabix Composer, you must either [add a local workspace](#adding-a-local-workspace) or [connect a platform account](#connecting-a-platform-account), or both. Your local workspace is where you create and store your local apps and data files. Your platform account connection allows you to access and edit apps from your platform projects, and also to access public apps from the platform.
 
 ## Adding a local workspace
 
@@ -27,9 +30,9 @@ Now you can create apps in your local workspace and edit them using the Rabix Co
 
 Before connecting a platform account to Rabix Composer, you will need:
 
-A user account on either the Seven Bridges Platform, CGC or Cavatica, and at least one project associated with that account. If you don’t already have a platform account, you can [create a free account on the CGC] (https://cgc-accounts.sbgenomics.com/auth/register/) (select the option to [register with an email and password](# http://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc#section--register-for-the-cgc-if-you-do-not-have-an-era-commons-account-), not the eRA Commons option) then [create a project] (http://docs.cancergenomicscloud.org/docs/create-a-project) in that account.
+A user account on either the Seven Bridges Platform, CGC or Cavatica, and at least one project associated with that account. If you don’t already have a platform account, you can [create a free account on the CGC] (https://cgc-accounts.sbgenomics.com/auth/register/){:target="\_blank"} (select the option to [register with an email and password](http://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc#section--register-for-the-cgc-if-you-do-not-have-an-era-commons-account-), not the eRA Commons option) then [create a project] (http://docs.cancergenomicscloud.org/docs/create-a-project) in that account.
 
-Note that CGC accounts are intended for academic users. If you like what you see, and want to continue using the functionality on the CGC platform for ongoing commercial purposes, you can [contact Seven Bridges Genomics] (#https://www.sevenbridges.com/contact/) and discuss a paid-for account on the Seven Bridges Platform.
+Note that CGC accounts are intended for academic users. If you like what you see, and want to continue using the functionality on the CGC platform for ongoing commercial purposes, you can [contact Seven Bridges Genomics] (https://www.sevenbridges.com/contact/) and discuss a paid-for account on the Seven Bridges Platform.
 
 A valid platform authentication token for your platform ([Seven Bridges](# http://docs.sevenbridges.com/docs/get-your-authentication-token), [CGC](# http://docs.cancergenomicscloud.org/docs/get-your-authentication-token) or [Cavatica](# http://docs.cavatica.org/docs/get-your-authentication-token))
 
