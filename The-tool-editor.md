@@ -2,7 +2,7 @@
 
 ### Tool editor layout
 
-# INSERT GRAPHIC HERE
+iiiii
 
 This example shows a local tool in the tool editor.
 
