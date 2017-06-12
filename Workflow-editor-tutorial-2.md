@@ -1,4 +1,6 @@
-# Creating and executing a workflow locally and on the platform
+[[_TOC_]]
+
+## Creating and executing a workflow locally and on the platform
 
 Don't forget to fix the images!!!
 

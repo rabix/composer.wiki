@@ -1,10 +1,15 @@
-# Wrapping samtools sort
+[[_TOC_]]
+
+## Wrapping samtools sort
+
 I know this tutorial is laid out differently from the others at present. They will be consistent when published.
 
 This page (or possibly pages) will also have more, and consistent, navigation (like in section  Describe samtools sort in the tool editor). That will be easier to set up and review in the wiki, rather than here.
 
 Time to complete: 20 minutes plus platform execution time (approximately 5 minutes with smaller files and 75 minutes with larger files)
+
 ## Objective
+
 In this tutorial, we will:
 identify the options for the command line tool and determine which ones we want to expose to the users in the wrapped tool
 create the docker image containing the tool and the environment it needs to run
@@ -13,7 +18,9 @@ use Rabix Executor to run and test our tool locally
 upload our tool to the platform and run it as a task on the platform
 
 This tutorial uses the concepts explained in the [introduction to tool wrapping](#Introduction to tool wrapping). If you are not familiar with tool wrapping, then we recommend you read that section first.
+
 ## Prerequisites
+
 If you want to work through the steps in this example you need to:
 [Install Rabix Composer](# Installing Rabix Composer)
 Set up Rabix Composer
@@ -21,7 +28,9 @@ Set up Rabix Composer
 [create a platform account](https://accounts.sbgenomics.com/auth/register/) if you don’t already have one.
  [Install Rabix Executor and pre-requisites](https://github.com/rabix/bunny)
 [Install Docker] (http://docs.sevenbridges.com/docs/install-docker)
+
 ## Identify the required options for the command line
+
 In this tutorial, we’ll wrap `samtools sort`, one of the tools in the `samtools` suite (http://www.htslib.org/doc/samtools.html). `samtools sort` takes an input BAM-format file containing short DNA sequence reads and sorts it.
 
 To keep the example simple, we will use the default values for most parameters and options, and aim to build a command line that looks like:
@@ -35,8 +44,10 @@ samtools sort the command and subcommand. This corresponds to the base command.
 -o <sorted-bam-file.bam> the name of the output file to generate. We want to allow the user to specify a value for <sorted-bam-file.bam> as an input to the command, so this is an input port (the file itself will be an output port).
 <input-bam-file.bam> the BAM file to be sorted. We want to allow the user to specify <input-bam-file.bam> as an input to the command, so this is an input port.
 
-Alternatively, we could use a [dynamic expression](#About dynamic expressions) to derive the output file name from the input file name. For example, we could set the output file name to <input-bam-file>_sorted.bam. In this case, when the tool is run, the user no longer needs to specify a value for the output filename. So the output filename parameter is no longer an input port but an argument containing a dynamic expression. We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool Editor Tutorial 2: Using a dynamic expression in a tool).
+Alternatively, we could use a [dynamic expression](#About dynamic expressions) to derive the output file name from the input file name. For example, we could set the output file name to <input-bam-file>\_sorted.bam. In this case, when the tool is run, the user no longer needs to specify a value for the output filename. So the output filename parameter is no longer an input port but an argument containing a dynamic expression. We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool Editor Tutorial 2: Using a dynamic expression in a tool).
+
 ### Create the docker image
+
 Note: A Docker image in the image repository can be accessed by anyone who knows the path and name. So you should avoid including any sensitive data in the image.
 
 Open a terminal window and enter
@@ -44,26 +55,42 @@ docker run -ti ubuntu
 to create a Docker container from the ubuntu base image. In this case we are using a minimal ubuntu base image as that is suitable for samtools, but you can start with any image that is suitable for the tools you want to use.
 The terminal prompt changes to root@<containerid>. Make a note of <containerid> as you will need it shortly.
 Load the image with the tools you need. In this case, you need to enter the following commands to download and build samtools
+
 # Update the package index inside the container
+
 apt-get update
+
 # Install the tools we need to download and compile SamTools
+
 apt-get install wget build-essential zlib1g-dev libncurses5-dev
+
 # Download the SAMtools source code (version 1.2 or a later version of you prefer)
+
 wget https://github.com/samtools/samtools/releases/download/1.2/samtools-1.2.tar.bz2
+
 # Unpack the archive
+
 tar jxf samtools-1.2.tar.bz2
+
 # Go into the directory containing the unpacked Samtools source code
+
 cd samtools-1.2
+
 # Compile the code
+
 make
+
 # Install the resulting binaries
+
 make install
 Test that samtools has been built successfully. Enter
 samtools --version
 and verify that the version information for samtools is displayed.
 Exit the container (remember to make a note of the container id):
 Exit
+
 ### Saving the docker image
+
 To save the container as an image in the Seven Bridges image repository, at the terminal, enter
 docker login images.sbgenomics.com
 When prompted for a username, enter your platform username. When prompted for a password, enter your [platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token) not your platform login password. You will see a message saying the login has succeeded, then you will be returned to the terminal prompt. Note that this login times out after a while, so if you don’t access the Seven Bridges image repository promptly, you may need to log in again in order to do so.
@@ -77,7 +104,9 @@ If the commit is successful, you will see several messages, ending with a messag
 v1: digest: sha256:64a47b5dcdb95a4b6184e880365694b40e1cd85e4151074a11ba1f37c8b56f1f size: 1570
 
 You can see a list of common Docker commands [here](http://docs.sevenbridges.com/docs/core-docker-commands).
+
 ## Describe samtools sort in the tool editor
+
 To describe samtools sort in the tool editor, you need to to:
 [create a new tool]()
 [specify the docker image]()
@@ -86,7 +115,9 @@ To describe samtools sort in the tool editor, you need to to:
 [specify the input ports]()
 [specify the output ports]()
 [save the tool]().
+
 ### Create a new tool
+
 In Rabix Composer, click +, then select Create a command line tool. https://sbgdev.atlassian.net/browse/RC-327 Enter the following:
 App Name: samtools-sort
 CWL version: sbg:draft-2
@@ -94,11 +125,16 @@ App Type: Command line tool
 Destination Folder: Select Choose a local folder, and select a folder in your local workspace. Leave the default Save As name as samtools-sort.cwl. Click Done, then Create to create the tool. The tool editor opens.
 
 ### Specify the Docker image
+
 In the Docker Image section of the tool editor, set Docker repository to images.sbgenomics.com/<username>/samtools:v1 where <username> is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores.
+
 ### Specify the base command
+
 In the Base Command section of the tool editor, enter samtools sort.
 Click Preview at the bottom right to open a preview pane showing a preview of the command we are building up. You should see samtools sort in the preview pane.
+
 ### Specify the arguments
+
 In the Arguments section of the tool editor, click Add an Argument. An argument is added and the object inspector opens on the right hand side showing the properties of the argument.
 As mentioned in the [introduction](#Introduction to samtools sort), we need to specify the output file format to generate as a fixed argument (the string is -O bam). To do this, in the object inspector:
 Leave CommandLineBinding selected
@@ -116,6 +152,7 @@ Leave Position set to 0 (as long as this argument is after the base command at t
 In the preview pane you should see samtools sort -O bam -T tmp.
 
 ### Specify the input ports
+
 In the Input ports section of the tool editor, click Add an Input. An input port is added, with a default name of input, and the object inspector opens on the right hand side showing the properties of the input.
 As mentioned in the [introduction](#Introduction to samtools sort), we need to specify the name of the output file as an input port (as -o <sorted-bam-file>.bam). To do this, in the object inspector:
 Select Required. This will be a mandatory input.
@@ -145,7 +182,9 @@ To specify a dummy value instead of the placeholder value, /path/to/input.ext, c
 In the preview pane, you should now see samtools sort -O bam -o sorted.bam unsorted.bam, which is the command we were trying to generate. Click Visual to go back to the tool editor.
 
 ### Specify the output port
+
 Now we need to specify the output file as an output port. Note that we have already set the name of the output file as an input: but we also need to specify an output port for the file in order to retrieve the output. In the Output ports section of the tool editor, click Add an Output. An output port is added and the object inspector opens on the right hand side showing the properties of the output.
+
 To do this, in the object inspector:
 Select Required.
 Set Id to sorted_bam_file.
@@ -154,8 +193,11 @@ Set Glob to \*.bam. This means that any file that matches this filter will be re
 Expand the Description drop-down, and set Label to Input BAM file. Add a Description if you like. Set File types to BAM (only valid in CWL v1.0 workflows). When the tool is placed in a workflow, the Label is displayed against the output port (if not supplied, the Id is used instead) and, for CWL V1.0 tools only, File types allows the workflow editor  to check that output nodes are connected to input nodes of the correct type.
 
 ### Save the tool description
+
 Click the Save icon at the top right to save the tool description.
+
 ## Test the tool locally
+
 Testing the tool locally allows you to rapidly check that you have wrapped it correctly and that it generates the results you expect before uploading it to the platform.
 
 Firstly, we need to obtain a BAM file. We’ll download a paired end read file from the platform public files. It’s small, and won’t take too long to download or process. On the platform, select Data > Public Reference files and enter G26234.HCC1187_1M.aligned.bam in the search box.

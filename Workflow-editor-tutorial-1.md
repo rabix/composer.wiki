@@ -1,4 +1,6 @@
-# Creating and executing a workflow on the platform
+[[_TOC_]]
+
+## Creating and executing a workflow on the platform
 
 Time to complete: 10 minutes plus platform execution time (approximately 3 minutes).
 Objective
