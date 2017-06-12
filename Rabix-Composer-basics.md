@@ -52,5 +52,5 @@ To open the Settings tab, click iii.
 
 To add a platform account:
 
-1 Click __Add an Account__, and specify the platform URL (for the Seven Bridges Platform the URL is __https://igor.sbgenomics.com\__, for the CGC, the URL is https://cgc.sbgenomics.com, and for Cavatica, the URL is https://cavatica.sbgenomics.com) and your [platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token)).
+1 Click __Add an Account__, and specify the platform URL (for the Seven Bridges Platform the URL is __https:/____/__igor.sbgenomics.com__, for the CGC, the URL is https://cgc.sbgenomics.com, and for Cavatica, the URL is https://cavatica.sbgenomics.com) and your [platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token)).
 1. Click __Apply Changes__. You will see a folder for the platform in the navigation pane. You can now open existing projects and add and edit apps in those projects.
