@@ -32,7 +32,7 @@ By default, the workflow editor opens in Graph View, which shows a visual repres
 
 The App Info view allows you to see and set general information about the workflow, for example, the author, and a description of the workflow. This information will be available to anyone who uses the workflow or places it as a component in a larger workflow.
 
-## Creating a workflow
+#### Creating a workflow
 
 To create a workflow, click  at the far right of the editor tabs, select Create a Workflow, then follow the instructions.
 

@@ -5,8 +5,9 @@
 The process of describing a command line tool in CWL so that it can be run as an app or used in a workflow with other tools and apps is known as wrapping the tool.
 
 There are two parts to wrapping a tool:
-creating a Docker image containing the tool
-creating a CWL definition describing the tool.
+
+* creating a Docker image containing the tool
+* creating a CWL definition describing the tool.
 
 The Docker image contains the command line tool and any supporting files it needs in order to run (for example, fixed configuration files).
 
