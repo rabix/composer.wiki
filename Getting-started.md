@@ -5,9 +5,7 @@
 Rabix runs on the following environments:
 
 * Mac OS, version 10.9 and above
-
 * Ubuntu Linux, version 12.04 and above.
-
 * Windows 7, 8 and 10.
 
 ## Installing Rabix Composer
