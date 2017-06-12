@@ -1,4 +1,4 @@
-# Workflow editor tutorial 2: Creating and executing a workflow locally and on the platform
+# Creating and executing a workflow locally and on the platform
 
 Don't forget to fix the images!!!
 

@@ -2,13 +2,13 @@
 
 [Getting started](getting-started)
 
-[Introduction to tool wrapping](Introduction-to-tool-wrapping)
-
 [Rabix Composer basics](Rabix-Composer-basics)
 
 [The tool editor](The-tool-editor)
 
 [The workflow editor](The-workflow-editor)
+
+[Introduction to tool wrapping](Introduction-to-tool-wrapping)
 
 Tutorials
 

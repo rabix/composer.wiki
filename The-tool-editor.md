@@ -1,4 +1,3 @@
-# The tool editor
 ## Tool editor layout
 
 # INSERT GRAPHIC HERE
@@ -22,10 +21,14 @@ This example shows a local tool in the tool editor.
 [8] Preview pane showing a preview of the command that is being built up in the tool editor
 
 [9] Tool status bar, showing the CWL version and error state. For tools, this area also has a toggle to show and hide the Preview pane.
+
 # Using the tool editor
+
 If you aren’t familiar with wrapping tools, we suggest you read the [introduction to tool wrapping]
 (# Introduction to tool wrapping) before reading about the tool editor.
+
 ### Editor modes
+
 By default, the tool editor opens in Visual view, which contains a section for each component that needs to be defined when the tool is being wrapped. There is also a Code view, which shows the underlying CWL. Changes made in one view are immediately reflected in the other view so you can use whichever view is most convenient.
 
 The App Info view allows you to see and set general information about the tool, for example, the author, and a description of the tool. This information will be available to anyone who uses the tool or places it as a component in a larger workflow.

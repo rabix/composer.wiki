@@ -1,4 +1,4 @@
-# Getting started
+[[_TOC_]]
 
 ## System Requirements
 

@@ -1,4 +1,4 @@
-## Introduction to tool wrapping
+[[_TOC_]]
 
 ### About tool wrapping
 

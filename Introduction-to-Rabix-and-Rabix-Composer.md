@@ -1,6 +1,5 @@
 [[_TOC_]]
 
-
 ### About Rabix
 
 Rabix (Reproducible Analyses for BIX) is an open-source development kit from Seven Bridges for creating and running computational workflows in the Common Workflow Language (CWL) on your local machine. Rabix consists of the Rabix Composer (Project Cottontail) and the Rabix Executor (Project Bunny).

@@ -1,7 +1,10 @@
-# The workflow editor
-## Workflow editor layout
-This example shows a public workflow, RSEM 1.2.31 Workflow With Star Aligner, in the workflow editor.
+[[_TOC_]]
 
+## Workflow editor layout
+
+# INSERT GRAPHIC HERE
+
+This example shows a public workflow, RSEM 1.2.31 Workflow With Star Aligner, in the workflow editor.
 
 [1] Navigation pane tabs allow you to select from My Projects and Public Apps. There is also a search box in this area, and for public apps (selected in this example), the option to group the apps by toolkit or by category.
 
@@ -20,8 +23,11 @@ This example shows a public workflow, RSEM 1.2.31 Workflow With Star Aligner, in
 [8] Editor functions ( to zoom in,  to zoom out,  to fit the image to the screen,  to redraw the layout and  to delete the selected item from the workflow).
 
 [9] Workflow status bar, showing the CWL version and the error state.
+
 # Using the workflow editor
+
 ## Editor modes
+
 By default, the workflow editor opens in Graph View, which shows a visual representation of the workflow and allows you to edit the workflow by dragging and dropping apps and connections. There is also a Code view, which shows the underlying CWL. Changes made in one view are immediately reflected in the other view so you can use whichever view is most convenient.
 
 The App Info view allows you to see and set general information about the workflow, for example, the author, and a description of the workflow. This information will be available to anyone who uses the workflow or places it as a component in a larger workflow.

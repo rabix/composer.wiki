@@ -1,4 +1,4 @@
-# Tool Editor Tutorial 1: Wrapping samtools sort
+# Wrapping samtools sort
 I know this tutorial is laid out differently from the others at present. They will be consistent when published.
 
 This page (or possibly pages) will also have more, and consistent, navigation (like in section  Describe samtools sort in the tool editor). That will be easier to set up and review in the wiki, rather than here.
