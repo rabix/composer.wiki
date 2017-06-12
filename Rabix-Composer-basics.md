@@ -46,6 +46,8 @@ When your app is working as expected you can [publish it to the platform](#savin
 
 ### Settings
 
+The Settings tab allows you to set up connections to your platform accounts.
+
 To open the Settings tab, click iii.
 
 #### Adding a platform account
