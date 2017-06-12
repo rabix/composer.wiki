@@ -2,7 +2,7 @@
 
 ### Workflow editor layout
 
-# INSERT GRAPHIC HERE
+iiii
 
 This example shows a public workflow, RSEM 1.2.31 Workflow With Star Aligner, in the workflow editor.
 
