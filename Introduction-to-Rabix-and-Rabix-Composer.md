@@ -19,19 +19,19 @@ CWL is developed by an informal, multi-vendor working group consisting of organi
 
 ### About tools, workflows and apps
 
-A tool is a CWL description of an individual command line utility, and its options, inputs and outputs. The CWL specification allows tools to be described in a standard and portable way.
+A _tool_ is a CWL description of an individual command line utility, and its options, inputs and outputs. The CWL specification allows tools to be described in a standard and portable way.
 
-Tools can be executed in isolation, or built into workflows, which are chains of one or more connected tools. As well as tools, workflows can contain other workflows. Workflows are also described in CWL.
+Tools can be executed in isolation, or built into _workflows_, which are chains of one or more connected tools. As well as tools, workflows can contain other workflows. Workflows are also described in CWL.
 
-Collectively, tools and workflows are often referred to as apps.
+Collectively, tools and workflows are often referred to as _apps_.
 
 ### About Rabix Composer
 
 Rabix Composer is the tool and workflow editor for Rabix. It allows you to browse and edit tools and workflows using a GUI graph view or the CWL code view.
 
-Rabix Composer runs as an application on your local machine. You can use Rabix Composer to create and edit CWL tools and workflows (apps) locally and also to access and edit apps from the supported cloud platforms (the [Seven Bridges Platform](#About-the-Seven-Bridges-Platform), the [Cancer Genomics Cloud (CGC)](#About-the-CGC) and [Cavatica](#About-Cavatica)).
+Rabix Composer runs as an application on your local machine. You can use Rabix Composer to create and edit CWL tools and workflows (apps) locally and also to access and edit apps from the supported cloud platforms (the [Seven Bridges Platform](#about-the-seven-bridges-platform), the [Cancer Genomics Cloud (CGC)](#about-the-cgc) and [Cavatica](#about-cavatica)).
 
-Local apps can be uploaded to any of these platforms and executed there as usual, but they can also be executed and tested locally using the [Rabix Executor](https://github.com/rabix/bunny) or another suitable CWL executor, for example, [CWL Tool](https://github.com/common-workflow-language/cwltool/tree/master/cwltool). When you are developing and testing an app, this is a major advantage, as it is more efficient, and saves platform time and execution costs. Because you are working locally, you can store your apps safely in your source control system while you are developing them, then upload them to your platform when they are completed.
+Local apps can be uploaded to any of these platforms and executed there as usual, but they can also be executed and tested locally using the [Rabix Executor (project Bunny)](https://github.com/rabix/bunny)  or another suitable CWL executor, for example, [CWL Tool](https://github.com/common-workflow-language/cwltool/tree/master/cwltool). When you are developing and testing an app, this is a major advantage, as it is more efficient, and saves platform time and execution costs. Because you are working locally, you can store your apps safely in your source control system while you are developing them, then upload them to your platform when they are completed.
 
 Another useful feature is the ability to switch between the GUI editor and the CWL code view. Changes made in one view are immediately reflected in the other view so you can use whichever view is most suitable, without needing to transfer files between separate visual and text editors.
 
