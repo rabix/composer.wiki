@@ -36,7 +36,7 @@ Before connecting a platform account to Rabix Composer, you will need:
 
 To connect a platform account:
 
-1. In Rabix Composer, click the __Settings__ icon iiii, then __Add an Account__. Enter the first part of the platform URL. For the Seven Bridges Platform this is **https://igor.sbgenomics.com**, for the CGC it is **https://cgc.sbgenomics.com**), and for Cavatica, it is **https://cgc-accounts.sbgenomics.com**. You also need your [platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token).
+1. In Rabix Composer, click the __Settings__ icon iiii, then __Add an Account__. Enter the first part of the platform URL. For the Seven Bridges Platform ths URL is **https://igor.sbgenomics.com**, for the CGC it's **https://cgc.sbgenomics.com**), and for Cavatica, it's **https://cgc-accounts.sbgenomics.com**. You also need your [platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token).
 1. Click __Apply Changes__. You can now close the __Settings__ tab.
 1. In the Rabix Composer left-hand navigation pane, click __Open a project__ (this is also available in the __Welcome__ tab if it is shown). In the __Open a project dialog__, select the __Platform__ option, then click in the __Add projects to the workspace__ field to see a list of platform projects you are able to access.
 1. Select each project you want to add to your workspace. You will need to add at least one project in order to follow the tutorials here. When you are finished, click __Done__. The projects you have selected are added to Rabix Composer.
