@@ -12,8 +12,8 @@ Rabix runs on the following environments:
 
 ## Installing Rabix Composer
 
-Download the [latest release of Rabix Composer](https://github.com/rabix/cottontail-frontend/releases)
-Once the download has completed, unpack the downloaded archive.
+1. Download the [latest release of Rabix Composer](https://github.com/rabix/cottontail-frontend/releases).
+2. Once the download has completed, unpack the downloaded archive.
 
 ## Setting up Rabix Composer
 
@@ -30,7 +30,7 @@ Now you can create apps in your local workspace and edit them using the Rabix Co
 
 Before connecting a platform account to Rabix Composer, you will need:
 
-A user account on either the Seven Bridges Platform, CGC or Cavatica, and at least one project associated with that account. If you don’t already have a platform account, you can [create a free account on the CGC] (https://cgc-accounts.sbgenomics.com/auth/register/){:target="\_blank"} (select the option to [register with an email and password](http://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc#section--register-for-the-cgc-if-you-do-not-have-an-era-commons-account-), not the eRA Commons option) then [create a project] (http://docs.cancergenomicscloud.org/docs/create-a-project) in that account.
+A user account on either the Seven Bridges Platform, CGC or Cavatica, and at least one project associated with that account. If you don’t already have a platform account, you can [create a free account on the CGC] (https://cgc-accounts.sbgenomics.com/auth/register/) (select the option to [register with an email and password](http://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc#section--register-for-the-cgc-if-you-do-not-have-an-era-commons-account-), not the eRA Commons option) then [create a project] (http://docs.cancergenomicscloud.org/docs/create-a-project) in that account.
 
 Note that CGC accounts are intended for academic users. If you like what you see, and want to continue using the functionality on the CGC platform for ongoing commercial purposes, you can [contact Seven Bridges Genomics] (https://www.sevenbridges.com/contact/) and discuss a paid-for account on the Seven Bridges Platform.
 
