@@ -77,13 +77,13 @@ The Rabix Composer workflow editor and tool editor allow you to create either CW
 
 * The platform only partially supports CWL 1.0 apps at present. You can run CWL 1.0 tools and workflows, but not edit them yet, although platform support for CWL 1.0 is coming soon. If you want to edit your apps in Rabix Composer and on the platform, you should choose CWL sbg:draft-2 format for now.
 
-* A few features that are supported in the earlier CWL sbg:draft-2 have not been included in CWL 1.0. For example, CWL v1.0 does not allow [dynamic expressions](Introduction-to-tool-wrapping#about-dynamic-expressions) in base commands when wrapping tools, whereas CWL sbg:draft-2 does. If you would like to include a dynamic expression as part of a base command in CWL v1.0, you should put the dynamic expression in an [argument](#Arguments) instead as you can include dynamic expressions in arguments.
+* A few features that are supported in the earlier CWL sbg:draft-2 have not been included in CWL 1.0. For example, CWL v1.0 does not allow [dynamic expressions](Introduction-to-tool-wrapping#about-dynamic-expressions) in base commands when wrapping tools, whereas CWL sbg:draft-2 does. If you would like to include a dynamic expression as part of a base command in CWL v1.0, you should put the dynamic expression in an [argument](The-tool-editor#using-the-tool-editor_editing-a-tool_arguments) instead as you can include dynamic expressions in arguments.
 
 * Subject to the restrictions above, both CWL V1.0 and CWL sbg:draft-2 workflows can include a mix of CWL V1.0 and CWL sbg:draft-2 apps, and mixed workflows can be edited in Rabix Composer, executed in Rabix Executor, and executed on the platform. Note that other CWL executors may not support mixed workflows.
 
 If you are creating new tools or workflows, we recommend that you use CWL V1.0 if possible, as this is the current standard and your tools and workflows will execute reliably on all platforms.
 
-Read more about the [differences between CWL sbg:draft-2 and CWL v1.0](#Cl-sbgdraft-2-and-cwl-v10-differences)
+Read more about the [differences between CWL sbg:draft-2 and CWL v1.0](#cwl-sbg-draft-2-and-cwl-v1-0-differences)
 
 ### CWL sbg:draft-2 and CWL v1.0 differences
 
