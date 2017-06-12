@@ -10,7 +10,7 @@
 
 [The workflow editor](The-workflow-editor)
 
-[Tutorials]()
+Tutorials
 
 * [Workflow editor tutorial 1: Creating and executing a workflow on the platform](Workflow-editor-tutorial-1)
 
