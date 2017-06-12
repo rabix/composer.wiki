@@ -21,7 +21,7 @@ There are also some tutorials which walk you through the process of creating and
 
 ### About the tool editor
 
-The Rabix Composer tool editor allows you to describe command line tools in CWL so they can be run as apps or used in workflows with other tools and apps. The process of creating a platform tool from a command line tool is often called wrapping the tool.
+The Rabix Composer tool editor allows you to describe command line tools in CWL so they can be run as apps or used in workflows with other tools and apps. The process of creating a platform tool from a command line tool is often called _wrapping the tool_.
 
 Like the workflow editor, the tool editor allows you to create tools locally or directly on the platform. When you are ready, you can publish your tool to the platform from the tool editor. You can also execute platform tools from the tool editor.
 
@@ -42,7 +42,7 @@ You can also:
 
 If you created your app locally you can test it locally using [Rabix Executor](https://github.com/rabix/bunny)) or another CWL executor (see [the tutorial on creating and executing a local workflow](Workflow-editor-tutorial-2) for an example of using Rabix Executor to test a workflow). This is a useful approach while you are developing an app as execution is usually faster, and you will not incur platform computation charges.
 
-When your app is working as expected you can [publish it to the platform](#saving-and-publishing-apps) directly from the editor. You can also view and run it on the platform from the editor, and (for CWL sbg:draft-2 apps only at this time), edit it on the platform.
+When your app is working as expected you can [publish it](#saving-and-publishing-apps) to the platform directly from the editor. You can also view and run it on the platform from the editor, and (for CWL sbg:draft-2 apps only at this time), edit it on the platform.
 
 ### Settings
 

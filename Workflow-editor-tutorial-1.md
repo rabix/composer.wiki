@@ -7,6 +7,7 @@ Time to complete: 10 minutes plus platform execution time (approximately 3 minut
 #### Objective
 
 In this tutorial, we will:
+
 * view the apps available on the platform
 * learn about the main features of the Rabix workflow editor
 * use the Rabix workflow editor create a simple workflow on the platform containing a single tool and its inputs and outputs
