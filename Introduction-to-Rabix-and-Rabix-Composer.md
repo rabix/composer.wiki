@@ -38,9 +38,9 @@ Another useful feature is the ability to switch between the GUI editor and the C
 Rabix Composer has a simple and intuitive navigation structure, which allows you to easily and simultaneously view local apps, public apps and apps from your platform projects. Unlike the standard tool and workflow editors on the platforms, Rabix Composer allows you to open multiple tools and workflows in different tabs, making it easier to develop complex workflows.
 
 You do not need a platform account to use Rabix Composer, but if you connect a platform account you can:
-access public tools and workflows from the platform
-access, edit and run tools and workflows from your platform projects
-develop and test new tools and workflows locally, efficiently and without computation charges, then upload them to the platform to use in your platform projects when they are ready.
+* access public tools and workflows from the platform
+* access, edit and run tools and workflows from your platform projects
+* develop and test new tools and workflows locally, efficiently and without computation charges, then upload them to the platform to use in your platform projects when they are ready.
 
 ### About Rabix Executor
 
