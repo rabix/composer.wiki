@@ -1,7 +1,23 @@
-[Introduction to Rabix Composer](/Introduction-to-Rabix-and-Rabix-Composer)
+[Introduction to Rabix and Rabix Composer](/Introduction-to-Rabix-and-Rabix-Composer)
 
-* [About the tool editor](About-the-tool-editor)
+[Getting started](getting-started)
 
-* [yyy](https://github.com/rabix/cottontail-frontend/wiki.)
+[Introduction to tool wrapping]()
 
-* [zzz](https://github.com/rabix/cottontail-frontend/wiki.)
+[Rabix Composer basics]()
+
+[The tool editor]()
+
+[The workflow editor]()
+
+[Tutorials]()
+
+* [Workflow editor tutorial 1: Creating and executing a workflow on the platform
+]
+
+* [Workflow editor tutorial 2: Creating and executing a workflow locally and on the platform
+]
+
+* [Tool Editor Tutorial 1: Wrapping samtools sort]()
+
+* [Tool Editor Tutorial 2: Using dynamic expressions]()
