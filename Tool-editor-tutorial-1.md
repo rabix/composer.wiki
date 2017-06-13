@@ -264,7 +264,7 @@ Select the file then click __Copy to__, and specify a destination project of you
 
 In Rabix Composer, open the local __samtools-sort__ app. Click the **Publish to Platform** icon ![Publish to platform icon](Images/Publish to platform.png) to publish it to a platform project. Specify an __App Name__ of your choice and the __Destination Project__ you copied the test data file to, then click __Publish__. The tool is copied to the platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
 
-In Rabix Composer, open the platform copy of the tool (XXXX more detail here), then click  to view the app on platform. From here, click __Run__ to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
+In Rabix Composer, select the platform copy of the tool and open it in the tool editor. Click ![Open on platform icon](Images/Open on platform.png  to open the app on platform. From here, click __Run__ to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
 
 You will see warning messages on the __Set Input Data__ tab because no inputs have been specified yet. Click __Select Files__, and select __NA12878.ga2.exome.maq.raw.bam__. Click __Save__.
 
