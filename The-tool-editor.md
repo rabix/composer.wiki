@@ -66,13 +66,13 @@ This is the location of the Docker image containing the tool.
 
 If the image is in the Seven Bridges image registry, the format is
 
-    images.sbgenomics.com/_<repository>_/_<imagename>_:_<tag>_
+    images.sbgenomics.com/_\<repository\>_/_\<imagename\>_:_\<tag\>_
 
 where:
 
-* *\<repository\>* is your platform user name, all in lowercase, and with any non-alphanumeric character in your username replaced with an underscore (“\_”).
+* _\<repository\>_ is your platform user name, all in lowercase, and with any non-alphanumeric character in your username replaced with an underscore (“\_”).
 * _\<imagename\>_ is the unique name of the image
-* _<tag>_ by convention, is the version number of the image.
+* _<\tag\>_ by convention, is the version number of the image.
 
 If the image is in Docker hub, the format is
 
