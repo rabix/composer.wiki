@@ -19,7 +19,7 @@ When the tool is run in a workflow, the inputs to the tool are used to construct
 
 ### Tool wrapping components
 
-There are several key components that need to be specified when wrapping a tool. Here’s a brief description of each. This [tool wrapping tutorial](#Tool-editor-tutorial-1) looks at each component in more detail and shows how they could be defined when wrapping a real command line tool using Rabix Composer.
+There are several key components that need to be specified when wrapping a tool. Here’s a brief description of each. This [tool wrapping tutorial](Tool-editor-tutorial-1) looks at each component in more detail and shows how they could be defined when wrapping a real command line tool using Rabix Composer.
 
 * The __Docker image__ contains the command line tool and supporting files if required. The Docker image needs to be saved in an image repository, usually either the [Seven Bridges Image Registry](http://docs.sevenbridges.com/docs/the-image-registry) or  [Docker's own image repository on Docker Hub](https://docs.docker.com/docker-hub/repos/).
 
