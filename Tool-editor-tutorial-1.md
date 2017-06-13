@@ -165,7 +165,7 @@ xxxx slightly different format to section above. Make consistent with Workflow e
 - Set **Expression** to **bam**
 - Leave **Separate Value and Prefix** selected (the syntax requires a space between the prefix and the expression)
 - Leave **Position** set to **0** (as long as this argument is after the base command at the beginning of the command line and before the input file at the end of the command line, the actual position relative to the other items on the command line doesn’t matter).
--
+
 In the preview pane you should see **samtools sort -O bam**.
 
 We also need to specify the temporary file prefix as a fixed argument (the string is **-T tmp\_**).
