@@ -17,7 +17,7 @@ In this tutorial, we will:
 
 The tool we will use in the workflow is __FASTQC__, which reads a set of sequence files and produces a quality report for each one as a zip file.
 
-__Note__: In this tutorial, we use Rabix Composer to create a simple workflow directly on the platform. This is a straightforward example to get you familiar with Rabix Composer. For a more complex workflow, you would often choose to develop and test the workflow locally, before publishing it to the platform and testing it there. [Workflow Editor Tutorial 2](Workflow-editor-tutorial-2) shows you how to do that.
+__Note__: In this tutorial, we use Rabix Composer to create a simple workflow directly on the platform. This is a straightforward example to get you familiar with Rabix Composer. For a more complex workflow, you would often choose to develop and test the workflow locally, before publishing it to the platform and testing it there. [Workflow editor tutorial 2](Workflow-editor-tutorial-2) shows you how to do that.
 
 #### Prerequisites
 
@@ -90,4 +90,4 @@ Click __Run__. The task should take around 3-5 minutes to run. You will receive 
 
 When you receive the notification email, click the link in the email to view the results. You should see that the task was successful and that two output files __\_4\_merged-tumor.converted.pe\_1\_fastqc.zip__ and __\_4\_merged-tumor.converted.pe\_2\_fastqc.zip__ were created.
 
-These files contain information about the quality of the paired end read input files. In [Workflow Editor Tutorial 2](Workflow-editor-tutorial-2), we will create a workflow that also includes a step to convert these zip files into a format that can be viewed on the platform.
+These files contain information about the quality of the paired end read input files. In [workflow editor tutorial 2](Workflow-editor-tutorial-2), we will create a workflow that also includes a step to convert these zip files into a format that can be viewed on the platform.
