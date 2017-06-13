@@ -223,7 +223,7 @@ In the object inspector:
 
 #### Step 11: Save the tool description
 
-Click the **Save** icon [Save icon](Images/Save.png) iii at the top right to save the tool description.
+Click the **Save** icon ![Save icon](Images/Save.png) iii at the top right to save the tool description.
 
 #### Step 12: Test the tool locally
 
@@ -262,7 +262,7 @@ __Note__: If you prefer, you could use the paired end read file we used to test 
 
 Select the file then click __Copy to__, and specify a destination project of your choice.
 
-In Rabix Composer, open the local __samtools-sort__ app. Click the Publish to Platform icon [Publish to platform icon](Images/Publish to platform.png) iii to publish it to a platform project. Specify an __App Name__ of your choice and the __Destination Project__ you copied the test data file to, then click __Publish__. The tool is copied to the platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
+In Rabix Composer, open the local __samtools-sort__ app. Click the Publish to Platform icon ![Publish to platform icon](Images/Publish to platform.png) iii to publish it to a platform project. Specify an __App Name__ of your choice and the __Destination Project__ you copied the test data file to, then click __Publish__. The tool is copied to the platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
 
 In Rabix Composer, open the platform copy of the tool (XXXX more detail here), then click  to view the app on platform. From here, click __Run__ to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
 
