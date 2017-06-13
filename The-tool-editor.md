@@ -81,7 +81,7 @@ _\<docker-repository\>_:_\<tag\>_
 where:
 
 * _\<docker-repository\>_ is the name of the Docker repository containing the image
-* _<\tag\>_ is xxx (is this right? Are we missing the image name)
+* _\<tag\>_ is xxx (is this right? Are we missing the image name)
 
 ##### Base command
 
