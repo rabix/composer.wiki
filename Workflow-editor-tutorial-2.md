@@ -4,7 +4,9 @@
 
 Don't forget to fix the images!!!
 
-Time to complete: 10 minutes plus platform execution time (approximately 5 minutes)
+#### Time to complete
+
+10 minutes plus platform execution time (approximately 5 minutes).
 
 #### Objective
 
