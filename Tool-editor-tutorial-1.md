@@ -21,12 +21,12 @@ This tutorial uses the concepts explained in the [introduction to tool wrapping]
 
 Before starting this tutorial, you need to:
 
-* [Install Rabix Composer](getting-started#installing-rabix-composer)
-* Set up Rabix Composer
-    * [add a local workspace](getting-started#adding-a-local-workspace)
-    * [connect a platform account and add at least one platform project to your workspace](getting-started#connecting-a-platform-account)
-* [Install Rabix Executor and pre-requisites](https://github.com/rabix/bunny)
-* [Install Docker](http://docs.sevenbridges.com/docs/install-docker).
+- [Install Rabix Composer](getting-started#installing-rabix-composer)
+- Set up Rabix Composer
+    - [add a local workspace](getting-started#adding-a-local-workspace)
+    - [connect a platform account and add at least one platform project to your workspace](getting-started#connecting-a-platform-account)
+- [Install Rabix Executor and pre-requisites](https://github.com/rabix/bunny)
+- [Install Docker](http://docs.sevenbridges.com/docs/install-docker).
 
 #### Step 1: Identify the required options for the command line
 
@@ -38,13 +38,13 @@ To keep the example simple, we will use the default values for most parameters a
 
 The command breaks down as follows:
 
-- **samtools sort** the command and subcommand. This corresponds to the base command.
-- **-O bam** the format of the output file. As we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an argument.
-- **-T tmp_** the prefix to use for the temporary files. Again,as we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an argument.
-- **-o \<sorted-bam-file.bam\>** the name of the output file to generate. We want to allow the user to specify a value for **<sorted-bam-file.bam>** as an input to the command, so this is an input port (the file itself will be an output port).
-- **\<input-bam-file.bam\>** the BAM file to be sorted. We want to allow the user to specify **<input-bam-file.bam>** as an input to the command, so this is an input port.
+- **samtools sort** the command and subcommand. This corresponds to the _base command_.
+- **-O bam** the format of the output file. As we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an _argument_.
+- **-T tmp_** the prefix to use for the temporary files. Again,as we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an _argument_.
+- **-o \<sorted-bam-file.bam\>** the name of the output file to generate. We want to allow the user to specify a value for **<sorted-bam-file.bam>** as an input to the command, so this is an _input port_ (the file that is generated will be an _output port_).
+- **\<input-bam-file.bam\>** the BAM file to be sorted. We want to allow the user to specify this file as an input to the command, so this is an _input port_.
 
-Alternatively, we could use a [dynamic expression](#About dynamic expressions) to derive the output file name from the input file name. For example, we could set the output file name to <input-bam-file>\_sorted.bam. In this case, when the tool is run, the user no longer needs to specify a value for the output filename. So the output filename parameter is no longer an input port but an argument containing a dynamic expression. We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool Editor Tutorial 2: Using a dynamic expression in a tool).
+Alternatively, we could use a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions) to derive the output file name from the input file name. For example, we could set the output file name to **<input-bam-file>\_sorted.bam** where _\<input-bam-file\>_ is the first part of the input file name. In this case, when the tool is run, the user will no longer need to specify a value for the output filename. So the output filename parameter is no longer an input port (specified when the tool is run) but an argument containing a dynamic expression (derived automatically from other information). We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool Editor Tutorial 2: Using a dynamic expression in a tool).
 
 #### Step 2: Create the docker image
 
@@ -75,7 +75,7 @@ Load the image with the tools you need. In this case, you need to enter the foll
     # Install the resulting binaries
     make install
 
-Test that samtools has been built successfully. Enter
+Test that the **samtools** executable has been installed and built successfully. Enter
     samtools --version
 and verify that the version information for `samtools` is displayed.
 
