@@ -39,13 +39,13 @@ To keep the example simple, we will use the default values for most parameters a
 
 The command breaks down as follows:
 
-- **samtools sort** the command and subcommand. This corresponds to the _base command_.
+- **samtools sort**: the command and subcommand. This corresponds to the _base command_.
 - **-O bam** the format of the output file. As we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an _argument_.
-- **-T tmp_** the prefix to use for the temporary files. Again,as we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an _argument_.
-- **-o \<sorted-bam-file.bam\>** the name of the output file to generate. We want to allow the user to specify a value for **<sorted-bam-file.bam>** as an input to the command, so this is an _input port_ (the file that is generated will be an _output port_).
-- **\<input-bam-file.bam\>** the BAM file to be sorted. We want to allow the user to specify this file as an input to the command, so this is an _input port_.
+- **-T tmp_**: the prefix to use for the temporary files. Again,as we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an _argument_.
+- **-o \<sorted-bam-file.bam\>**: the name of the output file to generate. We want to allow the user to specify a the name of the output file as an input to the command, so this is an _input port_ (the file that is generated will be an _output port_).
+- **\<input-bam-file.bam\>**: the BAM file to be sorted. We want to allow the user to specify this file as an input to the command, so this is an _input port_.
 
-Alternatively, we could use a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions) to derive the output file name from the input file name. For example, we could set the output file name to **<input-bam-file>\_sorted.bam** where _\<input-bam-file\>_ is the first part of the input file name. In this case, when the tool is run, the user will no longer need to specify a value for the output filename. So the output filename parameter is no longer an input port (specified when the tool is run) but an argument containing a dynamic expression (either fixed, or derived automatically from other information). We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool Editor Tutorial 2: Using a dynamic expression in a tool).
+Alternatively, we could use a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions) to derive the output file name from the input file name. For example, we could set the output file name to **<input-bam-file>\_sorted.bam** where _\<input-bam-file\>_ is the first part of the input file name. In this case, when the tool is run, the user will no longer need to specify a value for the output filename. So the output filename parameter is no longer an input port (specified when the tool is run) but an argument containing a dynamic expression (either fixed, or derived automatically from other information). We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool-editor-tutorial-2).
 
 #### Step 2: Create the docker image
 
@@ -57,7 +57,7 @@ Open a terminal window and enter
 
 to create a Docker container from the **ubuntu** base image. In this case we are using a minimal ubuntu base image as that is suitable for **samtools**, but you can start with any image that is suitable for the tools you want to use.
 
-The terminal prompt changes to **root@\<containerid\>** where _<containerid>_ is a unique id for the Docker container you are creating. Make a note of **<containerid>** as you will need it shortly.
+The terminal prompt changes to **root@\<containerid\>** where _\<containerid>_ is a unique id for the Docker container you are creating. Make a note of **\<containerid>** as you will need it shortly.
 
 Load the image with the tools you need. In this case, you need to enter the following commands to download and build **samtools**
 
