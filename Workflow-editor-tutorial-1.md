@@ -24,7 +24,7 @@ Before starting this tutorial, you need to:
 * [Install Rabix Composer](getting-started#installing-rabix-composer)
 * Set up Rabix Composer
     * [add a local workspace](getting-started#adding-a-local-workspace)
-    * [connect a platform account](getting-started#adding-a-local-workspace) and add at least one platform project to your workspace.
+    * [connect a platform account and add at least one platform project to your workspace](getting-started#adding-a-local-workspace) .
 
 #### Step 1: View the apps available on the platform
 
@@ -80,12 +80,12 @@ In the workflow editor, click the __Open on Platform__ icon iii to open the app 
 
 In the platform workflow editor, click __Run__ (top left of the workflow editor). This prepares a task to run the workflow, but, despite the name, doesn’t actually run it. A draft task is created, and shows an error for the __#input_fastq__ parameter. This simply means you must supply a value for this parameter before you can run the task.
 
-On the platform __Select Files__, then select the two files you copied to the project just now, __merged-tumor.converted.pe\_1.fastq__ and __merged-tumor.converted.pe\_2.fastq__. Click Save. You have now supplied two files to feed into the workflow’s input.
+On the platform __Select Files__, then select the two files you copied to the project just now, __merged-tumor.converted.pe\_1.fastq__ and __merged-tumor.converted.pe\_2.fastq__. Click __Save__. You have now supplied two files to feed into the workflow’s input.
 
 Click __Run__. The task should take around 3-5 minutes to run. You will receive an email when it completes.
 
 #### Step 10: View the workflow results
 
-When you receive the notification email, click the link in the email to view the results. You should see that the task was successful and that two output files **\_4\_merged-tumor.converted.pe\_1\_fastqc.zip** and __\_4\_merged-tumor.converted.pe\_2\_fastqc.zip__ were created.
+When you receive the notification email, click the link in the email to view the results. You should see that the task was successful and that two output files __\_4\_merged-tumor.converted.pe\_1\_fastqc.zip__ and __\_4\_merged-tumor.converted.pe\_2\_fastqc.zip__ were created.
 
 These files contain information about the quality of the paired end read input files. In the next tutorial, we will create a workflow that also includes a step to convert these zip files into a format that can be viewed on the platform.
