@@ -11,8 +11,8 @@
 In this tutorial, we will:
 
 - identify the options for the command line tool and determine which ones we want to expose to the users in the wrapped tool
-- create the docker image containing the tool and the environment it needs to run
-- use the tool editor to describe the tool and the options we are exposing
+- create the Docker image containing the tool and the environment it needs to run
+- use the Rabix Composer tool editor to describe the tool and the options we are exposing
 - use Rabix Executor to run and test our tool locally  
 - upload our tool to the platform and run it as a task on the platform.
 
@@ -40,12 +40,12 @@ To keep the example simple, we will use the default values for most parameters a
 The command breaks down as follows:
 
 - **samtools sort**: the command and subcommand. This corresponds to the _base command_.
-- **-O bam** the format of the output file. As we are hard-coding this rather than allowing the user to specify it when the tool is run, so this is an _argument_.
-- **-T tmp_**: the prefix to use for the temporary files. Again,as we are hard-coding this rather than allowing the user to specify it when the tool is run, so this is an _argument_.
+- **-O bam** the format of the output file. We are hard-coding this rather than allowing the user to specify it when the tool is run, so this is an _argument_.
+- **-T tmp_**: the prefix to use for the temporary files. Again, we are hard-coding this rather than allowing the user to specify it when the tool is run, so this is an _argument_.
 - **-o \<sorted-bam-file.bam\>**: the name of the output file to generate. We want to allow the user to specify the name of the output file as an input to the command, so this is an _input port_. Note that the file that is generated will be an _output port_.
 - **\<input-bam-file.bam\>**: the BAM file to be sorted. We want to allow the user to specify this file as an input to the command, so this is an _input port_.
 
-Alternatively, we could use a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions) to derive the output file name from the input file name. For example, we could set the output file name to **\<input-bam-file>\_sorted.bam** where _\<input-bam-file\>_ is the first part of the input file name. In this case, when the tool is run, the user will no longer need to specify a value for the output filename. So the output filename parameter is no longer an input port (specified when the tool is run) but an argument containing a dynamic expression (either fixed, or derived automatically from other information). We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool-editor-tutorial-2).
+Alternatively, we could use a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions) to derive the output file name from the input file name. For example, we could set the output file name to **\<input-bam-file>\_sorted.bam** where _\<input-bam-file\>_ is the first part of the input file name. In this case, when the tool is run, the user will not need to specify a value for the output filename. So the output filename parameter is no longer an input port (specified when the tool is run) but an argument containing a dynamic expression (either fixed, or derived automatically from other information). We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool-editor-tutorial-2).
 
 #### Step 2: Create the docker image
 
@@ -55,11 +55,11 @@ Open a terminal window and enter
 
     docker run -ti ubuntu
 
-to create a Docker container from the **ubuntu** base image. In this case we are using a minimal ubuntu base image as that is suitable for **samtools**, but you can start with any image that is suitable for the tools you want to use.
+to create a Docker container from the **ubuntu** base image. Here, we are using a minimal ubuntu base image as that is suitable for **samtools**, but you can start with any image that is suitable for the tools you want to use.
 
 The terminal prompt changes to **root@\<containerid\>** where _\<containerid>_ is a unique id for the Docker container you are creating. Make a note of **\<containerid>** as you will need it shortly.
 
-Load the image with the tools you need. In this case, you need to enter the following commands to download and build **samtools**.
+Load the container with the tools you need. In this case, you need to enter the following commands to download and build **samtools**.
 
     # Update the package index inside the container
     apt-get update
@@ -88,7 +88,7 @@ Exit the container (remember to make a note of the container id).
 
 #### Step 3: Save the docker image
 
-To save the container as an image in the Seven Bridges image repository, in the terminal window, enter
+To save the container as an image in the Seven Bridges image repository, first log in to the repository. In the terminal window, enter
 
     docker login images.sbgenomics.com
 
@@ -116,42 +116,28 @@ If the push is successful, you will see several messages, ending with a message 
 
 If you want to know more about Docker commands, you will find a list of common Docker commands [here](http://docs.sevenbridges.com/docs/core-docker-commands).
 
-#### Step 4: Describe samtools sort in the tool editor
-
-To describe samtools sort in the tool editor, you need to to:
-
-xxx - still deciding how to lay this bit out. The links don't work either.
-
-- [create a new tool]()
-- [specify the docker image]()
-- [specify the base command]()
-- [specify the arguments]()
-- [specify the input ports]()
-- [specify the output ports]()
-- [save the tool]().
-
-### Create a new tool
+#### Step 5: Create the new tool
 
 In Rabix Composer, click __+__, then select __Create a command line tool__. Enter the following:
 
 - Set **App Name** to **samtools-sort**
 - Set **CWL version** to **sbg:draft-2**
 - Set **App Type** to **Command line tool**
-- Set **Destination Folder** to **Choose a local folder**, and select a folder in your local workspace. Leave the default **Save As** name as **samtools-sort.cwl**. Click **Done**
+- Set **Destination Folder** to **Choose a local folder**, and select a folder in your local workspace. Leave the default **Save As** name as **samtools-sort.cwl**. Click **Done**.
 
 Click **Create** to create the tool. The tool editor opens.
 
-### Specify the Docker image
+#### Step 6: Specify the Docker image
 
 In the Docker Image section of the tool editor, set **Docker repository** to **images.sbgenomics.com/\<username>/samtools:v1** where _\<username>_ is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores.
 
-### Specify the base command
+#### Step 7: Specify the base command
 
 In the **Base Command** section of the tool editor, enter **samtools sort**.
 
 Click **Preview** at the bottom right to open a preview pane showing a preview of the command we are building up. You should see **samtools sort** in the preview pane.
 
-### Specify the arguments
+#### Step 8: Specify the arguments
 
 We need to specify the output file format as a fixed argument (the string is **-O bam**).
 
@@ -179,7 +165,7 @@ In the **Arguments** section of the tool editor, click **Add an Argument**. Then
 
 In the preview pane you should see **samtools sort -O bam -T tmp**.
 
-### Specify the input ports
+#### Step 9: Specify the input ports
 
 We need to specify the name of the output file as an input port (the string is **-o <sorted-bam-file>.bam**).
 
@@ -223,7 +209,7 @@ In the preview pane, you should see **samtools sort -O bam -T tmp -o sorted.bam 
 
 In the preview pane, you should now see **samtools sort -O bam -o sorted.bam unsorted.bam**, which is the command we wanted to generate. Click **Visual** to go back to the tool editor.
 
-### Specify the output port
+#### Step 10: Specify the output port
 
 Now we need to specify the output file as an output port. Note that we have already set the _name_ of the output file as an _input_. But we also need to specify an output port for the file in order to retrieve the output. In the **Output ports** section of the tool editor, click **Add an Output**. An output port is added and the object inspector opens on the right hand side showing the properties of the output.
 
@@ -235,11 +221,11 @@ In the object inspector:
 - Set **Glob** to **\*.bam**. This means that any file that matches this filter will be reported as an output of the tool. We could use a dynamic expression instead to specify only files that match the specified output file name, but this simpler option will be enough for now.
 - Expand the **Description** drop-down, and set **Label** to **Input BAM file**. Add a Description if you like. Set **File types** to **BAM** (only valid for CWL v1.0 workflows). When the tool is placed in a workflow, the Label is displayed against the output port (if not supplied, the Id is used instead) and, for CWL V1.0 tools only, File types allows the workflow editor to check that output nodes are connected to input nodes of the correct type.
 
-### Save the tool description
+#### Step 11: Save the tool description
 
 Click the **Save** icon iii at the top right to save the tool description.
 
-## Test the tool locally
+#### Step 12: Test the tool locally
 
 Testing the tool locally allows you to rapidly check that you have wrapped it correctly and that it generates the results you expect before uploading it to the platform.
 
@@ -251,7 +237,7 @@ Open a terminal window in the folder where you downloaded Rabix Executor. To run
 
     ./rabix <app-name> -- \{--<input-id> <input-value>} . . .
 
-where _\<app-name>\_ is the name of the tool we are testing, _\<input-id\>_ is the id of one of the tool input ports, and _\<input-value\>_ is the value we want to assign to that port. In our case, we have two input ports. We will set input port id __input\_bam\_file__ to the file we have just downloaded, and input port id __sorted\_file\_name__ to __sorted.bam__.
+where _\<app-name>_ is the name of the tool we are testing, _\<input-id>_ is the id of one of the tool input ports, and _\<input-value\>_ is the value we want to assign to that port. In our case, we have two input ports. We will set input port id __input\_bam\_file__ to the file we have just downloaded, and input port id __sorted\_file\_name__ to __sorted.bam__.
 
 So, in the terminal window enter (on a single line)
 
@@ -266,7 +252,7 @@ When the command completes, you will see
 
 followed by some information about the task, and the location of the output file.
 
-#### Test the tool on the platform
+#### Step 13: Test the tool on the platform
 
 When you are happy that the tool is working, you can publish it to the platform and run it with real data. Before doing this, ensure you have added at least one platform project to your workspace.
 
@@ -286,6 +272,6 @@ Go to the __Define App Settings__ tab and for __sorted\_file\_name__, enter __so
 
 This analysis will take around 75 minutes to run, and you will receive an email when it completes.
 
-#### Step 10: View the results
+#### Step 14: View the results
 
 When you receive the notification email, click the link in the email to view the results. You should see that the task was successful and that a single 17.8GB output file, __1\_sorted\_bam\_file.bam__ was created containing the sorted BAM data .
