@@ -2,7 +2,7 @@
 
 ### Tool editor layout
 
-iiiii
+![Tool editor screenshot](Images/Tool editor screenshot.png)
 
 This example shows a local tool in the tool editor.
 
@@ -48,7 +48,7 @@ Any test values you specify are saved with the tool definition.
 
 #### Creating a tool
 
-To create a tool, click iiii at the far right of the editor tabs, select __Create a Command Line Tool__ then follow the instructions.
+To create a tool, click ![Plus symbol](Images/Plus.png) iii at the far right of the editor tabs, select __Create a Command Line Tool__ then follow the instructions.
 
 You can choose whether to create the tool in your local workspace or in a platform project. You can also choose whether to use the older __sbg:draft-2__ version of CWL, or the latest CWL __v1.0__ version. If you create a local tool, you can choose whether to use YAML format (file extension __.cwl__) or JSON format (file extension __.json__).  Platform tools are always created as JSON.
 
