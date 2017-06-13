@@ -86,6 +86,6 @@ Click __Run__. The task should take around 3-5 minutes to run. You will receive 
 
 #### Step 10: View the workflow results
 
-When you receive the notification email, click the link in the email to view the results. You should see that the task was successful and that two output files **\_4\_merged-tumor.converted.pe_1_fastqc.zip** and __\_4\_merged-tumor.converted.pe_2_fastqc.zip__ were created.
+When you receive the notification email, click the link in the email to view the results. You should see that the task was successful and that two output files **\_4\_merged-tumor.converted.pe\_1\_fastqc.zip** and __\_4\_merged-tumor.converted.pe\_2\_fastqc.zip__ were created.
 
 These files contain information about the quality of the paired end read input files. In the next tutorial, we will create a workflow that also includes a step to convert these zip files into a format that can be viewed on the platform.
