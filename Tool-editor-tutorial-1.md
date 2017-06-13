@@ -41,8 +41,8 @@ The command breaks down as follows:
 - **samtools sort** the command and subcommand. This corresponds to the base command.
 - **-O bam** the format of the output file. As we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an argument.
 - **-T tmp_** the prefix to use for the temporary files. Again,as we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an argument.
-- **-o <sorted-bam-file.bam>** the name of the output file to generate. We want to allow the user to specify a value for **<sorted-bam-file.bam>** as an input to the command, so this is an input port (the file itself will be an output port).
-- **<input-bam-file.bam>** the BAM file to be sorted. We want to allow the user to specify **<input-bam-file.bam>** as an input to the command, so this is an input port.
+- **-o \<sorted-bam-file.bam\>** the name of the output file to generate. We want to allow the user to specify a value for **<sorted-bam-file.bam>** as an input to the command, so this is an input port (the file itself will be an output port).
+- **\<input-bam-file.bam\>** the BAM file to be sorted. We want to allow the user to specify **<input-bam-file.bam>** as an input to the command, so this is an input port.
 
 Alternatively, we could use a [dynamic expression](#About dynamic expressions) to derive the output file name from the input file name. For example, we could set the output file name to <input-bam-file>\_sorted.bam. In this case, when the tool is run, the user no longer needs to specify a value for the output filename. So the output filename parameter is no longer an input port but an argument containing a dynamic expression. We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool Editor Tutorial 2: Using a dynamic expression in a tool).
 
