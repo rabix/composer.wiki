@@ -178,7 +178,7 @@ es of the files in the tool’s working directory that will be associated with t
 
 * __Output eval__: a JavaScript expression that will be used to access and manipulate the first 6KiB of the output file or files. Load contents specifies whether the content is actually loaded, and hence can be manipulated, or just read. You can see an example [here](http://docs.sevenbridges.com/docs/tool-output-ports#section-output-eval).
 
-* __Secondary files__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__): an optional file extension for a secondary file related to this file, if the tool supports it, for example an index file associated with a BAM file. You can read more about using secondary files [here] (http://docs.sevenbridges.com/docs/tool-input-ports#section-secondary-files)
+* __Secondary files__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__): an optional file extension for a secondary file related to this file, if the tool supports it, for example an index file associated with a BAM file. You can read more about using secondary files [here] (http://docs.sevenbridges.com/docs/tool-input-ports#section-secondary-files).
 
 * __Description__: more information about the functionality of the output port. This is provided to help the user of the tool when the tool is placed in a workflow, and does not affect operation of the tool. If provided, the __Label__ value is shown against the output port in the workflow editor. For CWL V1.0 tools only, if the output port __Type__ is __File__, the __Files__ field in this section specifies the valid file types that can be connected to this port (for example, __TXT__, __BAM__).
 
