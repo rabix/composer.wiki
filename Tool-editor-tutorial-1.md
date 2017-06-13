@@ -48,13 +48,17 @@ Alternatively, we could use a [dynamic expression](#About dynamic expressions) t
 
 #### Step 2: Create the docker image
 
-Note: A Docker image in the image repository can be accessed by anyone who knows the path and name. So you should avoid including any sensitive data in the image.
+**Note:** A Docker image in the image repository can be accessed by anyone who knows the path and name. So you should avoid including any sensitive data in the image.
 
 Open a terminal window and enter
-docker run -ti ubuntu
-to create a Docker container from the ubuntu base image. In this case we are using a minimal ubuntu base image as that is suitable for samtools, but you can start with any image that is suitable for the tools you want to use.
-The terminal prompt changes to root@<containerid>. Make a note of <containerid> as you will need it shortly.
-Load the image with the tools you need. In this case, you need to enter the following commands to download and build samtools
+
+    docker run -ti ubuntu
+
+to create a Docker container from the **ubuntu** base image. In this case we are using a minimal ubuntu base image as that is suitable for **samtools**, but you can start with any image that is suitable for the tools you want to use.
+
+The terminal prompt changes to **root@<containerid>** where _<containerid>_ is a unique id for the Docker container you are creating. Make a note of **<containerid>** as you will need it shortly.
+
+Load the image with the tools you need. In this case, you need to enter the following commands to download and build **samtools**
 
     # Update the package index inside the container
     apt-get update
@@ -81,11 +85,18 @@ Exit the container (remember to make a note of the container id):
 #### Step 3: Save the docker image
 
 To save the container as an image in the Seven Bridges image repository, at the terminal, enter
-docker login images.sbgenomics.com
-When prompted for a username, enter your platform username. When prompted for a password, enter your [platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token) not your platform login password. You will see a message saying the login has succeeded, then you will be returned to the terminal prompt. Note that this login times out after a while, so if you don’t access the Seven Bridges image repository promptly, you may need to log in again in order to do so.
+
+    docker login images.sbgenomics.com
+
+When prompted for a username, enter your platform username. When prompted for a password, enter your [platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token) _not_ your platform login password.
+
+You will see a message saying the login has succeeded, then you will be returned to the terminal prompt. Note that this login times out after a while, so if you don’t access the Seven Bridges image repository promptly, you may need to log in again in order to do so.
+
 Commit the image to the repository as follows:
-docker commit <containerid> images.sbgenomics.com/<username>/samtools:v1
-where <containerid> is the containerid you made a note of above, <username> is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores. In this example, we  have called the image samtools, and have tagged it as v1. If the commit is successful, you will see a message similar to this:
+
+    docker commit <containerid> images.sbgenomics.com/<username>/samtools:v1
+
+where _<containerid>_ is the containerid you made a note of above, _<username>_ is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores. In this example, we  have called the image **samtools**, and have tagged it as **v1**. If the commit is successful, you will see a message similar to this:
 
     sha256:4dcd3c6911776ba0417e322dd40d0d4881e1806f9b3027516888798b21b8203f
 
@@ -93,7 +104,9 @@ Push the image to the image registry
 
     docker push images.sbgenomics.com/<username>/samtools:v1
 
-If the commit is successful, you will see several messages, ending with a message similar to this:
+where _<username>_ is your platform username, modified if necessary, as above.
+
+If the push is successful, you will see several messages, ending with a message similar to this:
 
     v1: digest: sha256:64a47b5dcdb95a4b6184e880365694b40e1cd85e4151074a11ba1f37c8b56f1f size: 1570
 
