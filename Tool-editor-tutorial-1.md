@@ -186,6 +186,7 @@ We need to specify the name of the output file as an input port (the string is *
 In the **Input ports** section of the tool editor, click **Add an Input**. An input port is added, with a default name of **input**, and the object inspector opens on the right hand side showing the properties of the input.
 
 In the object inspector:
+
 - Select **Required**. This will be a mandatory input.
 - Set **Id** to **sorted\_file\_name**.
 - Set **Type** to **String**.
