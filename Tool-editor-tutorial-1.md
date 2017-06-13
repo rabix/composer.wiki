@@ -40,12 +40,12 @@ To keep the example simple, we will use the default values for most parameters a
 The command breaks down as follows:
 
 - **samtools sort**: the command and subcommand. This corresponds to the _base command_.
-- **-O bam** the format of the output file. As we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an _argument_.
-- **-T tmp_**: the prefix to use for the temporary files. Again,as we are hard-coding this rather than allowing the user to specify it when the tool is run, this is an _argument_.
-- **-o \<sorted-bam-file.bam\>**: the name of the output file to generate. We want to allow the user to specify a the name of the output file as an input to the command, so this is an _input port_ (the file that is generated will be an _output port_).
+- **-O bam** the format of the output file. As we are hard-coding this rather than allowing the user to specify it when the tool is run, so this is an _argument_.
+- **-T tmp_**: the prefix to use for the temporary files. Again,as we are hard-coding this rather than allowing the user to specify it when the tool is run, so this is an _argument_.
+- **-o \<sorted-bam-file.bam\>**: the name of the output file to generate. We want to allow the user to specify the name of the output file as an input to the command, so this is an _input port_. Note that the file that is generated will be an _output port_.
 - **\<input-bam-file.bam\>**: the BAM file to be sorted. We want to allow the user to specify this file as an input to the command, so this is an _input port_.
 
-Alternatively, we could use a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions) to derive the output file name from the input file name. For example, we could set the output file name to **<input-bam-file>\_sorted.bam** where _\<input-bam-file\>_ is the first part of the input file name. In this case, when the tool is run, the user will no longer need to specify a value for the output filename. So the output filename parameter is no longer an input port (specified when the tool is run) but an argument containing a dynamic expression (either fixed, or derived automatically from other information). We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool-editor-tutorial-2).
+Alternatively, we could use a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions) to derive the output file name from the input file name. For example, we could set the output file name to **\<input-bam-file>\_sorted.bam** where _\<input-bam-file\>_ is the first part of the input file name. In this case, when the tool is run, the user will no longer need to specify a value for the output filename. So the output filename parameter is no longer an input port (specified when the tool is run) but an argument containing a dynamic expression (either fixed, or derived automatically from other information). We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool-editor-tutorial-2).
 
 #### Step 2: Create the docker image
 
@@ -59,7 +59,7 @@ to create a Docker container from the **ubuntu** base image. In this case we are
 
 The terminal prompt changes to **root@\<containerid\>** where _\<containerid>_ is a unique id for the Docker container you are creating. Make a note of **\<containerid>** as you will need it shortly.
 
-Load the image with the tools you need. In this case, you need to enter the following commands to download and build **samtools**
+Load the image with the tools you need. In this case, you need to enter the following commands to download and build **samtools**.
 
     # Update the package index inside the container
     apt-get update
@@ -77,10 +77,13 @@ Load the image with the tools you need. In this case, you need to enter the foll
     make install
 
 Test that the **samtools** executable has been installed and built successfully. Enter
-    samtools --version
-and verify that the version information for `samtools` is displayed.
 
-Exit the container (remember to make a note of the container id):
+    samtools --version
+
+and verify that the version information for **samtools** is displayed.
+
+Exit the container (remember to make a note of the container id).
+
     exit
 
 #### Step 3: Save the docker image
@@ -97,7 +100,7 @@ Commit the image to the repository as follows:
 
     docker commit <containerid> images.sbgenomics.com/<username>/samtools:v1
 
-where _<containerid>_ is the containerid you made a note of above, _<username>_ is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores. In this example, we  have called the image **samtools**, and have tagged it as **v1**. If the commit is successful, you will see a message similar to this:
+where _\<containerid>_ is the containerid you made a note of above, _\<username>_ is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores. In this example, we  have called the image **samtools**, and have tagged it as **v1**. If the commit is successful, you will see a message similar to this:
 
     sha256:4dcd3c6911776ba0417e322dd40d0d4881e1806f9b3027516888798b21b8203f
 
@@ -105,53 +108,64 @@ Push the image to the image registry
 
     docker push images.sbgenomics.com/<username>/samtools:v1
 
-where _<username>_ is your platform username, modified if necessary, as above.
+where _\<username>_ is your platform username, modified if necessary, as above.
 
 If the push is successful, you will see several messages, ending with a message similar to this:
 
     v1: digest: sha256:64a47b5dcdb95a4b6184e880365694b40e1cd85e4151074a11ba1f37c8b56f1f size: 1570
 
-You can see a list of common Docker commands [here](http://docs.sevenbridges.com/docs/core-docker-commands).
+If you want to know more about Docker commands, you will find a list of common Docker commands [here](http://docs.sevenbridges.com/docs/core-docker-commands).
 
 #### Step 4: Describe samtools sort in the tool editor
 
 To describe samtools sort in the tool editor, you need to to:
-[create a new tool]()
-[specify the docker image]()
-[specify the base command]()
-[specify the arguments]()
-[specify the input ports]()
-[specify the output ports]()
-[save the tool]().
+
+xxx - still deciding how to lay this bit out
+
+- [create a new tool]()
+- [specify the docker image]()
+- [specify the base command]()
+- [specify the arguments]()
+- [specify the input ports]()
+- [specify the output ports]()
+- [save the tool]().
 
 ### Create a new tool
 
 In Rabix Composer, click __+__, then select __Create a command line tool__. Enter the following:
-App Name: samtools-sort
-CWL version: sbg:draft-2
-App Type: Command line tool
-Destination Folder: Select Choose a local folder, and select a folder in your local workspace. Leave the default Save As name as samtools-sort.cwl. Click Done, then Create to create the tool. The tool editor opens.
+
+- **App Name**: samtools-sort
+- **CWL version**: sbg:draft-2
+- **App Type**: Command line tool
+- **Destination Folder**: Select **Choose a local folder**, and select a folder in your local workspace. Leave the default **Save As** name as **samtools-sort.cwl**. Click **Done**
+
+Click **Create** to create the tool. The tool editor opens.
 
 ### Specify the Docker image
 
-In the Docker Image section of the tool editor, set Docker repository to images.sbgenomics.com/<username>/samtools:v1 where <username> is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores.
+In the Docker Image section of the tool editor, set **Docker repository** to **images.sbgenomics.com/\<username>/samtools:v1** where _\<username>_ is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores.
 
 ### Specify the base command
 
-In the Base Command section of the tool editor, enter samtools sort.
-Click Preview at the bottom right to open a preview pane showing a preview of the command we are building up. You should see samtools sort in the preview pane.
+In the **Base Command** section of the tool editor, enter **samtools sort**.
+Click **Preview** at the bottom right to open a preview pane showing a preview of the command we are building up. You should see **samtools sort** in the preview pane.
 
 ### Specify the arguments
 
-In the Arguments section of the tool editor, click Add an Argument. An argument is added and the object inspector opens on the right hand side showing the properties of the argument.
-As mentioned in the [introduction](#Introduction to samtools sort), we need to specify the output file format to generate as a fixed argument (the string is -O bam). To do this, in the object inspector:
-Leave CommandLineBinding selected
-Set Prefix to -O
-Set Expression to bam
-Leave Separate Value and Prefix selected (the syntax requires a space between the prefix and the expression)
-Leave Position set to 0 (as long as this argument is after the base command at the beginning of the command line and before the input file at the end of the command line, the actual position relative to the other items on the command line doesn’t matter).
+We need to specify the output file format to generate as a fixed argument (the string is **-O bam**).
+
+In the **Arguments** section of the tool editor, click **Add an Argument**. An argument is added and the object inspector opens on the right hand side showing the properties of the argument.
+
+In the object inspector:
+
+Leave **CommandLineBinding** selected
+Set **Prefix** to **-O**
+Set **Expression** to **bam**
+Leave **Separate Value and Prefix** selected (the syntax requires a space between the prefix and the expression)
+Leave **Position** set to **0** (as long as this argument is after the base command at the beginning of the command line and before the input file at the end of the command line, the actual position relative to the other items on the command line doesn’t matter).
 In the preview pane you should see samtools sort -O bam.
-As mentioned in the [introduction](#Introduction to samtools sort), we need to specify the temporary file prefix as a fixed argument (the string is -T tmp_). To do this, in the Arguments section of the tool editor, click Add an Argument. Then, in the object inspector:
+
+As mentioned in the [introduction](#Introduction to samtools sort), we need to specify the temporary file prefix as a fixed argument (the string is -T tmp_). To do this, in the **Arguments** section of the tool editor, click **Add an Argument**. Then, in the object inspector:
 Leave CommandLineBinding selected.
 Set Prefix to -T
 Set Expression to tmp_
