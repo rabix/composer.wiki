@@ -12,15 +12,15 @@ __[2]__ Navigation pane showing (in this example) the public apps on the platfor
 
 __[3]__ Tabs for open workflows and tools.
 
-__[4]__ Tabs for workflow editor views (__App Info__, __Graph__ and __Code__)
+__[4]__ Tabs for workflow editor views (__App Info__, __Graph__ and __Code__).
 
-__[5]__ Commands available for platform apps (__Open on Platform__, __Save__ and __View Revisions__)
+__[5]__ Commands available for platform apps (__Open on Platform__, __Save__ and __View Revisions__).
 
 __[6]__ Workflow editor pane showing a public workflow from the platform, __RSEM 1.2.31 Workflow With Star Aligner__.
 
-__[7]__ Object inspector for tool node __RSEM Prepare Reference__ in the workflow
+__[7]__ Object inspector for tool node __RSEM Prepare Reference__ in the workflow.
 
-__[8]__ Editor functions (![Plus icon](Images/Plus.png) iii to zoom in, ![Minus icon](Images/Minus.png) iii to zoom out, ![Fit image icon](Images/Fit image.png)iii to fit the image to the screen, ![Redraw layout icon](Images/Redraw layout.png) iii to redraw the layout and ![Cut icon](Images/Cut.png) iii to delete the selected item from the workflow).
+__[8]__ Editor functions (![Plus icon](Images/Plus.png) to zoom in, ![Minus icon](Images/Minus.png) to zoom out, ![Fit image icon](Images/Fit image.png) to fit the image to the screen, ![Redraw layout icon](Images/Redraw layout.png) to redraw the layout and ![Cut icon](Images/Cut.png) to delete the selected item from the workflow).
 
 __[9]__ Workflow status bar, showing the CWL version and the error state.
 
@@ -34,7 +34,7 @@ The __App Info__ view allows you to see and set general information about the wo
 
 #### Creating a workflow
 
-To create a workflow, click ![Plus icon](Images/Plus.png) iii at the far right of the editor tabs, select __Create a Workflow__, then follow the instructions.
+To create a workflow, click ![Plus icon](Images/Plus.png) at the far right of the editor tabs, select __Create a Workflow__, then follow the instructions.
 
 You can choose whether to create the workflow in your local workspace or in a platform project. You can also choose whether to use the older CWL __sbg:draft-2__ version, or the latest CWL __v1.0__ version. If you create a local workflow, you can choose whether to use YAML format (file extension __.cwl__) or JSON format (file extension __.json__). Platform workflows are always created as JSON.
 

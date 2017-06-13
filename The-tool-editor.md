@@ -20,7 +20,7 @@ __[6]__ Tool editor pane. In this example, it shows a local workflow under devel
 
 __[7]__ Object inspector for node for one of the input ports being described in the tool editor. The items shown here vary depending on the object that has been selected, and in some cases, on other selections in the object inspector.
 
-__[8]__ Preview pane showing a preview of the command that is being built up in the tool editor
+__[8]__ Preview pane showing a preview of the command that is being built up in the tool editor.
 
 __[9]__ Tool status bar, showing the CWL version and error state. For tools, this area also has a toggle to show and hide the preview pane.
 

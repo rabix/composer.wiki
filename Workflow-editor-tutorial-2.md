@@ -2,8 +2,6 @@
 
 ### Creating and executing a workflow locally and on the platform
 
-Don't forget to fix the images!!!
-
 #### Time to complete
 
 10 minutes plus platform execution time (approximately 5 minutes).
@@ -41,7 +39,7 @@ Click __Create__ to create the local workflow. The new workflow opens in the __G
 
 #### Step 2: Use the visual editor to add the FastQC and SBG Html2b64 tools to the workflow
 
-In the navigation pane, click __Public Apps__ and enter __FastQC__ in the search box. Select the tool called __FastQC__ and drag it from the left-hand side to the workflow canvas (tools have this icon ![Tool icon](Images/Tool.png) iiii). The __FastQC__ tool is placed on the workflow canvas with one input port and one output port.
+In the navigation pane, click __Public Apps__ and enter __FastQC__ in the search box. Select the tool called __FastQC__ and drag it from the left-hand side to the workflow canvas (tools have this icon ![Tool icon](Images/Tool.png)). The __FastQC__ tool is placed on the workflow canvas with one input port and one output port.
 
 Repeat the process to add __SBG Html2b64__ (also listed in the __Public Apps__ tab).
 
@@ -57,7 +55,7 @@ Click __Step__. You will see some information about this step in the workflow (t
 
 #### Step 4: Connect the tools and add workflow inputs and outputs
 
-Remember you can delete tools, connections, inputs and outputs using the __Backspace__ key or the scissors icon ![Cut icon](Images/Cut.png) iii at the bottom right of the workflow editor, and undo the deletion using __Edit > Undo__.
+Remember you can delete tools, connections, inputs and outputs using the __Backspace__ key or the scissors icon ![Cut icon](Images/Cut.png) at the bottom right of the workflow editor, and undo the deletion using __Edit > Undo__.
 
 Hover over the tool input port of __FASTQC__ (labelled __Input file__) and drag it to the left to add a workflow input labelled __input_fastq__.
 
@@ -69,7 +67,7 @@ Finally, go back to __FASTQC__, hover over the output port again, and drag to cr
 
 Your workflow should now look like this.
 
-![Example workflow](Images/Workflow tutorial 1.png) iiii
+![Example workflow](Images/Workflow tutorial 1.png)
 
 #### Step 5: Scatter the output from FastQC into multiple instances of SBG Html2b64
 
@@ -79,7 +77,7 @@ To scatter the input into __SBG Html2b64__, double-click on __SBG Html2b64__ in 
 
 #### Step 6: Save the workflow
 
-Click the __Save__ icon ![Save icon](Images/Save.png) iii at the top right of the workflow canvas, then click __My Apps__ in the navigation pane. You will see the workflow you have just created in your local workspace.
+Click the __Save__ icon ![Save icon](Images/Save.png) at the top right of the workflow canvas, then click __My Apps__ in the navigation pane. You will see the workflow you have just created in your local workspace.
 
 #### Step 7: Get local copies of the platform files needed for the workflow
 
@@ -113,9 +111,9 @@ twice, once for each of the two output files that were created, followed by some
 
 When you are happy that the workflow runs as you expect locally, you can publish it to the platform and run it with real data. We will use the same paired-end reads to test the tool on the platform. If you followed [workflow editor tutorial 1](Workflow-editor-tutorial-1), you have already copied them from the public reference files to the project. If not, copy these files to your platform project now (see [workflow editor tutorial 1, step 8](Workflow-editor-tutorial-1#creating-and-executing-a-workflow-on-the-platform_step-8-get-sample-data-files-needed-to-test-the-workflow)).
 
-To publish the workflow to the platform, in Rabix Composer, in your local files, open the __Tutorial2__ app. Click the __Publish to Platform__ icon ![Publish to platform icon](Images/Publish to platform.png) iii to publish it to the platform. Specify an __App Name__ of your choice and the __Destination Project__ project that you used in Tutorial 1, then click __Publish__. The tool is copied to the platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
+To publish the workflow to the platform, in Rabix Composer, in your local files, open the __Tutorial2__ app. Click the __Publish to Platform__ icon ![Publish to platform icon](Images/Publish to platform.png) to publish it to the platform. Specify an __App Name__ of your choice and the __Destination Project__ project that you used in Tutorial 1, then click __Publish__. The tool is copied to the platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
 
-In Rabix Composer, open the platform copy of the tool, then click ![Open on platform icon](Images/Open on platform.png) iiii to open the app on platform. From here, click __Run__ to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
+In Rabix Composer, open the platform copy of the tool, then click ![Open on platform icon](Images/Open on platform.png) to open the app on platform. From here, click __Run__ to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
 
 You will see warning messages on the __Set Input Data__ tab because no inputs have been specified yet. Click __Select Files__, and select __merged-tumor.converted.pe\_1.fastq__ and __merged-tumor.converted.pe\_2.fastq__. Click __Save__.
 

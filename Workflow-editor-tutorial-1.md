@@ -30,7 +30,7 @@ Before starting this tutorial, you need to:
 
 #### Step 1: View the apps available on the platform
 
-Open Rabix Composer. In the navigation pane, click __Public Apps__ to see a list of all the public apps available on the platform. You can organize the apps by toolkit or by category, or you can search for an app  by name or partial name. Apps may be tools (shown as ![Tool icon](Images/Tool.png) iii) or workflows (shown as ![Workflow icon](Images/Workflow.png) iii).
+Open Rabix Composer. In the navigation pane, click __Public Apps__ to see a list of all the public apps available on the platform. You can organize the apps by toolkit or by category, or you can search for an app  by name or partial name. Apps may be tools (shown as ![Tool icon](Images/Tool.png)) or workflows (shown as ![Workflow icon](Images/Workflow.png)).
 
 In the left-hand navigation pane, click __My Apps__ to see your local files and your projects on the platform. In the __Local Files__ section you will see all the files you have in your local workspace, not just the tools and workflows. In the __Platform__ section you will see all the projects you can access on the platform. Click on a project to see the apps available in that project.
 
@@ -48,7 +48,7 @@ Click __Create__ to create the workflow on the platform. The new workflow opens 
 
 #### Step 3: Use the visual editor to add the FastQC tool to the workflow
 
-In the navigation pane, click __Public Apps__ and enter __FastQC__ in the search box. Select the tool called __FastQC__ and drag it from the left-hand side to the workflow canvas (tools have this icon ![Tool icon](Images/Tool.png) iiii). The __FastQC__ tool is placed on the workflow canvas with one input port and one output port.
+In the navigation pane, click __Public Apps__ and enter __FastQC__ in the search box. Select the tool called __FastQC__ and drag it from the left-hand side to the workflow canvas (tools have this icon ![Tool icon](Images/Tool.png)). The __FastQC__ tool is placed on the workflow canvas with one input port and one output port.
 
 Hover over the tool to see the name of each port.
 
@@ -58,7 +58,7 @@ Inputs and outputs allow us to specify the workflow input and output when the wo
 
 Hover over the tool input port (labelled __Input file__) and drag it to the left until you see a dotted circle. Release it to add a workflow input labelled __input_fastq__. Repeat the action for the tool output port (labelled __Report Zip__) to add a workflow output __report_zip__.
 
-__Tip__: If you want to delete a tool, connection, input or output from the workflow canvas, click it, then press the __Backspace__ key on your keyboard, or click the scissors icon ![Cut icon](Images/Cut.png) iii at the bottom right of the workflow editor. You can undo the deletion (or any other action) by selecting __Edit > Undo__ from the main menu.
+__Tip__: If you want to delete a tool, connection, input or output from the workflow canvas, click it, then press the __Backspace__ key on your keyboard, or click the scissors icon ![Cut icon](Images/Cut.png) at the bottom right of the workflow editor. You can undo the deletion (or any other action) by selecting __Edit > Undo__ from the main menu.
 
 #### Step 5: Inspect the CWL code for the workflow
 
@@ -66,11 +66,11 @@ In the workflow editor, click __Code__ to see the CWL for this workflow. It is p
 
 #### Step 6: Save the workflow
 
-Click the __Save__ icon ![Save icon](Images/Save.png) iiii at the top right of the workflow canvas, add a revision note, then click __Publish__ to publish the app to the Platform.
+Click the __Save__ icon ![Save icon](Images/Save.png) at the top right of the workflow canvas, add a revision note, then click __Publish__ to publish the app to the Platform.
 
 #### Step 7: View the workflow on the platform
 
-In the workflow editor, click the __Open on Platform__ icon ![Open on platform icon](Images/Open on platform.png) iii to open the app in the platform workflow editor. You can also open your app directly on the platform (you will find your app on the __Apps__ tab of the project you created it in). Note that the platform workflow editor shows additional input ports for FastQC, because these are optional ports, and by default, Rabix Composer only shows mandatory ports to avoid clutter.
+In the workflow editor, click the __Open on Platform__ icon ![Open on platform icon](Images/Open on platform.png) to open the app in the platform workflow editor. You can also open your app directly on the platform (you will find your app on the __Apps__ tab of the project you created it in). Note that the platform workflow editor shows additional input ports for FastQC, because these are optional ports, and by default, Rabix Composer only shows mandatory ports to avoid clutter.
 
 #### Step 8: Get sample data files needed to test the workflow
 
@@ -78,7 +78,7 @@ To test the workflow on the platform, we are going to use paired-end read files,
 
 #### Step 9: Run the workflow on the platform
 
-In the workflow editor, click the __Open on Platform__ icon ![Open on platform icon](Images/Open on platform.png)iii to open the app in the platform workflow editor.
+In the workflow editor, click the __Open on Platform__ icon ![Open on platform icon](Images/Open on platform.png) to open the app in the platform workflow editor.
 
 In the platform workflow editor, click __Run__ (top left of the workflow editor). This prepares a task to run the workflow, but, despite the name, doesn’t actually run it. A draft task is created, and shows an error for the __#input_fastq__ parameter. This simply means you must supply a value for this parameter before you can run the task.
 
