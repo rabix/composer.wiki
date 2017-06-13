@@ -256,7 +256,7 @@ followed by some information about the task, and the location of the output file
 
 When you are happy that the tool is working, you can publish it to the platform and run it with real data. Before doing this, ensure you have added at least one platform project to your workspace.
 
-We are going to use a typical BAM file from the 1000 Genomes project to test the tool on the platform, so first you need to copy it to your project. On the platform, select __Data > Public Reference files__ and enter __NA12878.ga2.exome.maq.raw.bam__ in the search box. Note that this is a far bigger file than we used above, and the task will take longer to run (around 150 minutes).
+We are going to use a typical BAM file from the 1000 Genomes project to test the tool on the platform, so first you need to copy it to your project. On the platform, select __Data > Public Reference files__ and enter __NA12878.ga2.exome.maq.raw.bam__ in the search box. Note that this is a far bigger file than we used above, and the task will take longer to run (around 75 minutes).
 
 __Note__: If you prefer, you could use the paired end read file we used to test the tool locally instead, as this will return a result in a few minutes. If so, search for __G26234.HCC1187\_1M.aligned.bam__ instead.
 
