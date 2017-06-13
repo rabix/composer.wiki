@@ -15,9 +15,9 @@ In this tutorial, we will:
 * create a local workflow containing two public tools, their inputs, outputs and connections
 * learn about some additional features of the workflow editor
 * use Rabix Executor to run and test our workflow locally  
-* upload our workflow to the platform, execute it there, then view the output data graphically
+* upload our workflow to the platform, execute it there, then view the output data graphically.
 
-As before, we will use __FASTQC__, which reads a set of sequence files and produces a quality report for each one as a zip file. We will connect the output zip files from __FASTQC__ to __SBG Html2b64__, which converts the quality data into b64html format, which can be displayed graphically.
+As before, we will use __FASTQC__, which reads a set of sequence files and produces a quality report for each one as a zip file. We will connect the output zip files from __FASTQC__ to __SBG Html2b64__, which converts the quality data into __b64html__ format, which can be displayed graphically.
 
 #### Prerequisites
 
@@ -26,7 +26,7 @@ Before starting this tutorial, you need to:
 * [Install Rabix Composer](getting-started#installing-rabix-composer)
 * Set up Rabix Composer
     * [add a local workspace](getting-started#adding-a-local-workspace)
-    * [connect a platform account and add at least one platform project to your workspace](getting-started#adding-a-local-workspace)
+    * [connect a platform account and add at least one platform project to your workspace](getting-started#connecting-a-platform-account)
 * [Install Rabix Executor and pre-requisites](https://github.com/rabix/bunny).
 
 #### Step 1: Use Rabix Composer to create a local workflow
@@ -57,7 +57,7 @@ Click __Step__. You will see some information about this step in the workflow (t
 
 #### Step 4: Connect the tools and add workflow inputs and outputs
 
-Remember you can delete tools, connections, inputs and outputs using the __Backspace__ key, and undo the deletion using __Edit > Undo__.
+Remember you can delete tools, connections, inputs and outputs using the __Backspace__ key or the scissors icon iii at the bottom right of the workflow editor, and undo the deletion using __Edit > Undo__.
 
 Hover over the tool input port of __FASTQC__ (labelled __Input file__) and drag it to the left to add a workflow input labelled __input_fastq__.
 
@@ -65,7 +65,7 @@ Hover over the __FASTQC__ output port, and start dragging as before. But this ti
 
 Hover over the __SBG Html2b64__ output port and drag it to create a workflow output. This will be the final output of the workflow, formatted in a way that can be displayed graphically on the platform.
 
-Finally, go back to __FASTQC__, hover over the output port again, and drag to create another workflow output. This means that your intermediate zip file will also be saved. In a more complex workflow, saving intermediate files can make debugging easier.
+Finally, go back to __FASTQC__, hover over the output port again, and drag to create another workflow output. This means that your intermediate zip file will also be saved as a workflow output. In a more complex workflow, saving intermediate files can make debugging easier.
 
 Your workflow should now look like this.
 
@@ -83,13 +83,13 @@ Click the __Save__ icon iii at the top right of the workflow canvas, then click 
 
 #### Step 7: Get local copies of the platform files needed for the workflow
 
-We’ll download the paired end read files we used in the [workflow editor tutorial 1](http://127.0.0.1:4567/Workflow-editor-tutorial-1). On the platform, select Data > Public Reference files and enter merged-tumor.converted in the search box. You should see two files, __merged-tumor.converted.pe\_1.fastq__ and __merged-tumor.converted.pe\_2.fastq__. Select both files then click __Download__ and save them to your local workspace.
+We’ll download a local copy of the paired end read files we used in the [workflow editor tutorial 1](http://127.0.0.1:4567/Workflow-editor-tutorial-1). On the platform, select __Data > Public Reference files__ and enter ~__merged-tumor.converted__ in the search box. You should see two files, __merged-tumor.converted.pe\_1.fastq__ and __merged-tumor.converted.pe\_2.fastq__. Select both files then click __Download__ and save them to your local workspace.
 
 #### Step 8: Run the workflow locally using Rabix Executor
 
 Open a terminal window in the folder where you downloaded Rabix Executor. To run it, we will use the following format of the command
 
-./rabix _<app-name>_ -- \{--_<input-id>_ _<input-value>_} . . .
+    ./rabix _<app-name>_ -- \{--_<input-id>_ _<input-value>_} . . .
 
 where _<app-name>_ is the name of the tool we are testing, _<input-id>_ is the id of a tool input ports, and _<input-value>_ is the value we want to assign to that port.
 

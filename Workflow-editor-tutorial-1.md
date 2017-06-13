@@ -26,7 +26,7 @@ Before starting this tutorial, you need to:
 * [Install Rabix Composer](getting-started#installing-rabix-composer)
 * Set up Rabix Composer
     * [add a local workspace](getting-started#adding-a-local-workspace)
-    * [connect a platform account and add at least one platform project to your workspace](getting-started#adding-a-local-workspace) .
+    * [connect a platform account and add at least one platform project to your workspace](getting-started#connecting-a-platform-account).
 
 #### Step 1: View the apps available on the platform
 
@@ -58,7 +58,7 @@ Inputs and outputs allow us to specify the workflow input and output when the wo
 
 Hover over the tool input port (labelled __Input file__) and drag it to the left until you see a dotted circle. Release it to add a workflow input labelled __input_fastq__. Repeat the action for the tool output port (labelled __Report Zip__) to add a workflow output __report_zip__.
 
-__Tip__: If you want to delete a tool, connection, input or output from the workflow canvas, click it, then press the __Backspace__ key on your keyboard, or click the scissors icon iii at the botton right of the workflow editor. You can undo the deletion (or any other action) by selecting __Edit > Undo__ from the main menu.
+__Tip__: If you want to delete a tool, connection, input or output from the workflow canvas, click it, then press the __Backspace__ key on your keyboard, or click the scissors icon iii at the bottom right of the workflow editor. You can undo the deletion (or any other action) by selecting __Edit > Undo__ from the main menu.
 
 #### Step 5: Inspect the CWL code for the workflow
 
