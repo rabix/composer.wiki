@@ -88,7 +88,7 @@ Exit the container (remember to make a note of the container id).
 
 #### Step 3: Save the docker image
 
-To save the container as an image in the Seven Bridges image repository, at the terminal, enter
+To save the container as an image in the Seven Bridges image repository, in the terminal window, enter
 
     docker login images.sbgenomics.com
 
@@ -100,7 +100,7 @@ Commit the image to the repository as follows:
 
     docker commit <containerid> images.sbgenomics.com/<username>/samtools:v1
 
-where _\<containerid>_ is the containerid you made a note of above, _\<username>_ is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores. In this example, we  have called the image **samtools**, and have tagged it as **v1**. If the commit is successful, you will see a message similar to this:
+where _\<containerid>_ is the containerid you made a note of above, _\<username>_ is your platform username, modified if necessary to be all in lowercase, and with any hyphens or full stops replaced by underscores. In this example, we  have called the image **samtools**, and have tagged it as **v1**. If the commit is successful, you will see a message similar to this:
 
     sha256:4dcd3c6911776ba0417e322dd40d0d4881e1806f9b3027516888798b21b8203f
 
@@ -120,7 +120,7 @@ If you want to know more about Docker commands, you will find a list of common D
 
 To describe samtools sort in the tool editor, you need to to:
 
-xxx - still deciding how to lay this bit out
+xxx - still deciding how to lay this bit out. The links don't work either.
 
 - [create a new tool]()
 - [specify the docker image]()
@@ -134,10 +134,10 @@ xxx - still deciding how to lay this bit out
 
 In Rabix Composer, click __+__, then select __Create a command line tool__. Enter the following:
 
-- **App Name**: samtools-sort
-- **CWL version**: sbg:draft-2
-- **App Type**: Command line tool
-- **Destination Folder**: Select **Choose a local folder**, and select a folder in your local workspace. Leave the default **Save As** name as **samtools-sort.cwl**. Click **Done**
+- **App Name**: enter **samtools-sort**
+- **CWL version**: enter **sbg:draft-2**
+- **App Type**: select **Command line tool**
+- **Destination Folder**: select **Choose a local folder**, and select a folder in your local workspace. Leave the default **Save As** name as **samtools-sort.cwl**. Click **Done**
 
 Click **Create** to create the tool. The tool editor opens.
 
@@ -152,71 +152,91 @@ Click **Preview** at the bottom right to open a preview pane showing a preview o
 
 ### Specify the arguments
 
-We need to specify the output file format to generate as a fixed argument (the string is **-O bam**).
+We need to specify the output file format as a fixed argument (the string is **-O bam**).
 
 In the **Arguments** section of the tool editor, click **Add an Argument**. An argument is added and the object inspector opens on the right hand side showing the properties of the argument.
 
 In the object inspector:
 
-Leave **CommandLineBinding** selected
-Set **Prefix** to **-O**
-Set **Expression** to **bam**
-Leave **Separate Value and Prefix** selected (the syntax requires a space between the prefix and the expression)
-Leave **Position** set to **0** (as long as this argument is after the base command at the beginning of the command line and before the input file at the end of the command line, the actual position relative to the other items on the command line doesn’t matter).
-In the preview pane you should see samtools sort -O bam.
+xxxx slightly different format to section above. Make consistent with Workflow editor as far as possible
 
-As mentioned in the [introduction](#Introduction to samtools sort), we need to specify the temporary file prefix as a fixed argument (the string is -T tmp_). To do this, in the **Arguments** section of the tool editor, click **Add an Argument**. Then, in the object inspector:
-Leave CommandLineBinding selected.
-Set Prefix to -T
-Set Expression to tmp_
-Leave Separate Value and Prefix selected (the syntax requires a space between the prefix and the expression)
-Leave Position set to 0 (as long as this argument is after the base command at the beginning of the command line and before the input file at the end of the command line, the actual position relative to the other items on the command line doesn’t matter).
-In the preview pane you should see samtools sort -O bam -T tmp.
+- Leave **CommandLineBinding** selected
+- Set **Prefix** to **-O**
+- Set **Expression** to **bam**
+- Leave **Separate Value and Prefix** selected (the syntax requires a space between the prefix and the expression)
+- Leave **Position** set to **0** (as long as this argument is after the base command at the beginning of the command line and before the input file at the end of the command line, the actual position relative to the other items on the command line doesn’t matter).
+-
+In the preview pane you should see **samtools sort -O bam**.
+
+We also need to specify the temporary file prefix as a fixed argument (the string is **-T tmp\_**).
+
+In the **Arguments** section of the tool editor, click **Add an Argument**. Then, in the object inspector:
+
+- Leave **CommandLineBinding** selected.
+- Set **Prefix** to **-T**
+- Set **Expression** to **tmp_**
+- Leave **Separate Value and Prefix** selected (the syntax requires a space between the prefix and the expression)
+- Leave **Position** set to **0** (as long as this argument is after the base command at the beginning of the command line and before the input file at the end of the command line, the actual position relative to the other items on the command line doesn’t matter).
+
+In the preview pane you should see **samtools sort -O bam -T tmp**.
 
 ### Specify the input ports
 
-In the Input ports section of the tool editor, click Add an Input. An input port is added, with a default name of input, and the object inspector opens on the right hand side showing the properties of the input.
-As mentioned in the [introduction](#Introduction to samtools sort), we need to specify the name of the output file as an input port (as -o <sorted-bam-file>.bam). To do this, in the object inspector:
-Select Required. This will be a mandatory input.
-Set Id to sorted_file_name.
-Set Type to String.
-Leave Allow array as well as single item unselected.
-Select Include in Command Line.
-Leave Value blank. This is where we could insert a dynamic expression to derive the name as a function of the input file name if we wanted to. Because we have left this blank, the user of the tool will be asked to specify a value when the tool executes.
-Set Position to 0 (as long as this is after the base command at the beginning of the command line and before the input file at the end of the command line, the actual position relative to the other items on the command line doesn’t matter).
-Set Prefix to -o.
-Leave Separate Value and Prefix selected.
-Expand the Description drop-down, and set Label to Sorted file name. Add a Description if you like. When the tool is placed in a workflow, the Label is displayed against the output port (if not supplied, the Id is used instead).
-In the preview pane, you should see samtools sort -O bam -T tmp -o sorted_file_name.
-To specify a dummy value, instead of the placeholder value, sorted_file_name, click the Test tab, and in the Uncategorised section, for sorted-file-name enter sorted.bam.
-In the preview pane, you should now see samtools sort -O bam -o sorted.bam. Click Visual to go back to the tool editor.
-We also need to specify the input file as an input port. In the Input ports section of the tool editor, click Add an Input. In the object inspector:
-Select Required.
-Set Id to input_bam_file.
-Set Type to File.
-Leave Value blank.
-Set Position to 1 (this must appear in the command line after the other arguments and inputs).
-Leave Prefix blank.
-Leave Separate Value and Prefix selected.
-Expand the Description drop-down, and set Label to Input BAM file. Add a Description if you like. Set File types to BAM (only valid in CWL v1.0 workflows). When the tool is placed in a workflow, the Label is displayed against the output port (if not supplied, the Id is used instead). For CWL V1.0 tools only, File types allows the workflow editor  to check that output nodes are connected to input nodes of the correct type.
-In the preview pane, you should see samtools sort -O bam -T tmp -o sorted.bam /path/to/input.ext.
-To specify a dummy value instead of the placeholder value, /path/to/input.ext, click the Test tab, and in the Uncategorised section, for input_bam_file enter unsorted.bam.
-In the preview pane, you should now see samtools sort -O bam -o sorted.bam unsorted.bam, which is the command we were trying to generate. Click Visual to go back to the tool editor.
+We need to specify the name of the output file as an input port (the string is **-o <sorted-bam-file>.bam**).
+
+In the **Input ports** section of the tool editor, click **Add an Input**. An input port is added, with a default name of **input**, and the object inspector opens on the right hand side showing the properties of the input.
+
+In the object inspector:
+- Select **Required**. This will be a mandatory input.
+- Set **Id** to **sorted_file_name**.
+- Set **Type** to **String**.
+- Leave **Allow array as well as single item** unselected.
+- Select **Include in Command Line**.
+- Leave **Value** blank. This is where we could insert a dynamic expression to derive the name as a function of the input file name if we wanted to. Because we have left this blank, the user of the tool will be asked to specify a value when the tool executes.
+- Set **Position** to **0** (as long as this part of the command is after the base command at the beginning of the command line and before the input file at the end of the command line, the actual position relative to the other items on the command line doesn’t matter).
+- Set **Prefix** to **-o**.
+- Leave **Separate Value and Prefix** selected.
+- Expand the **Description** drop-down, and set **Label** to **Sorted file name**. Add a Description if you like. When the tool is placed in a workflow, the Label is displayed against the output port (if not supplied, the Id is used instead).
+
+In the preview pane, you should see **samtools sort -O bam -T tmp -o sorted_file_name**.
+
+- To specify a dummy value, instead of the placeholder value, sorted_file_name, click the **Test** tab, and in the **Uncategorised** section, for **sorted-file-name** enter **sorted.bam**.
+
+- In the preview pane, you should now see **samtools sort -O bam -o sorted.bam**. Click **Visual** to go back to the tool editor.
+
+We also need to specify the input file as an input port. In the **Input ports** section of the tool editor, click **Add an Input**.
+
+In the object inspector:
+- Select **Required**.
+- Set **Id** to **input_bam_file**.
+- Set **Type** to **File**.
+- Leave **Value** blank.
+- Set **Position** to **1** (this must appear in the command line after the other arguments and inputs).
+- Leave **Prefix** blank.
+- Leave **Separate Value and Prefix** selected.
+- Expand the **Description** drop-down, and set **Label** to **Input BAM file**. Add a Description if you like. Set **File types** to **BAM** (only valid for CWL v1.0 workflows). When the tool is placed in a workflow, the **Label** is displayed against the inout port (if not supplied, the Id is used instead). For CWL V1.0 tools only, File types allows the workflow editor to check that output nodes are connected to input nodes of the correct type.
+
+In the preview pane, you should see **samtools sort -O bam -T tmp -o sorted.bam /path/to/input.ext**. Click **Visual** to go back to the tool editor.
+
+- To specify a dummy value instead of the placeholder value, **/path/to/input.ext**, click the **Test** tab, and in the **Uncategorised** section, for i**nput_bam_file** enter unsorted.bam.
+
+In the preview pane, you should now see **samtools sort -O bam -o sorted.bam unsorted.bam**, which is the command we wanted to generate. Click **Visual** to go back to the tool editor.
 
 ### Specify the output port
 
-Now we need to specify the output file as an output port. Note that we have already set the name of the output file as an input: but we also need to specify an output port for the file in order to retrieve the output. In the Output ports section of the tool editor, click Add an Output. An output port is added and the object inspector opens on the right hand side showing the properties of the output.
+Now we need to specify the output file as an output port. Note that we have already set the _name_ of the output file as an _input_. But we also need to specify an output port for the file in order to retrieve the output. In the **Output ports** section of the tool editor, click **Add an Output**. An output port is added and the object inspector opens on the right hand side showing the properties of the output.
 
-To do this, in the object inspector:
-Select Required.
-Set Id to sorted_bam_file.
-Set Type to File.
-Set Glob to \*.bam. This means that any file that matches this filter will be reported as an output of the tool. We could use a dynamic expression instead to specify only files that match the specified output file name, but this simpler option will be enough for now.
-Expand the Description drop-down, and set Label to Input BAM file. Add a Description if you like. Set File types to BAM (only valid in CWL v1.0 workflows). When the tool is placed in a workflow, the Label is displayed against the output port (if not supplied, the Id is used instead) and, for CWL V1.0 tools only, File types allows the workflow editor  to check that output nodes are connected to input nodes of the correct type.
+In the object inspector:
+
+- Select **Required**.
+- Set **Id** to **sorted_bam_file**.
+- Set **Type** to **File**.
+- Set **Glob** to **\*.bam**. This means that any file that matches this filter will be reported as an output of the tool. We could use a dynamic expression instead to specify only files that match the specified output file name, but this simpler option will be enough for now.
+- Expand the **Description** drop-down, and set **Label** to **Input BAM file**. Add a Description if you like. Set **File types** to **BAM** (only valid for CWL v1.0 workflows). When the tool is placed in a workflow, the Label is displayed against the output port (if not supplied, the Id is used instead) and, for CWL V1.0 tools only, File types allows the workflow editor to check that output nodes are connected to input nodes of the correct type.
 
 ### Save the tool description
 
-Click the Save icon at the top right to save the tool description.
+Click the **Save** icon iii at the top right to save the tool description.
 
 ## Test the tool locally
 
