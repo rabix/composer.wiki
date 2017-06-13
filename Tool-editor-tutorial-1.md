@@ -97,11 +97,16 @@ When prompted for a username, enter your platform username. When prompted for a 
 Commit the image to the repository as follows:
 docker commit <containerid> images.sbgenomics.com/<username>/samtools:v1
 where <containerid> is the containerid you made a note of above, <username> is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores. In this example, we  have called the image samtools, and have tagged it as v1. If the commit is successful, you will see a message similar to this:
-sha256:4dcd3c6911776ba0417e322dd40d0d4881e1806f9b3027516888798b21b8203f
+
+    sha256:4dcd3c6911776ba0417e322dd40d0d4881e1806f9b3027516888798b21b8203f
+
 Push the image to the image registry
-docker push images.sbgenomics.com/<username>/samtools:v1
+
+    docker push images.sbgenomics.com/<username>/samtools:v1
+
 If the commit is successful, you will see several messages, ending with a message similar to this:
-v1: digest: sha256:64a47b5dcdb95a4b6184e880365694b40e1cd85e4151074a11ba1f37c8b56f1f size: 1570
+
+    v1: digest: sha256:64a47b5dcdb95a4b6184e880365694b40e1cd85e4151074a11ba1f37c8b56f1f size: 1570
 
 You can see a list of common Docker commands [here](http://docs.sevenbridges.com/docs/core-docker-commands).
 

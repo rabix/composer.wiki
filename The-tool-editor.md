@@ -72,16 +72,16 @@ where:
 
 * _\<repository\>_ is your platform user name, all in lowercase, and with any non-alphanumeric character in your username replaced with an underscore (“\_”).
 * _\<imagename\>_ is the unique name of the image
-* _<\tag\>_ by convention, is the version number of the image.
+* _\<tag\>_ by convention, is the version number of the image.
 
 If the image is in Docker hub, the format is
 
-    _<docker-repository>:<tag>_
+_\<docker-repository\>_:_\<tag\>_
 
 where:
 
-    * _<repository>_ is the name of the Docker repository containing the image
-    * _<tag>_ is xxx (is this right? Check SB docs)
+* _\<docker-repository\>_ is the name of the Docker repository containing the image
+* _<\tag\>_ is xxx (is this right? Are we missing the image name)
 
 ##### Base command
 
@@ -105,6 +105,7 @@ Arguments are command options and parameters that you want to set to hard-coded 
 If the argument could be positioned immediately after the base command in the command line, you could set it as part of the base command instead. But note that CWL v1.0 does not support dynamic expressions in base commands, so if you need a dynamic expression you will have to use an argument.
 
 Set the values in the object inspector as follows:
+
 * __Use command line binding__: xxx What’s this??? As discussed with Maja. !!!!!! TO COMPLETE!!!!
 
 * __Prefix__: any prefix required by the argument. If the prefix is separated from the value by “=”, include “=” in the prefix string. Leave blank if not required.
@@ -113,7 +114,7 @@ Set the values in the object inspector as follows:
 
 * __Separate value and prefix__: whether there is a space between any prefix and the value.
 
-* __Position__: the position in the command line to place this argument, if applicable. Position ordering includes both arguments and commands in a single numbering sequence. Position values are relative, not absolute, so, for example, if you had two positional arguments and one positional input, you could specify positions -1, 3 and 99. Defaults to 0 if not set.
+* __Position__: the position in the command line to place this argument, if applicable. Position ordering includes both arguments and commands in a single numbering sequence. Position values are relative, not absolute, so, for example, if you had two positional arguments and one positional input, you could specify positions __-1__, __3__ and __99__. Defaults to __0__ if not set.
 
 ##### Input ports
 
@@ -134,7 +135,7 @@ The following properties can be set in the object inspector for an input port. F
 * __Separate value and prefix__: whether there is a space between any prefix and the value.
 * __Item separator__ (only shown if __Type__ is __array__): the separator to use between the elements in the array. One of __equal__, __comma__, __semicolon__, __space__ or __repeat__ (this sets the separator to __null__, and repeats the prefix in front of every item in the array).
 * __Stage input__ (sbg:draft-2 only, and only shown if __Type__ is __record__ or __File__, or __Type__ is array and __Item Type__ is __record__ or __File__): whether to make any file data available in the tool’s working directory. One of __None__ (the file is available as an input to the tool, but isn’t copied into the tool’s working directory) __Copy__ (the file is copied into the tool’s working directory) or __Link__ (a symlink to the file is copied to the tool’s working directory). You can read more about using staged inputs [here](http://docs.sevenbridges.com/docs/tool-input-ports#section-stage-input).
-* __Secondary files__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__): an optional file extension for a secondary file related to this file, if the tool supports it, for example an index file associated with a BAM file. You can read more about using secondary files [here] (http://docs.sevenbridges.com/docs/tool-input-ports#section-secondary-files)
+* __Secondary files__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__): an optional file extension for a secondary file related to this file, if the tool supports it, for example an index file associated with a BAM file. You can read more about using secondary files [here] (http://docs.sevenbridges.com/docs/tool-input-ports#section-secondary-files).
 * __Description__: more information about the functionality of the input port. This is provided to help the user of the tool when the tool is placed in a workflow, and does not affect operation of the tool. If provided, the __Label__ value is shown against the input port in the workflow editor. For CWL V1.0 tools only, if the input port __Type__ is __File__, __Files__ specifies the valid file types that can be connected to this port (for example, TXT, BAM).
 
 ##### Output ports
@@ -145,47 +146,37 @@ The following properties can be set in the object inspector for an output port. 
 
 Set the values in the object inspector as follows:
 
-Required: whether this output is required.
-
-ID: identifier of the output. This is shown against the output when the tool is placed in a workflow.
-
-Type: Type: the type of the output. Valid values are array, enum, record, File, string, int, float, boolean and map.
-
-Items type (only shown if Type is array): The type of the items in the array. Valid values are enum, record, File, string, int, float, boolean and map.
-
-Allow array as well as single item (not shown if Type is array): whether the output is capable of accepting multiple items.
-
-Symbols (only shown if Type is Enum, or Type is array and Item Type is enum): a list of the valid values for the output item.
-
-Glob: A wildcard pattern for the names of the files in the tool’s working directory that will be associated with this output port. For example, setting a value of \*.bam will associate all BAM files with this output port. Note that subfolders are not searched recursively, although you can specify a subfolder as part of the glob syntax if required. You can read more about using globs [here] (# http://docs.sevenbridges.com/page/glob).
-
-Metadata (only shown if Type is File, or Type is array and Item Type is File): the metadata to annotate the file with. The Inherit field allows you to specify which input file to inherit the data from, and you can also add additional metadata as Key, Value pairs. You can read more about metadata on the Seven Bridges Platform [here](http://docs.sevenbridges.com/docs/metadata-on-the-seven-bridges-platform), including best practices and predefined metadata fields.
-
-Output eval: a JavaScript expression that will be used to access and manipulate the first 6KiB of the output file or files. Load contents specifies whether the content is actually loaded, and hence can be manipulated, or just read. You can see an example [here](http://docs.sevenbridges.com/docs/tool-output-ports#section-output-eval) Secondary files (only shown if Type is File, or Type is array and Item Type is File): an optional file extension for a secondary file related to this file, if the tool supports it, for example an index file associated with a BAM file. You can read more about using secondary files [here] (http://docs.sevenbridges.com/docs/tool-input-ports#section-secondary-files)
-
-Description: more information about the functionality of the output port. This is provided to help the user of the tool when the tool is placed in a workflow, and does not affect operation of the tool. If provided, the Label value is shown against the output port in the workflow editor. For CWL V1.0 tools only, if the output port Type is File, Files specifies the valid file types that can be connected to this port (for example, TXT, BAM).
+* __Required__: whether this output is required.
+* __ID__: identifier of the output. This is shown against the output when the tool is placed in a workflow.
+* __Type__: Type: the type of the output. Valid values are array, enum, record, File, string, int, float, boolean and map.
+* __Items type__ (only shown if __Type__ is __array__): The type of the items in the array. Valid values are __enum__, __record__, __File__, __string__, __int__, __float__, __boolean__ and __map__.
+* __Allow array as well as single item__ (not shown if __Type__ is __array)__: whether the output is capable of accepting multiple items.
+* __Symbols__ (only shown if __Type__ is __Enum__, or __Type__ is __array__ and __Item Type__ is __enum)__: a list of the valid values for the output item.
+* __Glob__: A wildcard pattern for the names of the files in the tool’s working directory that will be associated with this output port. For example, setting a value of __\*.bam__ will associate all BAM files with this output port. Note that subfolders are not searched recursively, although you can specify a subfolder as part of the glob syntax if required. You can read more about using globs [here] (# http://docs.sevenbridges.com/page/glob).
+* __Metadata__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__): the metadata to annotate the file with. The __Inherit__ field allows you to specify which input file to inherit the data from, and you can also add additional metadata as __Key__, __Value__ pairs. You can read more about metadata on the Seven Bridges Platform [here](http://docs.sevenbridges.com/docs/metadata-on-the-seven-bridges-platform), including best practices and predefined metadata fields.
+* __Output eval__: a JavaScript expression that will be used to access and manipulate the first 6KiB of the output file or files. Load contents specifies whether the content is actually loaded, and hence can be manipulated, or just read. You can see an example [here](http://docs.sevenbridges.com/docs/tool-output-ports#section-output-eval).
+* __Secondary files__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__): an optional file extension for a secondary file related to this file, if the tool supports it, for example an index file associated with a BAM file. You can read more about using secondary files [here] (http://docs.sevenbridges.com/docs/tool-input-ports#section-secondary-files)
+* __Description__: more information about the functionality of the output port. This is provided to help the user of the tool when the tool is placed in a workflow, and does not affect operation of the tool. If provided, the __Label__ value is shown against the output port in the workflow editor. For CWL V1.0 tools only, if the output port __Type__ is __File__, the __Files__ field in this section specifies the valid file types that can be connected to this port (for example, __TXT__, __BAM__).
 
 ##### Computational Resources
 
 Computational resources specify the minimum resource requirements for the tool. The execution will fail if the resources specified here cannot be allocated.
 
-Memory (min): the minimum amount of memory required to execute the tool. This can include a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
-
-CPU (min): the minimum number of CPUs required to execute the tool. This can include a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
+* __Memory (min)__: the minimum amount of memory required to execute the tool. This can include a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
+* __CPU (min)__: the minimum number of CPUs required to execute the tool. This can include a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
 ##### Hints
 Hints specify execution requirements and suggestions, for example, the AWS instance type to use.
 Class: the class of hint you are setting. The available classes are listed [here](http://docs.sevenbridges.com/docs/list-of-execution-hints).
 
-* Value: the value of the hint. This can be a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
+* __Value__: the value of the hint. This can be a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
 ##### Files
 
 These are any additional files the tool needs to run that aren’t already included in the Docker container. For example, you could specify a configuration file here instead of installing it in the Docker container. Any files specified here will be created in the working directory when the tool executes.
 
-* File name: the name of the file to be created when the tool executes. This can be a [dynamic expression](Introduction-to-tool-wrapping#about-dynamicexpressions).
-
-* File content: the contents of the file.This can include [dynamic expressions](Introduction-to-tool-wrapping#about-dynamic-expressions).
+* __File name__: the name of the file to be created when the tool executes. This can be a [dynamic expression](Introduction-to-tool-wrapping#about-dynamicexpressions).
+* __File content__: the contents of the file.This can include [dynamic expressions](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
 ##### App Info tab
 
