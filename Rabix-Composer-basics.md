@@ -35,8 +35,8 @@ When you are satisfied with your app (tool or workflow) you can click the __Save
 
 You can also:
 
-* Click the __Publish to Platform__ icon ![Publish to platform icon](Images/Publish to platform.png) iii to publish the app to a platform project (local apps only)
-* Click the __Open on Platform__ icon ![Open on platform icon](Images/Open on platform.png) iii to view the app on the platform (platform apps only). From there, you can run the app, and, for CWL sbg:draft-2 apps only, also edit them.
+* Click the __Publish to Platform__ icon ![Publish to platform icon](Images/Publish to platform.png) to publish the app to a platform project (local apps only)
+* Click the __Open on Platform__ icon ![Open on platform icon](Images/Open on platform.png) to view the app on the platform (platform apps only). From there, you can run the app, and, for CWL sbg:draft-2 apps only, also edit them.
 * Click __Revision__ to view the revision history of the app (platform apps only).
 
 ### Testing apps
@@ -49,7 +49,7 @@ When your app is working as expected you can [publish it](#saving-and-publishing
 
 The Settings tab allows you to set up connections to your platform accounts.
 
-To open the Settings tab, click ![Settings icon](Images/Settings.png) iii.
+To open the Settings tab, click ![Settings icon](Images/Settings.png).
 
 #### Adding a platform account
 
