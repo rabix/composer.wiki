@@ -89,7 +89,7 @@ We’ll download a local copy of the paired end read files we used in the [workf
 
 Open a terminal window in the folder where you downloaded Rabix Executor. To run it, we will use the following format of the command
 
-    ./rabix _<app-name>_ -- \{--_<input-id>_ _<input-value>_} . . .
+    ./rabix <app-name> -- \{--<input-id> <input-value>} . . .
 
 where _<app-name>_ is the name of the tool we are testing, _<input-id>_ is the id of a tool input ports, and _<input-value>_ is the value we want to assign to that port.
 
@@ -101,7 +101,7 @@ So, in the terminal window enter (on a single line)
     --input_fastq <path-to-fastq-files>/merged-tumor.converted.pe_1.fastq
     --input_fastq <path-to-fastq-files>/merged-tumor.converted.pe_2.fastq
 
-where _<path-to-tool>_ is the location where you saved __tutorial2.cwl__ and _<path-to-fastq-files>_ is the location where you saved the paired-end read files.
+where _\<path-to-tool\>_ is the location where you saved __tutorial2.cwl__ and _<\path-to-fastq-files\>_ is the location where you saved the paired-end read files.
 
 This should take a two or three minutes to run, When it completes, you will see
 
@@ -111,7 +111,7 @@ twice, once for each of the two output files that were created, followed by some
 
 #### Step 9: Publish the workflow to the platform and run it
 
-When you are happy that the workflow runs as you expect locally, you can publish it to the platform and run it with real data. We will use the same paired-end reads to test the tool on the platform. If you followed [workflow editor tutorial 1](http://127.0.0.1:4567/Workflow-editor-tutorial-1), you have already copied them from the public reference files to the project. If not, copy these files to your platform project now (see [workflow editor tutorial 1, step 8](http://127.0.0.1:4567/Workflow-editor-tutorial-1##creating-and-executing-a-workflow-on-the-platform_step-8-get-sample-data-files-needed-to-test-the-workflow)).
+When you are happy that the workflow runs as you expect locally, you can publish it to the platform and run it with real data. We will use the same paired-end reads to test the tool on the platform. If you followed [workflow editor tutorial 1](http://127.0.0.1:4567/Workflow-editor-tutorial-1), you have already copied them from the public reference files to the project. If not, copy these files to your platform project now (see [workflow editor tutorial 1, step 8](Workflow-editor-tutorial-1##creating-and-executing-a-workflow-on-the-platform_step-8-get-sample-data-files-needed-to-test-the-workflow)).
 
 To publish the workflow to the platform, in Rabix Composer, open the local __Tutorial2__ app. Click the __Publish to Platform__ icon iii to publish it to the platform. Specify an __App Name__ of your choice and the __Destination Project__ project that you used in Tutorial 1, then click __Publish__. The tool is copied to the platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
 
