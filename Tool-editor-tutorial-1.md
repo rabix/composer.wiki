@@ -207,6 +207,7 @@ In the preview pane, you should see **samtools sort -O bam -T tmp -o sorted\_fil
 We also need to specify the input file as an input port. In the **Input ports** section of the tool editor, click **Add an Input**.
 
 In the object inspector:
+
 - Select **Required**.
 - Set **Id** to **input\_bam\_file**.
 - Set **Type** to **File**.
