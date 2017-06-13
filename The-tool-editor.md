@@ -16,7 +16,7 @@ __[4]__ Tabs for tool editor views (__App Info__, __Visual__, __Test__, __Code__
 
 __[5]__ Commands available for local apps (__Save__, __Save As__ and __Publish to Platform__).
 
-__[6]__ Tool editor pane showing a local workflow under development.
+__[6]__ Tool editor pane. In this example, it shows a local workflow under development.
 
 __[7]__ Object inspector for node for one of the input ports being described in the tool editor. The items shown here vary depending on the object that has been selected, and in some cases, on other selections in the object inspector.
 
@@ -37,11 +37,12 @@ The __App Info__ view allows you to see and set general information about the to
 The __Test__ view allows you to set values for tool input parameters, so you can see the command string that would be generated if the tool was executed with those parameters. You can learn more about the test view [here](#The-tool-editor#using-the-tool-editor_command-preview-and-test).
 
 #### Command preview and test
-As you complete the sections in the Tool Editor, you are building up the parameters and options for the command that will be executed when the tool is run.
+
+As you complete the sections in the tool editor, you are building up the parameters and options for the command that will be executed when the tool is run.
 
 The preview pane shows the command that is being built up as you specify values in the various sections of the tool editor. If the preview pane isn’t already shown, click __Preview__ at the bottom right of the tool editor to show it. As you modify the arguments and input ports in the tool editor, the preview command is updated to show the effect this has on the command line command that will be generated from these values.
 
-Initially, the preview pane shows generic placeholder values for input parameters. The Test view allows you to set test values for the input parameters, so you can see the actual command string that would be generated from these values. This is particularly useful if you have used [dynamic expressions](Introduction-to-tool-wrapping#about-dynamic-expressions) for some of your inputs as you can check that the expressions evaluate correctly. Once you have specified the test values for inputs, the preview pane is updated to use those values instead of generic placeholder values.
+Initially, the preview pane shows generic placeholder values for input parameters. The __Test__ view allows you to set test values for the input parameters, so you can see the actual command string that would be generated from these values. This is particularly useful if you have used [dynamic expressions](Introduction-to-tool-wrapping#about-dynamic-expressions) for some of your inputs as you can check that the expressions evaluate correctly. Once you have specified the test values for inputs, the preview pane is updated to use those values instead of generic placeholder values.
 
 Any test values you specify are saved with the tool definition.
 
@@ -51,7 +52,7 @@ To create a tool, click iiii at the far right of the editor tabs, select __Creat
 
 You can choose whether to create the tool in your local workspace or in a platform project. You can also choose whether to use the older __sbg:draft-2__ version of CWL, or the latest CWL __v1.0__ version. If you create a local tool, you can choose whether to use YAML format (file extension __.cwl__) or JSON format (file extension __.json__).  Platform tools are always created as JSON.
 
-Read about [CWL formats and versions](Introduction-to-Rabix-and-Rabix-Composer#about-cwl-formats-and-versions] to decide which CWL file format and version to choose.
+Read about [CWL formats and versions](Introduction-to-Rabix-and-Rabix-Composer#about-cwl-formats-and-versions) to decide which CWL file format and version to choose.
 
 __Note__: The platform does not yet allow you to edit CWL v1.0 tools, although you can view tool descriptions and run tools. Support for editing CWL v1.0 tools will be added shortly. There are also minor differences between CWL sbg:draft-2 and CWL 1.0 when wrapping tools.
 
