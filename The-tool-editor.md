@@ -123,19 +123,33 @@ Input ports correspond to the variable parameters that can be set each time the 
 The following properties can be set in the object inspector for an input port. For more information, see the [Seven Bridges Platform documentation](http://docs.sevenbridges.com/docs/tool-input-ports#section-basic-information).
 
 * __Required__: whether this input is required.
+
 * __ID__: identifier of the input. This is shown against the input when the tool is placed in a workflow, and is also used to specify the value of the input parameter if the tool is run using Rabix Executor.
+
 * __Type__: the type of the input. Valid values are __array__, __enum__, __record,__ __File__, __string__, __int__, __float__, __boolean__ and __map__ (a JSON/YAML HashMap with string keys and string values, CWL sbg:draft-2 only).
+
 * __Items type__ (only shown if __Type__ is array): The type of the items in the array. Valid values are __enum__, __record__, __File__, __string__, __int__, __float__, __boolean__ and __map__.
+
 * __Allow array as well as single item__ (not shown if __Type__ is array): whether the input is capable of accepting multiple items. If you set __Type__ to a non-array type, and set __Allow array as well as single item,__ the input can either be a single item or an array, whereas if you set __Type__ to __Array__, and set __Items type__ to an element type, execution will fail if a single item is supplied instead of an array.
+
 * __Symbols__ (only shown if __Type__ is __enum__, or __Type__ is __array__ and __Item Type__ is __enum__): a list of the valid values for the input item.
+
 * __Include in command line__ (not shown for __map__): whether to include this input item in the command line. Usually this will be set, as most inputs to the tool will be included in the command line, but occasionally you may want to supply an input to the tool which can be used in dynamic expressions to define other inputs, but doesn’t appear in the command line itself.
+
 * __Value__ (not shown if __Type__ is __record,__ or __Type__ is __array__ and __Item Type__ is __record__): the value to assign to this input. This is optional (the value for an input port will commonly be set when the tool is executed). If supplied, this must be a dynamic expression, which will probably be constructed to transform the value supplied for that input, or to define a default value from other inputs.
+
 * __Position__: the position in the command line to place this input, if applicable. Position ordering includes both arguments and commands in a single numbering sequence. Position values are relative, not absolute, so, for example, if you had two positional arguments and one positional input, you could specify positions __-1__, __3__ and __99__. Defaults to __0__ if not set.
+
 * __Prefix__: any prefix required to identify the input. Leave blank if not required.
+
 * __Separate value and prefix__: whether there is a space between any prefix and the value.
+
 * __Item separator__ (only shown if __Type__ is __array__): the separator to use between the elements in the array. One of __equal__, __comma__, __semicolon__, __space__ or __repeat__ (this sets the separator to __null__, and repeats the prefix in front of every item in the array).
+
 * __Stage input__ (sbg:draft-2 only, and only shown if __Type__ is __record__ or __File__, or __Type__ is array and __Item Type__ is __record__ or __File__): whether to make any file data available in the tool’s working directory. One of __None__ (the file is available as an input to the tool, but isn’t copied into the tool’s working directory) __Copy__ (the file is copied into the tool’s working directory) or __Link__ (a symlink to the file is copied to the tool’s working directory). You can read more about using staged inputs [here](http://docs.sevenbridges.com/docs/tool-input-ports#section-stage-input).
+
 * __Secondary files__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__): an optional file extension for a secondary file related to this file, if the tool supports it, for example an index file associated with a BAM file. You can read more about using secondary files [here] (http://docs.sevenbridges.com/docs/tool-input-ports#section-secondary-files).
+
 * __Description__: more information about the functionality of the input port. This is provided to help the user of the tool when the tool is placed in a workflow, and does not affect operation of the tool. If provided, the __Label__ value is shown against the input port in the workflow editor. For CWL V1.0 tools only, if the input port __Type__ is __File__, __Files__ specifies the valid file types that can be connected to this port (for example, TXT, BAM).
 
 ##### Output ports
@@ -147,15 +161,25 @@ The following properties can be set in the object inspector for an output port. 
 Set the values in the object inspector as follows:
 
 * __Required__: whether this output is required.
+
 * __ID__: identifier of the output. This is shown against the output when the tool is placed in a workflow.
+
 * __Type__: Type: the type of the output. Valid values are array, enum, record, File, string, int, float, boolean and map.
+
 * __Items type__ (only shown if __Type__ is __array__): The type of the items in the array. Valid values are __enum__, __record__, __File__, __string__, __int__, __float__, __boolean__ and __map__.
+
 * __Allow array as well as single item__ (not shown if __Type__ is __array)__: whether the output is capable of accepting multiple items.
+
 * __Symbols__ (only shown if __Type__ is __Enum__, or __Type__ is __array__ and __Item Type__ is __enum)__: a list of the valid values for the output item.
-* __Glob__: A wildcard pattern for the names of the files in the tool’s working directory that will be associated with this output port. For example, setting a value of __\*.bam__ will associate all BAM files with this output port. Note that subfolders are not searched recursively, although you can specify a subfolder as part of the glob syntax if required. You can read more about using globs [here] (# http://docs.sevenbridges.com/page/glob).
+* __Glob__: A wildcard pattern for the nam
+es of the files in the tool’s working directory that will be associated with this output port. For example, setting a value of __\*.bam__ will associate all BAM files with this output port. Note that subfolders are not searched recursively, although you can specify a subfolder as part of the glob syntax if required. You can read more about using globs [here](http://docs.sevenbridges.com/page/glob).
+
 * __Metadata__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__): the metadata to annotate the file with. The __Inherit__ field allows you to specify which input file to inherit the data from, and you can also add additional metadata as __Key__, __Value__ pairs. You can read more about metadata on the Seven Bridges Platform [here](http://docs.sevenbridges.com/docs/metadata-on-the-seven-bridges-platform), including best practices and predefined metadata fields.
+
 * __Output eval__: a JavaScript expression that will be used to access and manipulate the first 6KiB of the output file or files. Load contents specifies whether the content is actually loaded, and hence can be manipulated, or just read. You can see an example [here](http://docs.sevenbridges.com/docs/tool-output-ports#section-output-eval).
+
 * __Secondary files__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__): an optional file extension for a secondary file related to this file, if the tool supports it, for example an index file associated with a BAM file. You can read more about using secondary files [here] (http://docs.sevenbridges.com/docs/tool-input-ports#section-secondary-files)
+
 * __Description__: more information about the functionality of the output port. This is provided to help the user of the tool when the tool is placed in a workflow, and does not affect operation of the tool. If provided, the __Label__ value is shown against the output port in the workflow editor. For CWL V1.0 tools only, if the output port __Type__ is __File__, the __Files__ field in this section specifies the valid file types that can be connected to this port (for example, __TXT__, __BAM__).
 
 ##### Computational Resources
@@ -163,7 +187,9 @@ Set the values in the object inspector as follows:
 Computational resources specify the minimum resource requirements for the tool. The execution will fail if the resources specified here cannot be allocated.
 
 * __Memory (min)__: the minimum amount of memory required to execute the tool. This can include a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
+
 * __CPU (min)__: the minimum number of CPUs required to execute the tool. This can include a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
+
 
 ##### Hints
 Hints specify execution requirements and suggestions, for example, the AWS instance type to use.
@@ -176,6 +202,7 @@ Class: the class of hint you are setting. The available classes are listed [here
 These are any additional files the tool needs to run that aren’t already included in the Docker container. For example, you could specify a configuration file here instead of installing it in the Docker container. Any files specified here will be created in the working directory when the tool executes.
 
 * __File name__: the name of the file to be created when the tool executes. This can be a [dynamic expression](Introduction-to-tool-wrapping#about-dynamicexpressions).
+
 * __File content__: the contents of the file.This can include [dynamic expressions](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
 ##### App Info tab
