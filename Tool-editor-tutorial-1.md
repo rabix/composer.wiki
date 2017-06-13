@@ -4,18 +4,19 @@
 
 #### Time to complete
 
-20 minutes plus platform execution time (approximately 5 minutes with smaller files and 75 minutes with larger files)
+20 minutes plus platform execution time (approximately 5 minutes with smaller files and 75 minutes with larger files).
 
 #### Objective
 
 In this tutorial, we will:
-identify the options for the command line tool and determine which ones we want to expose to the users in the wrapped tool
-create the docker image containing the tool and the environment it needs to run
-use the tool editor to describe the tool and the options we are exposing
-use Rabix Executor to run and test our tool locally  
-upload our tool to the platform and run it as a task on the platform
 
-This tutorial uses the concepts explained in the [introduction to tool wrapping](#Introduction to tool wrapping). If you are not familiar with tool wrapping, then we recommend you read that section first.
+- identify the options for the command line tool and determine which ones we want to expose to the users in the wrapped tool
+- create the docker image containing the tool and the environment it needs to run
+- use the tool editor to describe the tool and the options we are exposing
+- use Rabix Executor to run and test our tool locally  
+- upload our tool to the platform and run it as a task on the platform.
+
+This tutorial uses the concepts explained in the [introduction to tool wrapping](Introduction-to-tool-wrapping). If you are not familiar with tool wrapping, then we recommend you read that section first.
 
 #### Prerequisites
 
@@ -30,7 +31,7 @@ Before starting this tutorial, you need to:
 
 #### Step 1: Identify the required options for the command line
 
-In this tutorial, we’ll wrap `samtools sort`, one of the tools in the `samtools` suite (http://www.htslib.org/doc/samtools.html). `samtools sort` takes an input BAM-format file containing short DNA sequence reads and sorts it.
+In this tutorial, we’ll wrap **samtools sort**, one of the tools in the [samtools suite] (http://www.htslib.org/doc/samtools.html). **samtools sort** takes an input BAM-format file containing short DNA sequence reads and sorts it.
 
 To keep the example simple, we will use the default values for most parameters and options, and aim to build a command line that looks like:
 
@@ -44,7 +45,7 @@ The command breaks down as follows:
 - **-o \<sorted-bam-file.bam\>** the name of the output file to generate. We want to allow the user to specify a value for **<sorted-bam-file.bam>** as an input to the command, so this is an _input port_ (the file that is generated will be an _output port_).
 - **\<input-bam-file.bam\>** the BAM file to be sorted. We want to allow the user to specify this file as an input to the command, so this is an _input port_.
 
-Alternatively, we could use a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions) to derive the output file name from the input file name. For example, we could set the output file name to **<input-bam-file>\_sorted.bam** where _\<input-bam-file\>_ is the first part of the input file name. In this case, when the tool is run, the user will no longer need to specify a value for the output filename. So the output filename parameter is no longer an input port (specified when the tool is run) but an argument containing a dynamic expression (derived automatically from other information). We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool Editor Tutorial 2: Using a dynamic expression in a tool).
+Alternatively, we could use a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions) to derive the output file name from the input file name. For example, we could set the output file name to **<input-bam-file>\_sorted.bam** where _\<input-bam-file\>_ is the first part of the input file name. In this case, when the tool is run, the user will no longer need to specify a value for the output filename. So the output filename parameter is no longer an input port (specified when the tool is run) but an argument containing a dynamic expression (either fixed, or derived automatically from other information). We won’t use dynamic expressions in this tutorial, but in the next tutorial, we’ll see how to [modify this example to use a dynamic expression](#Tool Editor Tutorial 2: Using a dynamic expression in a tool).
 
 #### Step 2: Create the docker image
 
@@ -56,7 +57,7 @@ Open a terminal window and enter
 
 to create a Docker container from the **ubuntu** base image. In this case we are using a minimal ubuntu base image as that is suitable for **samtools**, but you can start with any image that is suitable for the tools you want to use.
 
-The terminal prompt changes to **root@<containerid>** where _<containerid>_ is a unique id for the Docker container you are creating. Make a note of **<containerid>** as you will need it shortly.
+The terminal prompt changes to **root@\<containerid\>** where _<containerid>_ is a unique id for the Docker container you are creating. Make a note of **<containerid>** as you will need it shortly.
 
 Load the image with the tools you need. In this case, you need to enter the following commands to download and build **samtools**
 
