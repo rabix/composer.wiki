@@ -134,10 +134,10 @@ xxx - still deciding how to lay this bit out. The links don't work either.
 
 In Rabix Composer, click __+__, then select __Create a command line tool__. Enter the following:
 
-- **App Name**: enter **samtools-sort**
-- **CWL version**: enter **sbg:draft-2**
-- **App Type**: select **Command line tool**
-- **Destination Folder**: select **Choose a local folder**, and select a folder in your local workspace. Leave the default **Save As** name as **samtools-sort.cwl**. Click **Done**
+- Set **App Name** to **samtools-sort**
+- Set **CWL version** to **sbg:draft-2**
+- Set **App Type** to **Command line tool**
+- Set **Destination Folder** to **Choose a local folder**, and select a folder in your local workspace. Leave the default **Save As** name as **samtools-sort.cwl**. Click **Done**
 
 Click **Create** to create the tool. The tool editor opens.
 
@@ -148,6 +148,7 @@ In the Docker Image section of the tool editor, set **Docker repository** to **i
 ### Specify the base command
 
 In the **Base Command** section of the tool editor, enter **samtools sort**.
+
 Click **Preview** at the bottom right to open a preview pane showing a preview of the command we are building up. You should see **samtools sort** in the preview pane.
 
 ### Specify the arguments
@@ -157,8 +158,6 @@ We need to specify the output file format as a fixed argument (the string is **-
 In the **Arguments** section of the tool editor, click **Add an Argument**. An argument is added and the object inspector opens on the right hand side showing the properties of the argument.
 
 In the object inspector:
-
-xxxx slightly different format to section above. Make consistent with Workflow editor as far as possible
 
 - Leave **CommandLineBinding** selected
 - Set **Prefix** to **-O**
@@ -174,7 +173,7 @@ In the **Arguments** section of the tool editor, click **Add an Argument**. Then
 
 - Leave **CommandLineBinding** selected.
 - Set **Prefix** to **-T**
-- Set **Expression** to **tmp_**
+- Set **Expression** to **tmp\_**
 - Leave **Separate Value and Prefix** selected (the syntax requires a space between the prefix and the expression)
 - Leave **Position** set to **0** (as long as this argument is after the base command at the beginning of the command line and before the input file at the end of the command line, the actual position relative to the other items on the command line doesn’t matter).
 
@@ -188,7 +187,7 @@ In the **Input ports** section of the tool editor, click **Add an Input**. An in
 
 In the object inspector:
 - Select **Required**. This will be a mandatory input.
-- Set **Id** to **sorted_file_name**.
+- Set **Id** to **sorted\_file\_name**.
 - Set **Type** to **String**.
 - Leave **Allow array as well as single item** unselected.
 - Select **Include in Command Line**.
@@ -198,7 +197,7 @@ In the object inspector:
 - Leave **Separate Value and Prefix** selected.
 - Expand the **Description** drop-down, and set **Label** to **Sorted file name**. Add a Description if you like. When the tool is placed in a workflow, the Label is displayed against the output port (if not supplied, the Id is used instead).
 
-In the preview pane, you should see **samtools sort -O bam -T tmp -o sorted_file_name**.
+In the preview pane, you should see **samtools sort -O bam -T tmp -o sorted\_file\_name**.
 
 - To specify a dummy value, instead of the placeholder value, sorted_file_name, click the **Test** tab, and in the **Uncategorised** section, for **sorted-file-name** enter **sorted.bam**.
 
@@ -208,7 +207,7 @@ We also need to specify the input file as an input port. In the **Input ports** 
 
 In the object inspector:
 - Select **Required**.
-- Set **Id** to **input_bam_file**.
+- Set **Id** to **input\_bam\_file**.
 - Set **Type** to **File**.
 - Leave **Value** blank.
 - Set **Position** to **1** (this must appear in the command line after the other arguments and inputs).
@@ -218,7 +217,7 @@ In the object inspector:
 
 In the preview pane, you should see **samtools sort -O bam -T tmp -o sorted.bam /path/to/input.ext**. Click **Visual** to go back to the tool editor.
 
-- To specify a dummy value instead of the placeholder value, **/path/to/input.ext**, click the **Test** tab, and in the **Uncategorised** section, for i**nput_bam_file** enter unsorted.bam.
+- To specify a dummy value instead of the placeholder value, **/path/to/input.ext**, click the **Test** tab, and in the **Uncategorised** section, for **input\_bam\_file** enter **unsorted.bam**.
 
 In the preview pane, you should now see **samtools sort -O bam -o sorted.bam unsorted.bam**, which is the command we wanted to generate. Click **Visual** to go back to the tool editor.
 
@@ -229,7 +228,7 @@ Now we need to specify the output file as an output port. Note that we have alre
 In the object inspector:
 
 - Select **Required**.
-- Set **Id** to **sorted_bam_file**.
+- Set **Id** to **sorted\_bam\_file**.
 - Set **Type** to **File**.
 - Set **Glob** to **\*.bam**. This means that any file that matches this filter will be reported as an output of the tool. We could use a dynamic expression instead to specify only files that match the specified output file name, but this simpler option will be enough for now.
 - Expand the **Description** drop-down, and set **Label** to **Input BAM file**. Add a Description if you like. Set **File types** to **BAM** (only valid for CWL v1.0 workflows). When the tool is placed in a workflow, the Label is displayed against the output port (if not supplied, the Id is used instead) and, for CWL V1.0 tools only, File types allows the workflow editor to check that output nodes are connected to input nodes of the correct type.
@@ -250,14 +249,14 @@ Open a terminal window in the folder where you downloaded Rabix Executor. To run
 
     ./rabix <app-name> -- \{--<input-id> <input-value>} . . .
 
-where _\<app-name>\_ is the name of the tool we are testing, _\<input-id\>_ is the id of one of the tool input ports, and _\<input-value\>_ is the value we want to assign to that port. In our case, we have two input ports. We will set input port id __input_bam_file__ to the file we have just downloaded, and input port id __sorted_file_name__ to __sorted.bam__.
+where _\<app-name>\_ is the name of the tool we are testing, _\<input-id\>_ is the id of one of the tool input ports, and _\<input-value\>_ is the value we want to assign to that port. In our case, we have two input ports. We will set input port id __input\_bam\_file__ to the file we have just downloaded, and input port id __sorted\_file\_name__ to __sorted.bam__.
 
 So, in the terminal window enter (on a single line)
 
     ./rabix <path-to-tool>/samtools_sort.cwl -- --input_bam_file <path-to-bam-file>/G26234.HCC1187_1M.aligned.bam
     --sorted_file_name sorted.bam
 
-where _\<path-to-tool\>_ is the location where you saved __samtools_sort.cwl__ and _\<path-to-bam-file\>_ is the location where you saved the downloaded BAM file.
+where _\<path-to-tool\>_ is the location where you saved __samtools\_sort.cwl__ and _\<path-to-bam-file\>_ is the location where you saved the downloaded BAM file.
 
 When the command completes, you will see
 
@@ -271,7 +270,7 @@ When you are happy that the tool is working, you can publish it to the platform 
 
 We are going to use a typical BAM file from the 1000 Genomes project to test the tool on the platform, so first you need to copy it to your project. On the platform, select __Data > Public Reference files__ and enter __NA12878.ga2.exome.maq.raw.bam__ in the search box. Note that this is a far bigger file than we used above, and the task will take longer to run (around 150 minutes).
 
-__Note__: If you prefer, you could use the paired end read file we used to test the tool locally instead, as this will return a result in a few minutes. If so, search for __G26234.HCC1187_1M.aligned.bam__ instead.
+__Note__: If you prefer, you could use the paired end read file we used to test the tool locally instead, as this will return a result in a few minutes. If so, search for __G26234.HCC1187\_1M.aligned.bam__ instead.
 
 Select the file then click __Copy to__, and specify a destination project of your choice.
 
@@ -281,7 +280,7 @@ In Rabix Composer, open the platform copy of the tool (XXXX more detail here), t
 
 You will see warning messages on the __Set Input Data__ tab because no inputs have been specified yet. Click __Select Files__, and select __NA12878.ga2.exome.maq.raw.bam__. Click __Save__.
 
-Go to the __Define App Settings__ tab and for __sorted_file_name__, enter __sorted_bam_file.bam__. Click __Run__.
+Go to the __Define App Settings__ tab and for __sorted\_file\_name__, enter __sorted\_bam\_file.bam__. Click __Run__.
 
 This analysis will take around 75 minutes to run, and you will receive an email when it completes.
 
