@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ### About Rabix
 
 [Rabix](http://rabix.io/) (Reproducible Analyses for Bioinformatics) is an open-source development kit from Seven Bridges for creating and running computational workflows in the Common Workflow Language (CWL) on your local machine. Rabix consists of the Rabix Composer and the Rabix Executor.
