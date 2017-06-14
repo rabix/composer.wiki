@@ -34,7 +34,7 @@ The __App Info__ view allows you to see and set general information about the wo
 
 #### Creating a workflow
 
-To create a workflow, click ![Plus icon](Images/Plus.png) at the far right of the editor tabs, select __Create a Workflow__, then follow the instructions.
+To create a workflow, click ![Plus icon](Images/Plus.png) at the far right of the open tabs, select __Create a Workflow__, then follow the instructions.
 
 You can choose whether to create the workflow in your local workspace or in a platform project. You can also choose whether to use the older CWL __sbg:draft-2__ version, or the latest CWL __v1.0__ version. If you create a local workflow, you can choose whether to use YAML format (file extension __.cwl__) or JSON format (file extension __.json__). Platform workflows are always created as JSON.
 

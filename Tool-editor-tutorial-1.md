@@ -4,7 +4,7 @@
 
 #### Time to complete
 
-20 minutes plus platform execution time (approximately 5 minutes with smaller files and 75 minutes with larger files).
+20 minutes plus Platform execution time (approximately 5 minutes with smaller files and 75 minutes with larger files).
 
 #### Objective
 
@@ -14,7 +14,7 @@ In this tutorial, we will:
 - create the Docker image containing the tool and the environment it needs to run
 - use the Rabix Composer tool editor to describe the tool and the options we are exposing
 - use Rabix Executor to run and test our tool locally  
-- upload our tool to the platform and run it as a task on the platform.
+- upload our tool to the Platform and run it as a task on the Platform.
 
 This tutorial uses the concepts explained in the [introduction to tool wrapping](Introduction-to-tool-wrapping). If you are not familiar with tool wrapping, then we recommend you read that section first.
 
@@ -25,7 +25,7 @@ Before starting this tutorial, you need to:
 - [Install Rabix Composer](getting-started#installing-rabix-composer)
 - Set up Rabix Composer
     - [add a local workspace](getting-started#adding-a-local-workspace)
-    - [connect a platform account and add at least one platform project to your workspace](getting-started#connecting-a-platform-account)
+    - [connect a Platform account and add at least one Platform project to your workspace](getting-started#connecting-a-platform-account)
 - [Install Rabix Executor and pre-requisites](https://github.com/rabix/bunny)
 - [Install Docker](http://docs.sevenbridges.com/docs/install-docker).
 
@@ -92,7 +92,7 @@ To save the container as an image in the Seven Bridges image repository, first l
 
     docker login images.sbgenomics.com
 
-When prompted for a username, enter your platform username. When prompted for a password, enter your [platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token) _not_ your platform login password.
+When prompted for a username, enter your Platform username. When prompted for a password, enter your [Platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token) _not_ your Platform login password.
 
 You will see a message saying the login has succeeded, then you will be returned to the terminal prompt. Note that this login times out after a while, so if you don’t access the Seven Bridges image repository promptly, you may need to log in again in order to do so.
 
@@ -100,7 +100,7 @@ Commit the image to the repository as follows:
 
     docker commit <containerid> images.sbgenomics.com/<username>/samtools:v1
 
-where _\<containerid>_ is the containerid you made a note of above, _\<username>_ is your platform username, modified if necessary to be all in lowercase, and with any hyphens or full stops replaced by underscores. In this example, we  have called the image **samtools**, and have tagged it as **v1**. If the commit is successful, you will see a message similar to this:
+where _\<containerid>_ is the containerid you made a note of above, _\<username>_ is your Platform username, modified if necessary to be all in lowercase, and with any hyphens or full stops replaced by underscores. In this example, we  have called the image **samtools**, and have tagged it as **v1**. If the commit is successful, you will see a message similar to this:
 
     sha256:4dcd3c6911776ba0417e322dd40d0d4881e1806f9b3027516888798b21b8203f
 
@@ -108,7 +108,7 @@ Push the image to the image registry
 
     docker push images.sbgenomics.com/<username>/samtools:v1
 
-where _\<username>_ is your platform username, modified if necessary, as above.
+where _\<username>_ is your Platform username, modified if necessary, as above.
 
 If the push is successful, you will see several messages, ending with a message similar to this:
 
@@ -129,7 +129,7 @@ Click **Create** to create the tool. The tool editor opens.
 
 #### Step 6: Specify the Docker image
 
-In the Docker Image section of the tool editor, set **Docker repository** to **images.sbgenomics.com/\<username>/samtools:v1** where _\<username>_ is your platform username, all in lowercase, and with any hyphens or full stops replaced by underscores.
+In the Docker Image section of the tool editor, set **Docker repository** to **images.sbgenomics.com/\<username>/samtools:v1** where _\<username>_ is your Platform username, all in lowercase, and with any hyphens or full stops replaced by underscores.
 
 #### Step 7: Specify the base command
 
@@ -227,9 +227,9 @@ Click the **Save** icon ![Save icon](Images/Save.png) at the top right to save t
 
 #### Step 12: Test the tool locally
 
-Testing the tool locally allows you to rapidly check that you have wrapped it correctly and that it generates the results you expect before uploading it to the platform.
+Testing the tool locally allows you to rapidly check that you have wrapped it correctly and that it generates the results you expect before uploading it to the Platform.
 
-Firstly, we need to obtain a BAM file. We’ll download a paired end read file from the platform public files. It’s small, and won’t take too long to download or process. On the platform, select __Data > Public Reference files__ and enter __G26234.HCC1187\_1M.aligned.bam__ in the search box.
+Firstly, we need to obtain a BAM file. We’ll download a paired end read file from the Platform public files. It’s small, and won’t take too long to download or process. On the Platform, select __Data > Public Reference files__ and enter __G26234.HCC1187\_1M.aligned.bam__ in the search box.
 
 Click on the file of this name (not the one ending with .__bai__) then click __Download__.
 
@@ -252,19 +252,19 @@ When the command completes, you will see
 
 followed by some information about the task, and the location of the output file.
 
-#### Step 13: Test the tool on the platform
+#### Step 13: Test the tool on the Platform
 
-When you are happy that the tool is working, you can publish it to the platform and run it with real data. Before doing this, ensure you have added at least one platform project to your workspace.
+When you are happy that the tool is working, you can publish it to the Platform and run it with real data. Before doing this, ensure you have added at least one Platform project to your workspace.
 
-We are going to use a typical BAM file from the 1000 Genomes project to test the tool on the platform, so first you need to copy it to your project. On the platform, select __Data > Public Reference files__ and enter __NA12878.ga2.exome.maq.raw.bam__ in the search box. Note that this is a far bigger file than we used above, and the task will take longer to run (around 75 minutes).
+We are going to use a typical BAM file from the 1000 Genomes project to test the tool on the Platform, so first you need to copy it to your project. On the Platform, select __Data > Public Reference files__ and enter __NA12878.ga2.exome.maq.raw.bam__ in the search box. Note that this is a far bigger file than we used above, and the task will take longer to run (around 75 minutes).
 
 __Note__: If you prefer, you could use the paired end read file we used to test the tool locally instead, as this will return a result in a few minutes. If so, search for __G26234.HCC1187\_1M.aligned.bam__ instead.
 
 Select the file then click __Copy to__, and specify a destination project of your choice.
 
-In Rabix Composer, open the local __samtools-sort__ app. Click the **Publish to Platform** icon ![Publish to platform icon](Images/Publish to platform.png) to publish it to a platform project. Specify an __App Name__ of your choice and the __Destination Project__ you copied the test data file to, then click __Publish__. The tool is copied to the platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
+In Rabix Composer, open the local __samtools-sort__ app. Click the **Publish to Platform** icon ![Publish to Platform icon](Images/Publish to platform.png) to publish it to a Platform project. Specify an __App Name__ of your choice and the __Destination Project__ you copied the test data file to, then click __Publish__. The tool is copied to the Platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
 
-In Rabix Composer, select the platform copy of the tool and open it in the tool editor. Click the **Open on Platform** icon ![Open on platform icon](Images/Open on platform.png) to open the app on platform. From here, click __Run__ to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
+In Rabix Composer, select the Platform copy of the tool and open it in the tool editor. Click the **Open on Platform** icon ![Open on Platform icon](Images/Open on platform.png) to open the app on Platform. From here, click __Run__ to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
 
 You will see warning messages on the __Set Input Data__ tab because no inputs have been specified yet. Click __Select Files__, and select __NA12878.ga2.exome.maq.raw.bam__. Click __Save__.
 

@@ -6,7 +6,7 @@
 * [The tool editor](The-tool-editor)
 * [Introduction to tool wrapping](Introduction-to-tool-wrapping)
 * Tutorials
-    * [Workflow editor tutorial 1: A platform workflow ](Workflow-editor-tutorial-1)
+    * [Workflow editor tutorial 1: A Platform workflow ](Workflow-editor-tutorial-1)
     * [Workflow editor tutorial 2: A local workflow](Workflow-editor-tutorial-2)
     * [Tool Editor Tutorial 1: Wrapping samtools sort](Tool-editor-tutorial-1)
     * [Tool Editor Tutorial 2: Using dynamic expressions](Tool-editor-tutorial-2)

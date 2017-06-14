@@ -29,19 +29,19 @@ Collectively, tools and workflows are often referred to as _apps_.
 
 Rabix Composer is the tool and workflow editor for Rabix. It allows you to browse and edit tools and workflows using a GUI graph view or the CWL code view.
 
-Rabix Composer runs as an application on your local machine. You can use Rabix Composer to create and edit CWL tools and workflows (apps) locally and also to access and edit apps from the supported cloud platforms (the [Seven Bridges Platform](#about-the-seven-bridges-platform), the [Cancer Genomics Cloud (CGC)](#about-the-cgc) and [Cavatica](#about-cavatica)).
+Rabix Composer runs as an application on your local machine. You can use Rabix Composer to create and edit CWL tools and workflows (apps) locally and also to access and edit apps from the supported cloud Platforms (the [Seven Bridges Platform](#about-the-seven-bridges-platform), the [Cancer Genomics Cloud (CGC)](#about-the-cgc) and [Cavatica](#about-cavatica)).
 
-Local apps can be uploaded to any of these platforms and executed there as usual, but they can also be executed and tested locally using the [Rabix Executor (project Bunny)](https://github.com/rabix/bunny)  or another suitable CWL executor, for example, [CWL Tool](https://github.com/common-workflow-language/cwltool/tree/master/cwltool). When you are developing and testing an app, this is a major advantage, as it is more efficient, and saves platform time and execution costs. Because you are working locally, you can store your apps safely in your source control system while you are developing them, then upload them to your platform when they are completed.
+Local apps can be uploaded to any of these Platforms and executed there as usual, but they can also be executed and tested locally using the [Rabix Executor (project Bunny)](https://github.com/rabix/bunny)  or another suitable CWL executor, for example, [CWL Tool](https://github.com/common-workflow-language/cwltool/tree/master/cwltool). When you are developing and testing an app, this is a major advantage, as it is more efficient, and saves Platform time and execution costs. Because you are working locally, you can store your apps safely in your source control system while you are developing them, then upload them to your Platform when they are completed.
 
 Another useful feature is the ability to switch between the GUI editor and the CWL code view. Changes made in one view are immediately reflected in the other view so you can use whichever view is most suitable, without needing to transfer files between separate visual and text editors.
 
-Rabix Composer has a simple and intuitive navigation structure, which allows you to easily and simultaneously view local apps, public apps and apps from your platform projects. Unlike the standard tool and workflow editors on the platforms, Rabix Composer allows you to open multiple tools and workflows in different tabs, making it easier to develop complex workflows.
+Rabix Composer has a simple and intuitive navigation structure, which allows you to easily and simultaneously view local apps, public apps and apps from your Platform projects. Unlike the standard tool and workflow editors on the Platforms, Rabix Composer allows you to open multiple tools and workflows in different tabs, making it easier to develop complex workflows.
 
-You do not need a platform account to use Rabix Composer, but if you connect a platform account you can:
+You do not need a Platform account to use Rabix Composer, but if you connect a Platform account you can:
 
-* access public tools and workflows from the platform
-* access, edit and run tools and workflows from your platform projects
-* develop and test new tools and workflows locally, efficiently and without computation charges, then upload them to the platform to use in your platform projects when they are ready.
+* access public tools and workflows from the Platform
+* access, edit and run tools and workflows from your Platform projects
+* develop and test new tools and workflows locally, efficiently and without computation charges, then upload them to the Platform to use in your Platform projects when they are ready.
 
 ### About Rabix Executor
 
@@ -59,9 +59,9 @@ The Seven Bridges Platform brings the power, efficiency and security of cloud in
 
 The [Cancer Genomics Cloud (CGC)](http://www.cancergenomicscloud.org/) offers similar functionality to the Seven Bridges Platform, but for academic users. It is funded by the National Cancer Institute, and includes The Cancer Genomics Atlas (TGCA) data.
 
-If you do not have a platform account, you can sign up for a free CGC account with a small amount of computational credit. You can connect your CGC account to Rabix Composer and use that to explore the platform integration features.
+If you do not have a Platform account, you can sign up for a free CGC account with a small amount of computational credit. You can connect your CGC account to Rabix Composer and use that to explore the Platform integration features.
 
-Note that CGC accounts are intended for academic users. If you like what you see, and want to continue using the functionality on the CGC platform for ongoing commercial purposes, you can [contact Seven Bridges Genomics](https://www.sevenbridges.com/contact/) and discuss a paid-for account on the Seven Bridges platform.
+Note that CGC accounts are intended for academic users. If you like what you see, and want to continue using the functionality on the CGC Platform for ongoing commercial purposes, you can [contact Seven Bridges Genomics](https://www.sevenbridges.com/contact/) and discuss a paid-for account on the Seven Bridges Platform.
 
 ### About Cavatica
 
@@ -73,15 +73,15 @@ The Rabix Composer workflow editor and tool editor allow you to create either CW
 
 * YAML is generally easier to view and edit if you want to work at the code level.
 
-* The platform always generates JSON format CWL. You can publish a locally-created YAML app to the platform, but it will be converted to JSON when it is published on the platform.
+* The Platform always generates JSON format CWL. You can publish a locally-created YAML app to the Platform, but it will be converted to JSON when it is published on the Platform.
 
-* The platform only partially supports CWL 1.0 apps at present. You can run CWL 1.0 tools and workflows, but not edit them yet, although platform support for CWL 1.0 is coming soon. If you want to edit your apps in Rabix Composer and on the platform, you should choose CWL sbg:draft-2 format for now.
+* The Platform only partially supports CWL 1.0 apps at present. You can run CWL 1.0 tools and workflows, but not edit them yet, although Platform support for CWL 1.0 is coming soon. If you want to edit your apps in Rabix Composer and on the Platform, you should choose CWL sbg:draft-2 format for now.
 
 * A few features that are supported in the earlier CWL sbg:draft-2 have not been included in CWL 1.0. For example, CWL v1.0 does not allow [dynamic expressions](Introduction-to-tool-wrapping#about-dynamic-expressions) in base commands when wrapping tools, whereas CWL sbg:draft-2 does. If you would like to include a dynamic expression as part of a base command in CWL v1.0, you should put the dynamic expression in an [argument](The-tool-editor#using-the-tool-editor_editing-a-tool_arguments) instead as you can include dynamic expressions in arguments.
 
-* Subject to the restrictions above, both CWL V1.0 and CWL sbg:draft-2 workflows can include a mix of CWL V1.0 and CWL sbg:draft-2 apps, and mixed workflows can be edited in Rabix Composer, executed in Rabix Executor, and executed on the platform. Note that other CWL executors may not support mixed workflows.
+* Subject to the restrictions above, both CWL V1.0 and CWL sbg:draft-2 workflows can include a mix of CWL V1.0 and CWL sbg:draft-2 apps, and mixed workflows can be edited in Rabix Composer, executed in Rabix Executor, and executed on the Platform. Note that other CWL executors may not support mixed workflows.
 
-If you are creating new tools or workflows, we recommend that you use CWL V1.0 if possible, as this is the current standard and your tools and workflows will execute reliably on all platforms.
+If you are creating new tools or workflows, we recommend that you use CWL V1.0 if possible, as this is the current standard and your tools and workflows will execute reliably on all Platforms.
 
 Read more about the [differences between CWL sbg:draft-2 and CWL v1.0](#cwl-sbg-draft-2-and-cwl-v1-0-differences)
 

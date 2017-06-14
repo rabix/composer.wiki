@@ -8,7 +8,7 @@ This example shows a local tool in the tool editor.
 
 __[1]__ Navigation pane tabs allow you to select from __My Projects__ and __Public Apps__. There is also a search box in this area, and for your local files and projects (selected in this example), the option to open a project, which allows you to add new apps or projects.
 
-__[2]__ Navigation pane showing (in this example) local apps and apps from platform projects.
+__[2]__ Navigation pane showing (in this example) local apps and apps from Platform projects.
 
 __[3]__ Tabs for open workflows and tools.
 
@@ -50,15 +50,15 @@ Any test values you specify are saved with the tool definition.
 
 To create a tool, click ![Plus symbol](Images/Plus.png) at the far right of the editor tabs, select __Create a Command Line Tool__ then follow the instructions.
 
-You can choose whether to create the tool in your local workspace or in a platform project. You can also choose whether to use the older __sbg:draft-2__ version of CWL, or the latest CWL __v1.0__ version. If you create a local tool, you can choose whether to use YAML format (file extension __.cwl__) or JSON format (file extension __.json__).  Platform tools are always created as JSON.
+You can choose whether to create the tool in your local workspace or in a Platform project. You can also choose whether to use the older __sbg:draft-2__ version of CWL, or the latest CWL __v1.0__ version. If you create a local tool, you can choose whether to use YAML format (file extension __.cwl__) or JSON format (file extension __.json__).  Platform tools are always created as JSON.
 
 Read about [CWL formats and versions](Introduction-to-Rabix-and-Rabix-Composer#about-cwl-formats-and-versions) to decide which CWL file format and version to choose.
 
-__Note__: The platform does not yet allow you to edit CWL v1.0 tools, although you can view tool descriptions and run tools. Support for editing CWL v1.0 tools will be added shortly. There are also minor differences between CWL sbg:draft-2 and CWL 1.0 when wrapping tools.
+__Note__: The Platform does not yet allow you to edit CWL v1.0 tools, although you can view tool descriptions and run tools. Support for editing CWL v1.0 tools will be added shortly. There are also minor differences between CWL sbg:draft-2 and CWL 1.0 when wrapping tools.
 
 #### Editing a tool
 
-Click on a tool in the navigation pane to open it in the workflow editor. Each open tool or workflow is shown in a separate tab. You can open and edit local tools and also platform tools. The tool editor has the following sections:
+Click on a tool in the navigation pane to open it in the workflow editor. Each open tool or workflow is shown in a separate tab. You can open and edit local tools and also Platform tools. The tool editor has the following sections:
 
 ##### Docker image
 
@@ -70,7 +70,7 @@ images.sbgenomics.com/_\<repository\>_/_\<imagename\>_:_\<tag\>_
 
 where:
 
-* _\<repository\>_ is your platform user name, all in lowercase, and with any non-alphanumeric character in your username replaced with an underscore (“\_”).
+* _\<repository\>_ is your Platform user name, all in lowercase, and with any non-alphanumeric character in your username replaced with an underscore (“\_”).
 * _\<imagename\>_ is the unique name of the image
 * _\<tag\>_ by convention, is the version number of the image.
 
