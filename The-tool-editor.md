@@ -2,7 +2,7 @@
 
 ### Tool editor layout
 
-![Tool editor screenshot](Images/Tool editor screenshot.png)
+![Tool editor screenshot](Images/Tool-editor-screenshot.png)
 
 This example shows a local tool in the tool editor.
 
