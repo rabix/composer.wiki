@@ -15,7 +15,7 @@ The CWL definition specifies the location of the Docker image, and defines the w
 
 A CWL tool definition may expose all the parameters and options available for a command line tool, but often only some parameters and options are exposed, and other more technical parameters and options are set to fixed values.
 
-When the tool is run in a workflow, the inputs to the tool are used to construct the command line in the way that was specified when the tool was wrapped. The command line is executed in a Docker container instantiated from the Docker image containing the tool and its dependencies. The execution process passes the user’s input data to the Docker container, and retrieves the results from the container.
+When the tool is run in a workflow, it runs inside a Docker container created from the Docker image containing the tool and its dependencies. The execution process passes the input data to the Docker container, and retrieves the results from the container. The command line that is used to execute the tool inside the Docker container is constructed from the inputs and arguments that were specified when the tool was wrapped, and the values that have been supplied for those inputs.
 
 ### Tool wrapping components
 
@@ -23,7 +23,7 @@ There are several key components that need to be specified when wrapping a tool.
 
 * The __Docker image__ contains the command line tool and supporting files if required. The Docker image needs to be saved in an image repository, usually either the [Seven Bridges Image Registry](http://docs.sevenbridges.com/docs/the-image-registry) or  [Docker's own image repository on Docker Hub](https://docs.docker.com/docker-hub/repos/).
 
-* The __base command__ is the fixed part of the command line, before any options or parameters.
+* The __base command__ is the fixed part of the command that invokes the tool, before any options or parameters.
 The arguments, despite the name, are any parts of the command line after the base command which you want to be set to fixed values when the tool executes. Arguments can be specified by a prefix or a position on the command line, or both. If an argument can be positioned immediately after the base command, then optionally, you could include it in the base command section instead.
 
 * The __input ports__ define the variable data that you want to supply to the tool when it executes. Many input ports will be files, but input ports can also have other data types, like strings, integers or structures. When a tool is placed in a workflow, an input port can either be connected to an output port of another tool, or can be used to define an input to the workflow.

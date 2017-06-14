@@ -81,7 +81,8 @@ _\<docker-repository\>_:_\<tag\>_
 where:
 
 * _\<docker-repository\>_ is the name of the Docker repository containing the image
-* _\<tag\>_ is xxx (is this right? Are we missing the image name)
+* _\<imagename\>_ is the unique name of the image
+* _\<tag\>_ by convention, is the version number of the image.
 
 ##### Base command
 
@@ -106,15 +107,17 @@ If the argument could be positioned immediately after the base command in the co
 
 Set the values in the object inspector as follows:
 
-* __Use command line binding__: xxx What’s this??? As discussed with Maja. !!!!!! TO COMPLETE!!!!
+* __Use command line binding__: whether to use command line binding. Set this option if you need to specify a prefix or a position (or both) for the argument, and clear it if the argument is a simple value or dynamic expression.
 
-* __Prefix__: any prefix required by the argument. If the prefix is separated from the value by “=”, include “=” in the prefix string. Leave blank if not required.
+* __Prefix__ (shown if **Use command line binding** is selected): any prefix required by the argument. If the prefix is separated from the value by “=”, include “=” in the prefix string. Leave blank if not required.
 
-* __Expression__: the value to use for the argument. This can be a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
+* __Expression__ (shown if **Use command line binding** is selected): the value to use for the argument. This can be a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
-* __Separate value and prefix__: whether there is a space between any prefix and the value.
+* __Separate value and prefix__(shown if **Use command line binding** is selected): whether there is a space between any prefix and the value.
 
-* __Position__: the position in the command line to place this argument, if applicable. Position ordering includes both arguments and commands in a single numbering sequence. Position values are relative, not absolute, so, for example, if you had two positional arguments and one positional input, you could specify positions __-1__, __3__ and __99__. Defaults to __0__ if not set.
+* __Position__ (shown if **Use command line binding** is selected): the position in the command line to place this argument, if applicable. Position ordering includes both arguments and commands in a single numbering sequence. Position values are relative, not absolute, so, for example, if you had two positional arguments and one positional input, you could specify positions __-1__, __3__ and __99__. Defaults to __0__ if not set.
+
+* __Value__ (shown if **Use command line binding** is cleared): the value to use for this argument. This can be a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
 ##### Input ports
 
@@ -146,9 +149,9 @@ The following properties can be set in the object inspector for an input port. F
 
 * __Item separator__ (only shown if __Type__ is __array__): the separator to use between the elements in the array. One of __equal__, __comma__, __semicolon__, __space__ or __repeat__ (this sets the separator to __null__, and repeats the prefix in front of every item in the array).
 
-* __Stage input__ (sbg:draft-2 only, and only shown if __Type__ is __record__ or __File__, or __Type__ is array and __Item Type__ is __record__ or __File__): whether to make any file data available in the tool’s working directory. One of __None__ (the file is available as an input to the tool, but isn’t copied into the tool’s working directory) __Copy__ (the file is copied into the tool’s working directory) or __Link__ (a symlink to the file is copied to the tool’s working directory). You can read more about using staged inputs [here](http://docs.sevenbridges.com/docs/tool-input-ports#section-stage-input).
+* __Stage input__ (CWL sbg:draft-2 only, and only shown if __Type__ is __record__ or __File__, or __Type__ is array and __Item Type__ is __record__ or __File__): whether to make any file data available in the tool’s working directory. One of __None__ (the file is available as an input to the tool, but isn’t copied into the tool’s working directory) __Copy__ (the file is copied into the tool’s working directory) or __Link__ (a symlink to the file is copied to the tool’s working directory). You can read more about using staged inputs [here](http://docs.sevenbridges.com/docs/tool-input-ports#section-stage-input).
 
-* __Secondary files__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__): an optional file extension for a secondary file related to this file, if the tool supports it, for example an index file associated with a BAM file. You can read more about using secondary files [here] (http://docs.sevenbridges.com/docs/tool-input-ports#section-secondary-files).
+* __Secondary files__ (only shown if __Type__ is __File__, or __Type__ is __array__ and __Item Type__ is __File__, and, for CWL sbg:draft-2, if __Include in command line__ is set): an optional file extension for a secondary file related to this file, if the tool supports it, for example an index file associated with a BAM file. You can read more about using secondary files [here] (http://docs.sevenbridges.com/docs/tool-input-ports#section-secondary-files).
 
 * __Description__: more information about the functionality of the input port. This is provided to help the user of the tool when the tool is placed in a workflow, and does not affect operation of the tool. If provided, the __Label__ value is shown against the input port in the workflow editor. For CWL V1.0 tools only, if the input port __Type__ is __File__, __Files__ specifies the valid file types that can be connected to this port (for example, TXT, BAM).
 

@@ -58,7 +58,7 @@ Inputs and outputs allow us to specify the workflow input and output when the wo
 
 Hover over the tool input port (labelled __Input file__) and drag it to the left until you see a dotted circle. Release it to add a workflow input labelled __input_fastq__. Repeat the action for the tool output port (labelled __Report Zip__) to add a workflow output __report_zip__.
 
-__Tip__: If you want to delete a tool, connection, input or output from the workflow canvas, click it, then press the __Backspace__ key on your keyboard, or click the scissors icon ![Cut icon](Images/Cut.png) at the bottom right of the workflow editor. You can undo the deletion (or any other action) by selecting __Edit > Undo__ from the main menu.
+__Tip__: If you want to delete a tool, connection, input or output from the workflow canvas, click it, then press the __Backspace__ key on your keyboard, or click the scissors icon ![Cut icon](Images/Cut.png) at the bottom right of the workflow editor. You can undo the deletion (or any other action) by selecting __Edit > Undo__ (or **Cmd+Z**) from the main menu.
 
 #### Step 5: Inspect the CWL code for the workflow
 
