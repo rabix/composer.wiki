@@ -2,7 +2,7 @@
 
 When you open Rabix Composer for the first time you will see the welcome tab, with some tips to help you set up your workspace and get started. The welcome tab is the introductory tab for the tool and workflow editor. You will also see a navigation pane on the left.
 
-Once you have [added a local workspace](Getting-started#adding-a-local-workspace) the __My Projects__ tab of the navigation pane shows the tools, workflows and other files in your local workspace. If you have [connected a Platform account](Getting-started#connecting-a-platform-account), the __My Projects__ tab also shows the tools and workflows in your Platform projects, and the __Public Apps__ tab shows the public tools and workflows on the Platform.
+Once you have [added a local workspace](Getting-started#adding-a-local-workspace) the **My Projects** tab of the navigation pane shows the tools, workflows and other files in your local workspace. If you have [connected a Platform account](Getting-started#connecting-a-platform-account), the **My Projects** tab also shows the tools and workflows in your Platform projects, and the **Public Apps** tab shows the public tools and workflows on the Platform.
 
 When you double-click an app (a workflow or tool) in the navigation pane, the app opens in the Rabix Composer editor. Each app opens in a separate tab. Workflows open in the [workflow editor](Rabix-Composer-basics#about-the-workflow-editor) and tools open in the [tool editor](Rabix-Composer-basics#about-the-tool-editor). If you select an object in the editor, you may also see the _object inspector_ on the right hand side. The object inspector shows you more information about the selected object and allows you to view and set its properties.
 
@@ -29,13 +29,13 @@ If you are not familiar with the tool wrapping process, or if you would like a r
 
 ### Saving and publishing apps
 
-When you are satisfied with your app (tool or workflow) you can click the __Save__ icon ![Save icon](Images/Save.png) at the top right of the editor to save it.
+When you are satisfied with your app (tool or workflow) you can click the **Save** icon ![Save icon](Images/Save.png) at the top right of the editor to save it.
 
 You can also:
 
-* Click the __Publish to Platform__ icon ![Publish to Platform icon](Images/Publish-to-platform.png) to publish the app to a Platform project (local apps only)
-* Click the __Open on Platform__ icon ![Open on Platform icon](Images/Open-on-platform.png) to view the app on the Platform (Platform apps only). From there, you can run the app, and, for CWL sbg:draft-2 apps only, also edit them.
-* Click __Revision__ to view the revision history of the app (Platform apps only).
+* Click the **Publish to Platform** icon ![Publish to Platform icon](Images/Publish-to-platform.png) to publish the app to a Platform project (local apps only)
+* Click the **Open on Platform** icon ![Open on Platform icon](Images/Open-on-platform.png) to view the app on the Platform (Platform apps only). From there, you can run the app, and, for CWL sbg:draft-2 apps only, also edit them.
+* Click **Revision** to view the revision history of the app (Platform apps only).
 
 ### Testing apps
 
@@ -53,5 +53,5 @@ To open the Settings tab, click ![Settings icon](Images/Settings.png).
 
 To add a Platform account:
 
-1. Click __Add an Account__, and specify the Platform URL. For the Seven Bridges Platform the URL is **https://igor.sbgenomics.com**, for the CGC, it's **https://cgc.sbgenomics.com**, and for Cavatica, it's **https://cavatica.sbgenomics.com**. You also need to specify your [Platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token).
-1. Click __Apply Changes__. You will see a folder for the Platform in the navigation pane. You can now open existing projects and add and edit apps in those projects.
+1. Click **Add an Account**, and specify the Platform URL. For the Seven Bridges Platform the URL is **https://igor.sbgenomics.com**, for the CGC, it's **https://cgc.sbgenomics.com**, and for Cavatica, it's **https://cavatica.sbgenomics.com**. You also need to specify your [Platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token).
+1. Click **Apply Changes**. You will see a folder for the Platform in the navigation pane. You can now open existing projects and add and edit apps in those projects.

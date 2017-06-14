@@ -19,14 +19,14 @@ When the tool is run in a workflow, it runs inside a Docker container created fr
 
 There are several key components that need to be specified when wrapping a tool. Here’s a brief description of each. This [tool editor tutorial](Tool-editor-tutorial-1) looks at each component in more detail and shows how they could be defined when wrapping a real command line tool using Rabix Composer.
 
-* The __Docker image__ contains the command line tool and supporting files if required. The Docker image needs to be saved in an image repository, usually either the [Seven Bridges Image Registry](http://docs.sevenbridges.com/docs/the-image-registry) or  [Docker's own image repository on Docker Hub](https://docs.docker.com/docker-hub/repos/).
+* The **Docker image** contains the command line tool and supporting files if required. The Docker image needs to be saved in an image repository, usually either the [Seven Bridges Image Registry](http://docs.sevenbridges.com/docs/the-image-registry) or  [Docker's own image repository on Docker Hub](https://docs.docker.com/docker-hub/repos/).
 
-* The __base command__ is the fixed part of the command that invokes the tool, before any options or parameters.
+* The **base command** is the fixed part of the command that invokes the tool, before any options or parameters.
 The arguments, despite the name, are any parts of the command line after the base command which you want to be set to fixed values when the tool executes. Arguments can be specified by a prefix or a position on the command line, or both. If an argument can be positioned immediately after the base command, then optionally, you could include it in the base command section instead.
 
-* The __input ports__ define the variable data that you want to supply to the tool when it executes. Many input ports will be files, but input ports can also have other data types, like strings, integers or structures. When a tool is placed in a workflow, an input port can either be connected to an output port of another tool, or can be used to define an input to the workflow.
+* The **input ports** define the variable data that you want to supply to the tool when it executes. Many input ports will be files, but input ports can also have other data types, like strings, integers or structures. When a tool is placed in a workflow, an input port can either be connected to an output port of another tool, or can be used to define an input to the workflow.
 
-* The __output ports__ define the data that the tool creates when it executes. Many outputs will be files, but output ports can also have other data types, like strings, integers or structures. When a tool is placed in a workflow, an output port can either be connected to an input port of another tool, or can be used to define an output to the workflow.
+* The **output ports** define the data that the tool creates when it executes. Many outputs will be files, but output ports can also have other data types, like strings, integers or structures. When a tool is placed in a workflow, an output port can either be connected to an input port of another tool, or can be used to define an output to the workflow.
 
 ### About dynamic expressions
 

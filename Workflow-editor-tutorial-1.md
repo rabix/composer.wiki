@@ -13,9 +13,9 @@ In this tutorial, we will:
 - use the Rabix workflow editor create a simple workflow on the Platform containing a single tool and its inputs and outputs
 - run the workflow as a task on the Platform
 
-The tool we will use in the workflow is __FASTQC__, which reads a set of sequence files and produces a quality report for each one as a zip file.
+The tool we will use in the workflow is **FASTQC**, which reads a set of sequence files and produces a quality report for each one as a zip file.
 
-__Note__: In this tutorial, we use Rabix Composer to create a simple workflow directly on the Platform. This is a straightforward example to get you familiar with Rabix Composer. For a more complex workflow, you would often choose to develop and test the workflow locally, before publishing it to the Platform and testing it there. [Workflow editor tutorial 2](Workflow-editor-tutorial-2) shows you how to do that.
+**Note**: In this tutorial, we use Rabix Composer to create a simple workflow directly on the Platform. This is a straightforward example to get you familiar with Rabix Composer. For a more complex workflow, you would often choose to develop and test the workflow locally, before publishing it to the Platform and testing it there. [Workflow editor tutorial 2](Workflow-editor-tutorial-2) shows you how to do that.
 
 #### Prerequisites
 
@@ -28,25 +28,25 @@ Before starting this tutorial, you need to:
 
 #### Step 1: View the apps available on the Platform
 
-Open Rabix Composer. In the navigation pane, click __Public Apps__ to see a list of all the public apps available on the Platform. You can organize the apps by toolkit or by category, or you can search for an app  by name or partial name. Apps may be tools (shown as ![Tool icon](Images/Tool.png)) or workflows (shown as ![Workflow icon](Images/Workflow.png)).
+Open Rabix Composer. In the navigation pane, click **Public Apps** to see a list of all the public apps available on the Platform. You can organize the apps by toolkit or by category, or you can search for an app  by name or partial name. Apps may be tools (shown as ![Tool icon](Images/Tool.png)) or workflows (shown as ![Workflow icon](Images/Workflow.png)).
 
-In the left-hand navigation pane, click __My Apps__ to see your local files and your projects on the Platform. In the __Local Files__ section you will see all the files you have in your local workspace, not just the tools and workflows. In the __Platform__ section you will see all the projects you can access on the Platform. Click on a project to see the apps available in that project.
+In the left-hand navigation pane, click **My Apps** to see your local files and your projects on the Platform. In the **Local Files** section you will see all the files you have in your local workspace, not just the tools and workflows. In the **Platform** section you will see all the projects you can access on the Platform. Click on a project to see the apps available in that project.
 
 When you use the workflow editor to create workflows, you will be able to drag apps from any of these locations directly onto your workflow canvas.
 
 #### Step 2: Use Rabix Composer to create a workflow on the Platform
 
-Click __+__ at the top right to create a new tab in the editor.
+Click **+** at the top right to create a new tab in the editor.
 
-In the tab that is created, click __Workflow__, then __Seven Bridges__.
+In the tab that is created, click **Workflow**, then **Seven Bridges**.
 
-Specify __Tutorial1__ for the app name, and take care to set CWL Version to __sbg:draft-2__ (unlike Rabix Composer, the Platform does not yet fully support CWL 1.0). Leave the app type as __Workflow__, and choose a destination project from the drop-down.
+Specify **Tutorial1** for the app name, and take care to set CWL Version to **sbg:draft-2** (unlike Rabix Composer, the Platform does not yet fully support CWL 1.0). Leave the app type as **Workflow**, and choose a destination project from the drop-down.
 
-Click __Create__ to create the workflow on the Platform. The new workflow opens in the __Graph__ view.
+Click **Create** to create the workflow on the Platform. The new workflow opens in the **Graph** view.
 
 #### Step 3: Use the visual editor to add the FastQC tool to the workflow
 
-In the navigation pane, click __Public Apps__ and enter __FastQC__ in the search box. Select the tool called __FastQC__ and drag it from the left-hand side to the workflow canvas (tools have this icon ![Tool icon](Images/Tool.png)). The __FastQC__ tool is placed on the workflow canvas with one input port and one output port.
+In the navigation pane, click **Public Apps** and enter **FastQC** in the search box. Select the tool called **FastQC** and drag it from the left-hand side to the workflow canvas (tools have this icon ![Tool icon](Images/Tool.png)). The **FastQC** tool is placed on the workflow canvas with one input port and one output port.
 
 Hover over the tool to see the name of each port.
 
@@ -54,38 +54,38 @@ Hover over the tool to see the name of each port.
 
 Inputs and outputs allow us to specify the workflow input and output when the workflow is run as a task, or used as a component in a larger workflow.
 
-Hover over the tool input port (labelled __Input file__) and drag it to the left until you see a dotted circle. Release it to add a workflow input labelled __input_fastq__. Repeat the action for the tool output port (labelled __Report Zip__) to add a workflow output __report_zip__.
+Hover over the tool input port (labelled **Input file**) and drag it to the left until you see a dotted circle. Release it to add a workflow input labelled **input_fastq**. Repeat the action for the tool output port (labelled **Report Zip**) to add a workflow output **report_zip**.
 
-__Tip__: If you want to delete a tool, connection, input or output from the workflow canvas, click it, then press the __Backspace__ key on your keyboard, or click the scissors icon ![Cut icon](Images/Cut.png) at the bottom right of the workflow editor. You can undo the deletion (or any other action) by selecting __Edit > Undo__ (or **Cmd+Z**) from the main menu.
+**Tip**: If you want to delete a tool, connection, input or output from the workflow canvas, click it, then press the **Backspace** key on your keyboard, or click the scissors icon ![Cut icon](Images/Cut.png) at the bottom right of the workflow editor. You can undo the deletion (or any other action) by selecting **Edit > Undo** (or **Cmd+Z**) from the main menu.
 
 #### Step 5: Inspect the CWL code for the workflow
 
-In the workflow editor, click __Code__ to see the CWL for this workflow. It is possible to edit the CWL directly, then switch seamlessly back to one of the other views and view the changes. We won’t do that in this tutorial, so click __Graph View__ to return to the workflow canvas.
+In the workflow editor, click **Code** to see the CWL for this workflow. It is possible to edit the CWL directly, then switch seamlessly back to one of the other views and view the changes. We won’t do that in this tutorial, so click **Graph View** to return to the workflow canvas.
 
 #### Step 6: Save the workflow
 
-Click the __Save__ icon ![Save icon](Images/Save.png) at the top right of the workflow canvas, add a revision note, then click __Publish__ to publish the app to the Platform.
+Click the **Save** icon ![Save icon](Images/Save.png) at the top right of the workflow canvas, add a revision note, then click **Publish** to publish the app to the Platform.
 
 #### Step 7: View the workflow on the Platform
 
-In the workflow editor, click the __Open on Platform__ icon ![Open on Platform icon](Images/Open-on-platform.png) to open the app in the Platform workflow editor. You can also open your app directly on the Platform (you will find your app on the __Apps__ tab of the project you created it in). Note that the Platform workflow editor shows additional input ports for FastQC, because these are optional ports, and by default, Rabix Composer only shows mandatory ports to avoid clutter.
+In the workflow editor, click the **Open on Platform** icon ![Open on Platform icon](Images/Open-on-platform.png) to open the app in the Platform workflow editor. You can also open your app directly on the Platform (you will find your app on the **Apps** tab of the project you created it in). Note that the Platform workflow editor shows additional input ports for FastQC, because these are optional ports, and by default, Rabix Composer only shows mandatory ports to avoid clutter.
 
 #### Step 8: Get sample data files needed to test the workflow
 
-To test the workflow on the Platform, we are going to use paired-end read files, as these are small so the workflow will run quickly. On the Platform, select __Data > Public Reference files__ and in the search box, enter __merged-tumor.converted__. You should see two files, __merged-tumor.converted.pe\_1.fastq__ and __merged-tumor.converted.pe\_2.fastq__. Paired-end read files are normally processed as a pair, so select both files then click __Copy to__, and specify the destination project containing the workflow you have just created.
+To test the workflow on the Platform, we are going to use paired-end read files, as these are small so the workflow will run quickly. On the Platform, select **Data > Public Reference files** and in the search box, enter **merged-tumor.converted**. You should see two files, **merged-tumor.converted.pe\_1.fastq** and **merged-tumor.converted.pe\_2.fastq**. Paired-end read files are normally processed as a pair, so select both files then click **Copy to**, and specify the destination project containing the workflow you have just created.
 
 #### Step 9: Run the workflow on the Platform
 
-In the workflow editor, click the __Open on Platform__ icon ![Open on Platform icon](Images/Open-on-platform.png) to open the app in the Platform workflow editor.
+In the workflow editor, click the **Open on Platform** icon ![Open on Platform icon](Images/Open-on-platform.png) to open the app in the Platform workflow editor.
 
-In the Platform workflow editor, click __Run__ (top left of the workflow editor). This prepares a task to run the workflow, but, despite the name, doesn’t actually run it. A draft task is created, and shows an error for the __#input_fastq__ parameter. This simply means you must supply a value for this parameter before you can run the task.
+In the Platform workflow editor, click **Run** (top left of the workflow editor). This prepares a task to run the workflow, but, despite the name, doesn’t actually run it. A draft task is created, and shows an error for the **#input_fastq** parameter. This simply means you must supply a value for this parameter before you can run the task.
 
-On the Platform, click __Select Files__, then select the two files you copied to the project just now, __merged-tumor.converted.pe\_1.fastq__ and __merged-tumor.converted.pe\_2.fastq__. Click __Save__. You have now supplied two files to feed into the workflow’s input.
+On the Platform, click **Select Files**, then select the two files you copied to the project just now, **merged-tumor.converted.pe\_1.fastq** and **merged-tumor.converted.pe\_2.fastq**. Click **Save**. You have now supplied two files to feed into the workflow’s input.
 
-Click __Run__. The task should take around 3-5 minutes to run. You will receive an email when it completes.
+Click **Run**. The task should take around 3-5 minutes to run. You will receive an email when it completes.
 
 #### Step 10: View the workflow results
 
-When you receive the notification email, click the link in the email to view the results. You should see that the task was successful and that two output files __\_4\_merged-tumor.converted.pe\_1\_fastqc.zip__ and __\_4\_merged-tumor.converted.pe\_2\_fastqc.zip__ were created.
+When you receive the notification email, click the link in the email to view the results. You should see that the task was successful and that two output files **\_4\_merged-tumor.converted.pe\_1\_fastqc.zip** and **\_4\_merged-tumor.converted.pe\_2\_fastqc.zip** were created.
 
 These files contain information about the quality of the paired end read input files. In [workflow editor tutorial 2](Workflow-editor-tutorial-2), we will create a workflow that also includes a step to convert these zip files into a format that can be viewed on the Platform.

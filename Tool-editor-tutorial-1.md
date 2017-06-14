@@ -116,7 +116,7 @@ If you want to know more about Docker commands, you will find a list of common D
 
 #### Step 5: Create the new tool
 
-In Rabix Composer, click __+__, then select __Create a command line tool__. Enter the following:
+In Rabix Composer, click **+**, then select **Create a command line tool**. Enter the following:
 
 - Set **App Name** to **samtools-sort**
 - Set **CWL version** to **sbg:draft-2**
@@ -227,22 +227,22 @@ Click the **Save** icon ![Save icon](Images/Save.png) at the top right to save t
 
 Testing the tool locally allows you to rapidly check that you have wrapped it correctly and that it generates the results you expect before uploading it to the Platform.
 
-Firstly, we need to obtain a BAM file. We’ll download a paired end read file from the Platform public files. It’s small, and won’t take too long to download or process. On the Platform, select __Data > Public Reference files__ and enter __G26234.HCC1187\_1M.aligned.bam__ in the search box.
+Firstly, we need to obtain a BAM file. We’ll download a paired end read file from the Platform public files. It’s small, and won’t take too long to download or process. On the Platform, select **Data > Public Reference files** and enter **G26234.HCC1187\_1M.aligned.bam** in the search box.
 
-Click on the file of this name (not the one ending with .__bai__) then click __Download__.
+Click on the file of this name (not the one ending with .**bai**) then click **Download**.
 
 Open a terminal window in the folder where you downloaded Rabix Executor. To run it, we will use the following format of the command
 
     ./rabix <app-name> -- \{--<input-id> <input-value>} . . .
 
-where _\<app-name>_ is the name of the tool we are testing, _\<input-id>_ is the id of one of the tool input ports, and _\<input-value\>_ is the value we want to assign to that port. In our case, we have two input ports. We will set input port id __input\_bam\_file__ to the file we have just downloaded, and input port id __sorted\_file\_name__ to __sorted.bam__.
+where _\<app-name>_ is the name of the tool we are testing, _\<input-id>_ is the id of one of the tool input ports, and _\<input-value\>_ is the value we want to assign to that port. In our case, we have two input ports. We will set input port id **input\_bam\_file** to the file we have just downloaded, and input port id **sorted\_file\_name** to **sorted.bam**.
 
 So, in the terminal window enter (on a single line)
 
     ./rabix <path-to-tool>/samtools_sort.cwl -- --input_bam_file <path-to-bam-file>/G26234.HCC1187_1M.aligned.bam
     --sorted_file_name sorted.bam
 
-where _\<path-to-tool\>_ is the location where you saved __samtools\_sort.cwl__ and _\<path-to-bam-file\>_ is the location where you saved the downloaded BAM file.
+where _\<path-to-tool\>_ is the location where you saved **samtools\_sort.cwl** and _\<path-to-bam-file\>_ is the location where you saved the downloaded BAM file.
 
 When the command completes, you will see
 
@@ -254,22 +254,22 @@ followed by some information about the task, and the location of the output file
 
 When you are happy that the tool is working, you can publish it to the Platform and run it with real data. Before doing this, ensure you have added at least one Platform project to your workspace.
 
-We are going to use a typical BAM file from the 1000 Genomes project to test the tool on the Platform, so first you need to copy it to your project. On the Platform, select __Data > Public Reference files__ and enter __NA12878.ga2.exome.maq.raw.bam__ in the search box. Note that this is a far bigger file than we used above, and the task will take longer to run (around 75 minutes).
+We are going to use a typical BAM file from the 1000 Genomes project to test the tool on the Platform, so first you need to copy it to your project. On the Platform, select **Data > Public Reference files** and enter **NA12878.ga2.exome.maq.raw.bam** in the search box. Note that this is a far bigger file than we used above, and the task will take longer to run (around 75 minutes).
 
-__Note__: If you prefer, you could use the paired end read file we used to test the tool locally instead, as this will return a result in a few minutes. If so, search for __G26234.HCC1187\_1M.aligned.bam__ instead.
+**Note**: If you prefer, you could use the paired end read file we used to test the tool locally instead, as this will return a result in a few minutes. If so, search for **G26234.HCC1187\_1M.aligned.bam** instead.
 
-Select the file then click __Copy to__, and specify a destination project of your choice.
+Select the file then click **Copy to**, and specify a destination project of your choice.
 
-In Rabix Composer, open the local __samtools-sort__ app. Click the **Publish to Platform** icon ![Publish to Platform icon](Images/Publish-to-platform.png) to publish it to a Platform project. Specify an __App Name__ of your choice and the __Destination Project__ you copied the test data file to, then click __Publish__. The tool is copied to the Platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
+In Rabix Composer, open the local **samtools-sort** app. Click the **Publish to Platform** icon ![Publish to Platform icon](Images/Publish-to-platform.png) to publish it to a Platform project. Specify an **App Name** of your choice and the **Destination Project** you copied the test data file to, then click **Publish**. The tool is copied to the Platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
 
-In Rabix Composer, select the Platform copy of the tool and open it in the tool editor. Click the **Open on Platform** icon ![Open on Platform icon](Images/Open-on-platform.png) to open the app on Platform. From here, click __Run__ to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
+In Rabix Composer, select the Platform copy of the tool and open it in the tool editor. Click the **Open on Platform** icon ![Open on Platform icon](Images/Open-on-platform.png) to open the app on Platform. From here, click **Run** to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
 
-You will see warning messages on the __Set Input Data__ tab because no inputs have been specified yet. Click __Select Files__, and select __NA12878.ga2.exome.maq.raw.bam__. Click __Save__.
+You will see warning messages on the **Set Input Data** tab because no inputs have been specified yet. Click **Select Files**, and select **NA12878.ga2.exome.maq.raw.bam**. Click **Save**.
 
-Go to the __Define App Settings__ tab and for __sorted\_file\_name__, enter __sorted\_bam\_file.bam__. Click __Run__.
+Go to the **Define App Settings** tab and for **sorted\_file\_name**, enter **sorted\_bam\_file.bam**. Click **Run**.
 
 This analysis will take around 75 minutes to run, and you will receive an email when it completes.
 
 #### Step 14: View the results
 
-When you receive the notification email, click the link in the email to view the results. You should see that the task was successful and that a single 17.8GB output file, __1\_sorted\_bam\_file.bam__ was created containing the sorted BAM data .
+When you receive the notification email, click the link in the email to view the results. You should see that the task was successful and that a single 17.8GB output file, **1\_sorted\_bam\_file.bam** was created containing the sorted BAM data .
