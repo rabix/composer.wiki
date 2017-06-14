@@ -8,7 +8,7 @@ Rabix runs on the following environments:
 
 ## Installing Rabix Composer
 
-1. Download the [latest release of Rabix Composer (project Cottontail)](https://github.com/rabix/cottontail-frontend/releases).
+1. Download the [latest release of Rabix Composer (project Cottontail)](https://github.com/rabix/cottontail-frontend/releases). **Note**: for the Beta release, contact adrian.sharma@sbgenomics.com.
 2. Once the download has completed, unpack the downloaded archive.
 
 ## Setting up Rabix Composer
