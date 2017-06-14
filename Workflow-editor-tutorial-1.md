@@ -70,7 +70,7 @@ Click the __Save__ icon ![Save icon](Images/Save.png) at the top right of the wo
 
 #### Step 7: View the workflow on the Platform
 
-In the workflow editor, click the __Open on Platform__ icon ![Open on Platform icon](Images/Open on platform.png) to open the app in the Platform workflow editor. You can also open your app directly on the Platform (you will find your app on the __Apps__ tab of the project you created it in). Note that the Platform workflow editor shows additional input ports for FastQC, because these are optional ports, and by default, Rabix Composer only shows mandatory ports to avoid clutter.
+In the workflow editor, click the __Open on Platform__ icon ![Open on Platform icon](Images/Open-on-platform.png) to open the app in the Platform workflow editor. You can also open your app directly on the Platform (you will find your app on the __Apps__ tab of the project you created it in). Note that the Platform workflow editor shows additional input ports for FastQC, because these are optional ports, and by default, Rabix Composer only shows mandatory ports to avoid clutter.
 
 #### Step 8: Get sample data files needed to test the workflow
 
@@ -78,7 +78,7 @@ To test the workflow on the Platform, we are going to use paired-end read files,
 
 #### Step 9: Run the workflow on the Platform
 
-In the workflow editor, click the __Open on Platform__ icon ![Open on Platform icon](Images/Open on platform.png) to open the app in the Platform workflow editor.
+In the workflow editor, click the __Open on Platform__ icon ![Open on Platform icon](Images/Open-on-platform.png) to open the app in the Platform workflow editor.
 
 In the Platform workflow editor, click __Run__ (top left of the workflow editor). This prepares a task to run the workflow, but, despite the name, doesn’t actually run it. A draft task is created, and shows an error for the __#input_fastq__ parameter. This simply means you must supply a value for this parameter before you can run the task.
 

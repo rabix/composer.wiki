@@ -20,7 +20,7 @@ __[6]__ Workflow editor pane showing a public workflow from the platform, __RSEM
 
 __[7]__ Object inspector for tool node __RSEM Prepare Reference__ in the workflow.
 
-__[8]__ Editor functions (![Plus icon](Images/Plus.png) to zoom in, ![Minus icon](Images/Minus.png) to zoom out, ![Fit image icon](Images/Fit image.png) to fit the image to the screen, ![Redraw layout icon](Images/Redraw layout.png) to redraw the layout and ![Cut icon](Images/Cut.png) to delete the selected item from the workflow).
+__[8]__ Editor functions (![Plus icon](Images/Plus.png) to zoom in, ![Minus icon](Images/Minus.png) to zoom out, ![Fit image icon](Images/Fit-image.png) to fit the image to the screen, ![Redraw layout icon](Images/Redraw-layout.png) to redraw the layout and ![Cut icon](Images/Cut.png) to delete the selected item from the workflow).
 
 __[9]__ Workflow status bar, showing the CWL version and the error state.
 

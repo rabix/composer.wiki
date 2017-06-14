@@ -35,7 +35,7 @@ When you are satisfied with your app (tool or workflow) you can click the __Save
 
 You can also:
 
-* Click the __Publish to Platform__ icon ![Publish to Platform icon](Images/Publish to platform.png) to publish the app to a Platform project (local apps only)
+* Click the __Publish to Platform__ icon ![Publish to Platform icon](Images/Publish-to-platform.png) to publish the app to a Platform project (local apps only)
 * Click the __Open on Platform__ icon ![Open on Platform icon](Images/Open on platform.png) to view the app on the Platform (Platform apps only). From there, you can run the app, and, for CWL sbg:draft-2 apps only, also edit them.
 * Click __Revision__ to view the revision history of the app (Platform apps only).
 
