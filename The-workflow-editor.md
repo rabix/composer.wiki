@@ -6,15 +6,15 @@ This example shows a public workflow, **RSEM 1.2.31 Workflow With Star Aligner**
 
 **[1]** Navigation pane tabs allow you to select from **My Projects** and **Public Apps**. There is also a search box in this area, and for public apps (selected in this example), the option to group the apps by toolkit or by category.
 
-**[2]** Navigation pane showing (in this example) the public apps on the platform, grouped by toolkit.
+**[2]** Navigation pane showing (in this example) the public apps on the Platform, grouped by toolkit.
 
 **[3]** Tabs for open workflows and tools.
 
 **[4]** Tabs for workflow editor views (**App Info**, **Graph** and **Code**).
 
-**[5]** Commands available for platform apps (**Open on Platform**, **Save** and **View Revisions**).
+**[5]** Commands available for Platform apps (**Open on Platform**, **Save** and **View Revisions**).
 
-**[6]** Workflow editor pane showing a public workflow from the platform, **RSEM 1.2.31 Workflow With Star Aligner**.
+**[6]** Workflow editor pane showing a public workflow from the Platform, **RSEM 1.2.31 Workflow With Star Aligner**.
 
 **[7]** Object inspector for tool node **RSEM Prepare Reference** in the workflow.
 
@@ -34,9 +34,9 @@ The **App Info** view allows you to see and set general information about the wo
 
 To create a workflow, click ![Plus icon](Images/Plus.png) at the far right of the open tabs, select **Create a Workflow**, then follow the instructions.
 
-You can choose whether to create the workflow in your local workspace or in a platform project. You can also choose whether to use the older CWL **sbg:draft-2** version, or the latest CWL **v1.0** version. If you create a local workflow, you can choose whether to use YAML format (file extension **.cwl**) or JSON format (file extension **.json**). Platform workflows are always created as JSON.
+You can choose whether to create the workflow in your local workspace or in a Platform project. You can also choose whether to use the older CWL **sbg:draft-2** version, or the latest CWL **v1.0** version. If you create a local workflow, you can choose whether to use YAML format (file extension **.cwl**) or JSON format (file extension **.json**). Platform workflows are always created as JSON.
 
-**Note**: The platform does not yet allow you to edit CWL v1.0 workflows, although you can run them.
+**Note**: The Platform does not yet allow you to edit CWL v1.0 workflows, although you can run them.
 
 Read about [CWL formats and versions](Introduction-to-Rabix-and-Rabix-Composer#about-cwl-formats-and-versions) to decide which CWL file format and version to choose.
 
