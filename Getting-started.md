@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ## System Requirements
 
 Rabix runs on the following environments:

@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ### Wrapping samtools sort
 
 #### Time to complete

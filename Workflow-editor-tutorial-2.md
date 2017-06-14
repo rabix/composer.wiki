@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ### Creating and executing a workflow locally and on the Platform
 
 #### Time to complete

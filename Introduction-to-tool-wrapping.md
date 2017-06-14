@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ### About tool wrapping
 
 The process of describing a command line tool in CWL so that it can be run as an app or used in a workflow with other tools and apps is known as wrapping the tool. The Rabix Composer tool editor is used to wrap tools.

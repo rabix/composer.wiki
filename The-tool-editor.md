@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ### Tool editor layout
 
 ![Tool editor screenshot](Images/Tool-editor-screenshot.png)

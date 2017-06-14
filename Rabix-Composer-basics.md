@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ### UI Tour
 
 When you open Rabix Composer for the first time you will see the welcome tab, with some tips to help you set up your workspace and get started. The welcome tab is the introductory tab for the tool and workflow editor. You will also see a navigation pane on the left.

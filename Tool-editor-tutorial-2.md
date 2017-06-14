@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ### Using a dynamic expression in a tool description
 
 This tutorial is coming soon.

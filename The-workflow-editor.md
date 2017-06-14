@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 ### Workflow editor layout
 
 ![Workflow editor screenshot](Images/Workflow-editor-screenshot.png)
