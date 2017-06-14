@@ -2,7 +2,7 @@
 
 ### Workflow editor layout
 
-![Workflow editor screenshot](Images/Workflow editor screenshot.png)
+![Workflow editor screenshot](Images/Workflow-editor-screenshot.png)
 
 This example shows a public workflow, __RSEM 1.2.31 Workflow With Star Aligner__, in the workflow editor.
 
