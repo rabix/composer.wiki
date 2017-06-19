@@ -2,9 +2,9 @@
 
 When you open Rabix Composer for the first time you will see the welcome tab, with some tips to help you set up your workspace and get started. The welcome tab is the introductory tab for the tool and workflow editor. You will also see a navigation pane on the left.
 
-Once you have [added a local workspace](Configurationadding-a-local-workspace) the **My Projects** tab of the navigation pane shows the tools, workflows and other files in your local workspace. If you have [connected a Platform account](Configuration#connecting-a-platform-account), the **My Projects** tab also shows the tools and workflows in your Platform projects, and the **Public Apps** tab shows the public tools and workflows on the Platform.
+Once you have [added a local workspace](Configuration#adding-a-local-workspace) the **My Projects** tab of the navigation pane shows the tools, workflows and other files in your local workspace. If you have [connected a Platform account](Configuration#connecting-a-platform-account), the **My Projects** tab also shows the tools and workflows in your Platform projects, and the **Public Apps** tab shows the public tools and workflows on the Platform.
 
-When you double-click an app (a workflow or tool) in the navigation pane, the app opens in the Rabix Composer editor. Each app opens in a separate tab. Workflows open in the [workflow editor](Rabix-Composer-basics#about-the-workflow-editor) and tools open in the [tool editor](Rabix-Composer-basics#about-the-tool-editor). If you select an object in the editor, you may also see the _object inspector_ on the right hand side. The object inspector shows you more information about the selected object and allows you to view and set its properties.
+When you double-click an app (a workflow or tool) in the navigation pane, the app opens in the Rabix Composer editor. Each app opens in a separate tab. Workflows open in the [workflow editor](Rabix-Composer-basics#the-workflow-editor) and tools open in the [tool editor](Rabix-Composer-basics#the-tool-editor). If you select an object in the editor, you may also see the _object inspector_ on the right hand side. The object inspector shows you more information about the selected object and allows you to view and set its properties.
 
 ### The workflow editor
 
