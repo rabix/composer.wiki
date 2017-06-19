@@ -25,7 +25,7 @@ Like the workflow editor, the tool editor allows you to create tools locally or 
 
 You can read more about the tool editor [here](The-tool-editor).
 
-If you are not familiar with the tool wrapping process, or if you would like a refresher, we recommend you read the [introduction to tool wrapping](Introduction-to-tool-wrapping) then follow this simple [tool editor tutorial](Tool editor tutorial 1) before using the tool editor to wrap your first tool.
+If you are not familiar with the tool wrapping process, or if you would like a refresher, we recommend you read the [introduction to tool wrapping](Introduction-to-tool-wrapping) then follow this simple [tool editor tutorial](Tool-editor-tutorial-1) before using the tool editor to wrap your first tool.
 
 ### Saving and publishing apps
 

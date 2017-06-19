@@ -2,7 +2,7 @@
 
 The tool editor is a visual editor for creating and editing CWL tools. The process of creating a CWL tool from a command line tool is often known as _wrapping_ a tool.
 
-If you are not familiar with the tool wrapping process, or if you would like a refresher, we recommend you read the [introduction to tool wrapping](Introduction-to-tool-wrapping) then follow this simple [tool editor tutorial](Tool editor tutorial 1) before using the tool editor to wrap your own tool.
+If you are not familiar with the tool wrapping process, or if you would like a refresher, we recommend you read the [introduction to tool wrapping](Introduction-to-tool-wrapping) then follow this simple [tool editor tutorial](Tool-editor-tutorial-1) before using the tool editor to wrap your own tool.
 
 ### Tool editor layout
 
