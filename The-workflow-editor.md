@@ -2,6 +2,8 @@
 
 The workflow editor is a visual editor for creating and editing CWL workflows.
 
+You can follow this [simple tutorial](Workflow-editor-tutorial-1) to learn more about the workflow editor.
+
 ### Workflow editor layout
 
 ![Workflow editor screenshot](Images/Workflow-editor-screenshot.png)
