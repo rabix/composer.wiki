@@ -10,7 +10,7 @@ When you double-click an app (a workflow or tool) in the navigation pane, the ap
 
 The Rabix Composer workflow editor allows you to create and edit workflows, either locally or directly on the Platform. When you are ready, you can publish your workflow to the Platform from the workflow editor. You can also open Platform workflows directly from the workflow editor.
 
-You can read more about the workflow editor[here](The-workflow-editor).
+You can read more about the workflow editor [here](The-workflow-editor).
 
 There are also some tutorials which walk you through the process of creating and running some simple workflows in the workflow editor. You can learn how to:
 
@@ -23,7 +23,7 @@ The Rabix Composer tool editor allows you to describe command line tools in CWL 
 
 Like the workflow editor, the tool editor allows you to create tools locally or directly on the Platform. When you are ready, you can publish your tool to the Platform from the tool editor. You can also execute Platform tools from the tool editor.
 
-You can read more about the tool editor[here](The-tool-editor).
+You can read more about the tool editor [here](The-tool-editor).
 
 If you are not familiar with the tool wrapping process, or if you would like a refresher, we recommend you read the [introduction to tool wrapping](Introduction-to-tool-wrapping) then follow this simple [tool editor tutorial](Tool editor tutorial 1) before using the tool editor to wrap your first tool.
 
