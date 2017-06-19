@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Introduction to Rabix and Rabix Composer](Introduction-to-Rabix-and-Rabix-Composer)
 * [Getting started](getting-started)
+* [Configuration](Configuration)
 * [Rabix Composer basics](Rabix-Composer-basics)
 * [The workflow editor](The-workflow-editor)
 * [The tool editor](The-tool-editor)
