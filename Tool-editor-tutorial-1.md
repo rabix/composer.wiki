@@ -20,10 +20,10 @@ This tutorial uses the concepts explained in the [introduction to tool wrapping]
 
 Before starting this tutorial, you need to:
 
-- [Install Rabix Composer](getting-started#installing-rabix-composer)
+- [Install Rabix Composer](Installation#installing-rabix-composer)
 - Set up Rabix Composer
-    - [add a local workspace](getting-started#adding-a-local-workspace)
-    - [connect a Platform account and add at least one Platform project to your workspace](getting-started#connecting-a-platform-account)
+    - [add a local workspace](Configuration#adding-a-local-workspace)
+    - [connect a Platform account and add at least one Platform project to your workspace](Configuration#connecting-a-platform-account)
 - [Install Rabix Executor and pre-requisites](https://github.com/rabix/bunny)
 - [Install Docker](http://docs.sevenbridges.com/docs/install-docker).
 

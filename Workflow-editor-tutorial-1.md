@@ -21,10 +21,10 @@ The tool we will use in the workflow is **FASTQC**, which reads a set of sequenc
 
 Before starting this tutorial, you need to:
 
-* [Install Rabix Composer](getting-started#installing-rabix-composer)
+* [Install Rabix Composer](Installation#installing-rabix-composer)
 * Set up Rabix Composer
-    * [add a local workspace](getting-started#adding-a-local-workspace)
-    * [connect a Platform account and add at least one Platform project to your workspace](getting-started#connecting-a-platform-account).
+    * [add a local workspace](Configuration#adding-a-local-workspace)
+    * [connect a Platform account and add at least one Platform project to your workspace](Configuration#connecting-a-platform-account).
 
 #### Step 1: View the apps available on the Platform
 
