@@ -12,4 +12,3 @@
     * [The tool editor](The-tool-editor)
     * [Tutorial 1: Wrapping samtools sort](Tool-editor-tutorial-1)
     * [Tutorial 2: Using dynamic expressions](Tool-editor-tutorial-2)
-* Tutorials
