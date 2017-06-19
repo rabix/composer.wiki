@@ -4,14 +4,12 @@
 * [Configuration](Configuration)
 * [Rabix Composer basics](Rabix-Composer-basics)
 * The workflow editor
-    * [Using the workflow editor](Using-the-workflow-editor)
-    * [Workflow editor layout](Workflow-editor-layout)
+    * [The workflow editor](The-workflow-editor)
     * [Tutorial 1: A Platform workflow ](Workflow-editor-tutorial-1)
     * [Tutorial 2: A local workflow](Workflow-editor-tutorial-2)
-* [The tool editor](The-tool-editor)
+* The tool editor
     * [Introduction to tool wrapping](Introduction-to-tool-wrapping)
-    * [Using the tool editor](Using-the-tool-editor)
-    * [Tool editor layout](Tool-editor-layout)
+    * [The tool editor](The-tool-editor)
     * [Tutorial 1: Wrapping samtools sort](Tool-editor-tutorial-1)
     * [Tutorial 2: Using dynamic expressions](Tool-editor-tutorial-2)
 * Tutorials
