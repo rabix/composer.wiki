@@ -1,3 +1,7 @@
+### About the tool editor
+
+The tool editor is a visual editor for creating and editing CWL tools. The process of creating a CWL tool from a command line tool is often known as _wrapping_ a tool. If you aren’t familiar with wrapping tools, we suggest you read the [introduction to tool wrapping](Introduction-to-tool-wrapping) before reading about the tool editor.
+
 ### Tool editor layout
 
 ![Tool editor screenshot](Images/Tool-editor-screenshot.png)
@@ -22,11 +26,7 @@ This example shows a local tool in the tool editor.
 
 **[9]** Tool status bar, showing the CWL version and error state. For tools, this area also has a toggle to show and hide the preview pane.
 
-### Using the tool editor
-
-If you aren’t familiar with wrapping tools, we suggest you read the [introduction to tool wrapping](Introduction-to-tool-wrapping) before reading about the tool editor.
-
-#### Editor modes
+### Editor modes
 
 By default, the tool editor opens in **Visual** view, which contains a section for each component that needs to be defined when the tool is being wrapped. There is also a **Code** view, which shows the underlying CWL. Changes made in one view are immediately reflected in the other view so you can use whichever view is most convenient.
 
@@ -34,7 +34,7 @@ The **App Info** view allows you to see and set general information about the to
 
 The **Test** view allows you to set values for tool input parameters, so you can see the command string that would be generated if the tool was executed with those parameters. You can learn more about the test view [here](#The-tool-editor#using-the-tool-editor_command-preview-and-test).
 
-#### Command preview and test
+### Command preview and test
 
 As you complete the sections in the tool editor, you are building up the parameters and options for the command that will be executed when the tool is run.
 
@@ -44,7 +44,7 @@ Initially, the preview pane shows generic placeholder values for input parameter
 
 Any test values you specify are saved with the tool definition.
 
-#### Creating a tool
+### Creating a tool
 
 To create a tool, click ![Plus symbol](Images/Plus.png) at the far right of the editor tabs, select **Create a Command Line Tool** then follow the instructions.
 
@@ -54,11 +54,11 @@ Read about [CWL formats and versions](Introduction-to-Rabix-and-Rabix-Composer#a
 
 **Note**: The Platform does not yet allow you to edit CWL v1.0 tools, although you can view tool descriptions and run tools. Support for editing CWL v1.0 tools will be added shortly. There are also minor differences between CWL sbg:draft-2 and CWL 1.0 when wrapping tools.
 
-#### Editing a tool
+### Editing a tool
 
 Click on a tool in the navigation pane to open it in the workflow editor. Each open tool or workflow is shown in a separate tab. You can open and edit local tools and also Platform tools. The tool editor has the following sections:
 
-##### Docker image
+#### Docker image
 
 This is the location of the Docker image containing the tool.
 
@@ -82,7 +82,7 @@ where:
 * _\<imagename\>_ is the unique name of the image
 * _\<tag\>_ by convention, is the version number of the image.
 
-##### Base command
+#### Base command
 
 The base command is the part of the command before any items you want to specify as inputs to be resolved at runtime. This will include the command itself, and usually the sub-command, if present. It may also include command options and parameters that you want to set to hard-coded values, provided these can be positioned at the start of the command line. Alternatively, hardcoded command options and parameters can be defined as [arguments](#using-the-tool-editor_editing-a-tool_arguments), which can have defined positions in the command line.
 
@@ -90,7 +90,7 @@ You can specify everything in the base command as a single section, or, if you a
 
 **Note**: If you are using CWL v1.0, you cannot include expressions in the base command, so any dynamic expressions need to be specified as an argument, not as part of the base command.
 
-##### Streams
+#### Streams
 
 The stream files are optional. They allow you to specify files to use for standard input or standard output.
 
@@ -98,7 +98,7 @@ The stream files are optional. They allow you to specify files to use for standa
 
 **Stdout redirect**: If you want to save the standard output from the tool, enter the name of the file you want to use here. The filename can include a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
-##### Arguments
+#### Arguments
 Arguments are command options and parameters that you want to set to hard-coded values when the tool executes. You can include dynamic expressions in arguments, for example, you could use an argument to specify the name of an output file, and hard-code it to a fixed expression based on the name of an input file.
 
 If the argument could be positioned immediately after the base command in the command line, you could set it as part of the base command instead. But note that CWL v1.0 does not support dynamic expressions in base commands, so if you need a dynamic expression you will have to use an argument.
@@ -117,7 +117,7 @@ Set the values in the object inspector as follows:
 
 * **Value** (shown if **Use command line binding** is cleared): the value to use for this argument. This can be a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
-##### Input ports
+#### Input ports
 
 Input ports correspond to the variable parameters that can be set each time the tool is executed.
 
@@ -153,7 +153,7 @@ The following properties can be set in the object inspector for an input port. F
 
 * **Description**: more information about the functionality of the input port. This is provided to help the user of the tool when the tool is placed in a workflow, and does not affect operation of the tool. If provided, the **Label** value is shown against the input port in the workflow editor. For CWL V1.0 tools only, if the input port **Type** is **File**, **Files** specifies the valid file types that can be connected to this port (for example, TXT, BAM).
 
-##### Output ports
+#### Output ports
 
 Output ports correspond to the items that are produced when the tool is executed.
 
@@ -183,7 +183,7 @@ es of the files in the tool’s working directory that will be associated with t
 
 * **Description**: more information about the functionality of the output port. This is provided to help the user of the tool when the tool is placed in a workflow, and does not affect operation of the tool. If provided, the **Label** value is shown against the output port in the workflow editor. For CWL V1.0 tools only, if the output port **Type** is **File**, the **Files** field in this section specifies the valid file types that can be connected to this port (for example, **TXT**, **BAM**).
 
-##### Computational Resources
+#### Computational Resources
 
 Computational resources specify the minimum resource requirements for the tool. The execution will fail if the resources specified here cannot be allocated.
 
@@ -192,13 +192,13 @@ Computational resources specify the minimum resource requirements for the tool. 
 * **CPU (min)**: the minimum number of CPUs required to execute the tool. This can include a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
 
-##### Hints
+#### Hints
 Hints specify execution requirements and suggestions, for example, the AWS instance type to use.
 Class: the class of hint you are setting. The available classes are listed [here](http://docs.sevenbridges.com/docs/list-of-execution-hints).
 
 * **Value**: the value of the hint. This can be a [dynamic expression](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
-##### Files
+#### Files
 
 These are any additional files the tool needs to run that aren’t already included in the Docker container. For example, you could specify a configuration file here instead of installing it in the Docker container. Any files specified here will be created in the working directory when the tool executes.
 
@@ -206,7 +206,7 @@ These are any additional files the tool needs to run that aren’t already inclu
 
 * **File content**: the contents of the file.This can include [dynamic expressions](Introduction-to-tool-wrapping#about-dynamic-expressions).
 
-##### App Info tab
+#### App Info tab
 
 The App Info tab contains information about the tool. This information is shown when the tool is placed in a workflow.
 

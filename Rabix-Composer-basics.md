@@ -6,7 +6,7 @@ Once you have [added a local workspace](Getting-started#adding-a-local-workspace
 
 When you double-click an app (a workflow or tool) in the navigation pane, the app opens in the Rabix Composer editor. Each app opens in a separate tab. Workflows open in the [workflow editor](Rabix-Composer-basics#about-the-workflow-editor) and tools open in the [tool editor](Rabix-Composer-basics#about-the-tool-editor). If you select an object in the editor, you may also see the _object inspector_ on the right hand side. The object inspector shows you more information about the selected object and allows you to view and set its properties.
 
-### About the workflow editor
+### The workflow editor
 
 The Rabix Composer workflow editor allows you to create and edit workflows, either locally or directly on the Platform. When you are ready, you can publish your workflow to the Platform from the workflow editor. You can also open Platform workflows directly from the workflow editor.
 
@@ -17,7 +17,7 @@ There are also some tutorials which walk you through the process of creating and
 * [create and execute a workflow on the Platform](Workflow-editor-tutorial-1)
 * [create and execute a local workflow](Workflow-editor-tutorial-2)
 
-### About the tool editor
+### The tool editor
 
 The Rabix Composer tool editor allows you to describe command line tools in CWL so they can be run as apps or used in workflows with other tools and apps. The process of creating a Platform tool from a command line tool is often called _wrapping the tool_.
 
