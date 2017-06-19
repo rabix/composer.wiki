@@ -3,7 +3,9 @@
 * [Installation](Installation)
 * [Configuration](Configuration)
 * [Rabix Composer basics](Rabix-Composer-basics)
-* [The workflow editor](The-workflow-editor)
+* The workflow editor
+   * [Workflow editor layout](Workflow-editor-layout)
+   * [Using the workflow editor](Using-the-workflow-editor)
 * [The tool editor](The-tool-editor)
 * [Introduction to tool wrapping](Introduction-to-tool-wrapping)
 * Tutorials
