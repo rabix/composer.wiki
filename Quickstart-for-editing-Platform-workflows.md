@@ -2,7 +2,7 @@ To use Rabix Composer to edit workflows on the Seven Bridges Platform (or CGC or
  
 1. [Connect your platform account and add the project containing the workflow to your Rabix Composer workspace](Configuration#connecting-a-platform-account)
 
-3. Use the workflow editor to [edit the workflow](The-workflow-editor)
+3. Use the workflow editor to [edit the workflow](The-workflow-editor).
 
 4. Click the **Save** icon ![Save icon](Images/Save.png) at the top right of the workflow editor to save your edits to the platform as a new revision.
 
