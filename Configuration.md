@@ -11,7 +11,7 @@ Now you can create apps in your local workspace and edit them using the Rabix Co
 
 Before connecting a Platform account to Rabix Composer, you will need:
 
-* A user account on either the Seven Bridges Platform, CGC or Cavatica, and at least one project associated with that account. If you don’t already have a Platform account, you can [register for a free account on the CGC] (https://cgc-accounts.sbgenomics.com/auth/register/) (select the option to [register with an email and password](http://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc#section--register-for-the-cgc-if-you-do-not-have-an-era-commons-account-), not the eRA Commons option) then [create a project] (http://docs.cancergenomicscloud.org/docs/create-a-project) in that account.
+* A user account on either the Seven Bridges Platform, CGC or Cavatica, and at least one project associated with that account. If you don’t already have an account on one of these platforms, you can [register for a free account on the CGC] (https://cgc-accounts.sbgenomics.com/auth/register/) (select the option to [register with an email and password](http://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc#section--register-for-the-cgc-if-you-do-not-have-an-era-commons-account-), not the eRA Commons option) then [create a project] (http://docs.cancergenomicscloud.org/docs/create-a-project) in that account.
 
     Note that CGC accounts are intended for academic users. If you like what you see, and want to continue using the functionality on the CGC Platform for ongoing commercial purposes, you can [contact Seven Bridges Genomics] (https://www.sevenbridges.com/contact/) and discuss a paid-for account on the Seven Bridges Platform.
 
@@ -19,8 +19,8 @@ Before connecting a Platform account to Rabix Composer, you will need:
 
 To connect a Platform account:
 
-1. In Rabix Composer, click the **Settings** icon ![Settings icon](Images/Settings.png), then **Add an Account**. Enter the first part of the Platform URL. For the Seven Bridges Platform ths URL is **https://igor.sbgenomics.com**, for the CGC it's **https://cgc.sbgenomics.com**), and for Cavatica, it's **https://cgc-accounts.sbgenomics.com**. You also need your [Platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token).
-1. Click **Apply Changes**. You can now close the **Settings** tab.
+1. In Rabix Composer, click the drop-down arrow at the top right of the application, then select **Settings**.
+1. Click **Add a Connection**, then in the **_Platform_** drop-down list, select the platform you want to connect to. Enter your [Platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token) and click **Apply**. The new connection is shown in the platform list and becomes the active connection. The new connection is also shown in the drop-down list at the top right of the application. You will also see a folder for the platform in the left-hand navigation pane. You can now close the **Settings** tab.
 1. In the Rabix Composer left-hand navigation pane, click **Open a project** (this is also available in the **Welcome** tab if it is shown). In the **Open a project dialog**, select the **Platform** option, then click in the **Add projects to the workspace** field to see a list of Platform projects you are able to access.
 1. Select each project you want to add to your workspace. You will need to add at least one project in order to follow the tutorials here. When you are finished, click **Done**. The projects you have selected are added to Rabix Composer.
 

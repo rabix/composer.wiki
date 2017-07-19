@@ -2,7 +2,7 @@
 
 When you open Rabix Composer for the first time you will see the welcome tab, with some tips to help you set up your workspace and get started. The welcome tab is the introductory tab for the tool and workflow editor. You will also see a navigation pane on the left.
 
-Once you have [added a local workspace](Configuration#adding-a-local-workspace) the **My Projects** tab of the navigation pane shows the tools, workflows and other files in your local workspace. If you have [connected a Platform account](Configuration#connecting-a-platform-account), the **My Projects** tab also shows the tools and workflows in your Platform projects, and the **Public Apps** tab shows the public tools and workflows on the Platform.
+Once you have [added a local workspace](Configuration#adding-a-local-workspace) the **My Projects** tab of the navigation pane shows the tools, workflows and other files in your local workspace. If you have [connected a Platform account](Configuration#connecting-a-platform-account), the **My Projects** tab also shows the tools and workflows in your Platform projects, and the **Public Apps** tab shows the public tools and workflows on the Platform. If you have connected more than one platform account, only one can be active at a time, and you will see the tools and workflows from the active  account.
 
 When you double-click an app (a workflow or tool) in the navigation pane, the app opens in the Rabix Composer editor. Each app opens in a separate tab. Workflows open in the [workflow editor](Rabix-Composer-basics#the-workflow-editor) and tools open in the [tool editor](Rabix-Composer-basics#the-tool-editor). If you select an object in the editor, you may also see the _object inspector_ on the right hand side. The object inspector shows you more information about the selected object and allows you to view and set its properties.
 
@@ -47,11 +47,19 @@ If you are a Platform user, this is a useful approach while you are developing a
 
 The **Settings** tab allows you to set up connections to your Platform accounts.
 
-To open the Settings tab, click ![Settings icon](Images/Settings.png).
+To open the Settings tab, click the drop-down arrow at the top right of the application, then select **Settings**.
 
-#### Adding a Platform account
+#### Adding a Platform connection
 
-To add a Platform account:
+To add a Platform connection:
 
-1. Click **Add an Account**, and specify the Platform URL. For the Seven Bridges Platform the URL is **https://igor.sbgenomics.com**, for the CGC, it's **https://cgc.sbgenomics.com**, and for Cavatica, it's **https://cavatica.sbgenomics.com**. You also need to specify your [Platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token).
-1. Click **Apply Changes**. You will see a folder for the Platform in the navigation pane. You can now open existing projects and add and edit apps in those projects.
+1. In the **Settings** tab, click **Add a Connection**, then in the **Platform** drop-down list, select the platform you want to connect to.
+1. Enter your [Platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token) and click **Apply**. The new connection is shown in the platform list and becomes the active connection. The new connection is also shown in the drop-down list at the top right of the application. You will also see a folder for the platform in the left-hand navigation pane. You can now close the **Settings** tab.
+
+You can now open existing projects and add and edit apps in those projects.
+
+### Changing the active platform connection
+
+To change the active platform connection, click the drop-down arrow at the top right of the application, and select the  platform connection that you would like to become the active connection.
+
+You can also activate and deactivate platform connections from the **Settings** tab.
