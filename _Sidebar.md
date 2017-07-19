@@ -3,6 +3,7 @@
 * [Installation](Installation)
 * [Configuration](Configuration)
 * [Rabix Composer basics](Rabix-Composer-basics)
+* [Quickstart for editing platform workflows](Quickstart-for-editing-Platform-workflows)
 * The workflow editor
     * [The workflow editor](The-workflow-editor)
     * [Tutorial 1: A Platform workflow ](Workflow-editor-tutorial-1)
