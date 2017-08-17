@@ -24,7 +24,7 @@ This example shows a public workflow, **RSEM 1.2.31 Workflow With Star Aligner**
 
 **[7]** Object inspector for tool node **RSEM Prepare Reference** in the workflow.
 
-**[8]** Editor functions (![Plus icon](Images/Plus.png) to zoom in, ![Minus icon](Images/Minus.png) to zoom out, ![Fit image icon](Images/Fit-image.png) to fit the image to the screen, ![Redraw layout icon](Images/Redraw-layout.png) to redraw the layout and ![Cut icon](Images/Cut.png) to delete the selected item from the workflow).
+**[8]** Editor functions (![Plus icon](Images/Plus.png) to zoom in, ![Minus icon](Images/Minus.png) to zoom out, ![Fit image icon](Images/Fit-image.png) to fit the image to the screen, ![Redraw layout icon](Images/Redraw-layout.png) to redraw the layout and ![Cut icon](Images/delete-dustbin.png) to delete the selected item from the workflow).
 
 **[9]** Workflow status bar, showing the CWL version and the error state.
 
