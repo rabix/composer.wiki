@@ -10,7 +10,7 @@ In this tutorial, we will:
 
 * create a local workflow containing two public tools, their inputs, outputs and connections
 * learn about some additional features of the workflow editor
-* use Rabix Executor to run and test our workflow locally  
+* use Rabix Executor to run and test our workflow locally
 * upload our workflow to the Platform, execute it there, then view the output data graphically.
 
 As before, we will use **FASTQC**, which reads a set of sequence files and produces a quality report for each one as a zip file. We will connect the output zip files from **FASTQC** to **SBG Html2b64**, which converts the quality data into **b64html** format, which can be displayed graphically.
@@ -53,7 +53,7 @@ Click **Step**. You will see some information about this step in the workflow (t
 
 #### Step 4: Connect the tools and add workflow inputs and outputs
 
-Remember you can delete tools, connections, inputs and outputs using the **Backspace** key or the scissors icon ![Cut icon](Images/Cut.png) at the bottom right of the workflow editor, and undo the deletion using **Edit > Undo**.
+Remember you can delete tools, connections, inputs and outputs using the **Backspace** key or the dustbin icon ![Delete icon](Images/delete-dustbin.png) at the bottom right of the workflow editor, and undo the deletion using **Edit > Undo**.
 
 Hover over the tool input port of **FASTQC** (labelled **Input file**) and drag it to the left to add a workflow input labelled **input_fastq**.
 
