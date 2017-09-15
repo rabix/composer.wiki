@@ -45,21 +45,21 @@ If you are a Platform user, this is a useful approach while you are developing a
 
 ### Settings
 
-The **Settings** tab allows you to set up connections to your Platform accounts.
+The **Settings** tab allows you to set up and manage connections to your Platform accounts.
+To open the Settings tab, click the account dropdown menu in the top right of Rabix Composer, and select **Settings**.
 
 To open the Settings tab, click the drop-down arrow at the top right of the application, then select **Settings**.
 
-#### Adding a Platform connection
+#### Connect a platform account
 
-To add a Platform connection:
+To add a Platform account from the **Settings** tab:
 
-1. In the **Settings** tab, click **Add a Connection**, then in the **Platform** drop-down list, select the platform you want to connect to.
-1. Enter your [Platform authentication token](http://docs.sevenbridges.com/docs/get-your-authentication-token) and click **Apply**. The new connection is shown in the platform list and becomes the active connection. The new connection is also shown in the drop-down list at the top right of the application. You will also see a folder for the platform in the left-hand navigation pane. You can now close the **Settings** tab.
+1. Click **Add a Connection**.
+2. In  the popup, select the platform name from the dropdown menu and specify your Platform developer token.
+3. Click **Apply**. Notice a new folder for the Platform in the left-hand navigation pane. You can now open existing projects and add and edit apps in those projects.
 
-You can now open existing projects and add and edit apps in those projects.
+#### Change the active platform connection
 
-### Changing the active platform connection
-
-To change the active platform connection, click the drop-down arrow at the top right of the application, and select the  platform connection that you would like to become the active connection.
+To change the active platform connection, click the drop-down arrow at the top right of Rabix Composer, and select the Platform account that you would like to become the active one.
 
 You can also activate and deactivate platform connections from the **Settings** tab.
