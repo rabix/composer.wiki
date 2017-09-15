@@ -8,7 +8,7 @@ When you double-click an app (a workflow or tool) in the navigation pane, the ap
 
 ### The workflow editor
 
-The Rabix Composer workflow editor allows you to create and edit workflows, either locally or directly on the Platform. When you are ready, you can publish your workflow to the Platform from the workflow editor. You can also open Platform workflows directly from the workflow editor.
+The Rabix Composer workflow editor allows you to create and edit workflows, either locally or directly on the Platform. When you are ready, you can push your workflow to the Platform from the workflow editor. You can also open Platform workflows directly from the workflow editor.
 
 You can read more about the workflow editor [here](The-workflow-editor).
 
@@ -21,19 +21,19 @@ There are also some tutorials which walk you through the process of creating and
 
 The Rabix Composer tool editor allows you to describe command line tools in CWL so they can be run as apps or used in workflows with other tools and apps. The process of creating a Platform tool from a command line tool is often called _wrapping the tool_.
 
-Like the workflow editor, the tool editor allows you to create tools locally or directly on the Platform. When you are ready, you can publish your tool to the Platform from the tool editor. You can also execute Platform tools from the tool editor.
+Like the workflow editor, the tool editor allows you to create tools locally or directly on the Platform. When you are ready, you can push your tool to the Platform from the tool editor. You can also execute Platform tools from the tool editor.
 
 You can read more about the tool editor [here](The-tool-editor).
 
 If you are not familiar with the tool wrapping process, or if you would like a refresher, we recommend you read the [introduction to tool wrapping](Introduction-to-tool-wrapping) then follow this simple [tool editor tutorial](Tool-editor-tutorial-1) before using the tool editor to wrap your first tool.
 
-### Saving and publishing apps
+### Saving and pushing apps to the platform
 
 When you are satisfied with your app (tool or workflow) you can click the **Save** icon ![Save icon](Images/Save.png) at the top right of the editor to save it.
 
 You can also:
 
-* Click the **Publish to Platform** icon ![Publish to Platform icon](Images/Publish-to-platform.png) to publish the app to a Platform project (local apps only)
+* Click the **Push to Platform** icon ![Publish to Platform icon](Images/Publish-to-platform.png) to push the app to a Platform project (local apps only)
 * Click the **Open on Platform** icon ![Open on Platform icon](Images/Open-on-platform.png) to view the app on the Platform (Platform apps only). From there, you can run the app, and, for CWL sbg:draft-2 apps only, also edit them.
 * Click **Revision** to view the revision history of the app (Platform apps only).
 
@@ -41,7 +41,7 @@ You can also:
 
 If you created your app locally you can test it locally using [Rabix Executor](https://github.com/rabix/bunny)) or another CWL executor (see [the tutorial on creating and executing a local workflow](Workflow-editor-tutorial-2) for an example of using Rabix Executor to test a workflow).
 
-If you are a Platform user, this is a useful approach while you are developing an app, as execution is usually faster, and you will not incur Platform computation charges. Then, when your app is working as expected you can [publish it](#saving-and-publishing-apps) to the Platform directly from the editor. You can also view and run it on the Platform from the editor, and (for CWL **sbg:draft-2** apps only at this time), edit it on the Platform.
+If you are a Platform user, this is a useful approach while you are developing an app, as execution is usually faster, and you will not incur Platform computation charges. Then, when your app is working as expected you can [push it](#saving-and-publishing-apps) to the Platform directly from the editor. You can also view and run it on the Platform from the editor, and (for CWL **sbg:draft-2** apps only at this time), edit it on the Platform.
 
 ### Settings
 

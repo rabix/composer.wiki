@@ -4,14 +4,14 @@ You can connect multiple platform user accounts from multiple platforms to Rabix
 
 The left-hand navigation pane, under **My Projects**, will always display the **Local Files** from your local workspace, along with those project files you imported from the active Platform account (e.g. **Seven Bridges**).
 
-## Add a local workspace
+### Add a local workspace
 
 1. In the Rabix Composer left-hand navigation pane, click **Open a project**. In the **Open a project dialog**, select the **Local** option, then click **Select a folder**.
 2. Navigate to the folder you want to add as your workspace. Click **Add to workspace** and **Done**. The folder you have selected is added as a local workspace. If you do add a higher level folder by mistake, you can right-click it and select **Remove from Workspace**.  
 
 Now you can create apps in your local workspace and edit them using the Rabix Composer tool and workflow editors. You can also select an app from this area and drag and drop it into a workflow.
 
-## Connect a Platform account
+### Connect a Platform account
 
 To connect a Platform account to Rabix Composer, you need:
 
@@ -31,7 +31,7 @@ Follow the steps below to connect the first Platform account to a particular ins
 7. Select each project you want to add to your workspace. You need to add at least one project to follow the tutorials here.
 8. Click **Done** to add the selected projects to Rabix Composer.
 
-## Add projects from your active platform account
+### Add projects from your active platform account
 
 Adding a platform account does not automatically add all the projects associated with the account. To add one or more projects from the active platform account, follow the instructions below:
 

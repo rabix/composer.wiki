@@ -105,11 +105,11 @@ This should take a two or three minutes to run, When it completes, you will see
 
 twice, once for each of the two output files that were created, followed by some information about the task, and the location of the output files.
 
-#### Step 9: Publish the workflow to the Platform and run it
+#### Step 9: Push the workflow to the Platform and run it
 
-When you are happy that the workflow runs as you expect locally, you can publish it to the Platform and run it with real data. We will use the same paired-end reads to test the tool on the Platform. If you followed [workflow editor tutorial 1](Workflow-editor-tutorial-1), you have already copied them from the public reference files to the project. If not, copy these files to your Platform project now (see [workflow editor tutorial 1, step 8](Workflow-editor-tutorial-1#creating-and-executing-a-workflow-on-the-platform_step-8-get-sample-data-files-needed-to-test-the-workflow)).
+When you are happy that the workflow runs as you expect locally, you can push it to the Platform and run it with real data. We will use the same paired-end reads to test the tool on the Platform. If you followed [workflow editor tutorial 1](Workflow-editor-tutorial-1), you have already copied them from the public reference files to the project. If not, copy these files to your Platform project now (see [workflow editor tutorial 1, step 8](Workflow-editor-tutorial-1#creating-and-executing-a-workflow-on-the-platform_step-8-get-sample-data-files-needed-to-test-the-workflow)).
 
-To publish the workflow to the Platform, in Rabix Composer, in your local files, open the **Tutorial2** app. Click the **Publish to Platform** icon ![Publish to Platform icon](Images/Publish-to-platform.png) to publish it to the Platform. Specify an **App Name** of your choice and the **Destination Project** project that you used in Tutorial 1, then click **Publish**. The tool is copied to the Platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
+To push the workflow to the Platform, in Rabix Composer, in your local files, open the **Tutorial2** app. Click the **Push to Platform** icon ![Publish to Platform icon](Images/Publish-to-platform.png) to Push it to the Platform. Specify an **App Name** of your choice and the **Destination Project** project that you used in Tutorial 1, then click **Publish**. The tool is copied to the Platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
 
 In Rabix Composer, open the Platform copy of the tool, then click ![Open on Platform icon](Images/Open-on-platform.png) to open the app on Platform. From here, click **Run** to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
 

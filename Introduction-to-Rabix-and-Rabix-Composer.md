@@ -71,7 +71,7 @@ The Rabix Composer workflow editor and tool editor allow you to create either CW
 
 * YAML is generally easier to view and edit if you want to work at the code level.
 
-* The Platform always generates JSON format CWL. You can publish a locally-created YAML app to the Platform, but it will be converted to JSON when it is published on the Platform.
+* The Platform always generates JSON format CWL. You can push a locally-created YAML app to the Platform, but it will be converted to JSON when it is published on the Platform.
 
 * The Platform only partially supports CWL 1.0 apps at present. You can run CWL 1.0 tools and workflows, but not edit them yet, although Platform support for CWL 1.0 is coming soon. If you want to edit your apps in Rabix Composer and on the Platform, you should choose CWL sbg:draft-2 format for now.
 

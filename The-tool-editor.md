@@ -18,7 +18,7 @@ This example shows a local tool in the tool editor.
 
 **[4]** Tabs for tool editor views (**App Info**, **Visual**, **Test**, **Code**).
 
-**[5]** Commands available for local apps (**Save**, **Save As** and **Publish to Platform**).
+**[5]** Commands available for local apps (**Save**, **Save As** and **Push to Platform**).
 
 **[6]** Tool editor pane. In this example, it shows a local workflow under development.
 

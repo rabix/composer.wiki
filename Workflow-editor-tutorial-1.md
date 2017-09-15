@@ -15,7 +15,7 @@ In this tutorial, we will:
 
 The tool we will use in the workflow is **FASTQC**, which reads a set of sequence files and produces a quality report for each one as a zip file.
 
-**Note**: In this tutorial, we use Rabix Composer to create a simple workflow directly on the Platform. This is a straightforward example to get you familiar with Rabix Composer. For a more complex workflow, you would often choose to develop and test the workflow locally, before publishing it to the Platform and testing it there. [Workflow editor tutorial 2](Workflow-editor-tutorial-2) shows you how to do that.
+**Note**: In this tutorial, we use Rabix Composer to create a simple workflow directly on the Platform. This is a straightforward example to get you familiar with Rabix Composer. For a more complex workflow, you would often choose to develop and test the workflow locally, before pushing it to the Platform and testing it there. [Workflow editor tutorial 2](Workflow-editor-tutorial-2) shows you how to do that.
 
 #### Prerequisites
 
@@ -64,7 +64,7 @@ In the workflow editor, click **Code** to see the CWL for this workflow. It is p
 
 #### Step 6: Save the workflow
 
-Click the **Save** icon ![Save icon](Images/Save.png) at the top right of the workflow canvas, add a revision note, then click **Publish** to publish the app to the Platform.
+Click the **Save** icon ![Save icon](Images/Save.png) at the top right of the workflow canvas, add a revision note, then click **Publish** to push the app to the Platform.
 
 #### Step 7: View the workflow on the Platform
 

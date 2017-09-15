@@ -252,7 +252,7 @@ followed by some information about the task, and the location of the output file
 
 #### Step 13: Test the tool on the Platform
 
-When you are happy that the tool is working, you can publish it to the Platform and run it with real data. Before doing this, ensure you have added at least one Platform project to your workspace.
+When you are happy that the tool is working, you can push it to the Platform and run it with real data. Before doing this, ensure you have added at least one Platform project to your workspace.
 
 We are going to use a typical BAM file from the 1000 Genomes project to test the tool on the Platform, so first you need to copy it to your project. On the Platform, select **Data > Public Reference files** and enter **NA12878.ga2.exome.maq.raw.bam** in the search box. Note that this is a far bigger file than we used above, and the task will take longer to run (around 75 minutes).
 
@@ -260,7 +260,7 @@ We are going to use a typical BAM file from the 1000 Genomes project to test the
 
 Select the file then click **Copy to**, and specify a destination project of your choice.
 
-In Rabix Composer, open the local **samtools-sort** app. Click the **Publish to Platform** icon ![Publish to Platform icon](Images/Publish-to-platform.png) to publish it to a Platform project. Specify an **App Name** of your choice and the **Destination Project** you copied the test data file to, then click **Publish**. The tool is copied to the Platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
+In Rabix Composer, open the local **samtools-sort** app. Click the **Push to Platform** icon ![Publish to Platform icon](Images/Publish-to-platform.png) to push it to a Platform project. Specify an **App Name** of your choice and the **Destination Project** you copied the test data file to, then click **Push**. The tool is copied to the Platform and shown below the appropriate project folder in the Rabix Composer navigation pane.
 
 In Rabix Composer, select the Platform copy of the tool and open it in the tool editor. Click the **Open on Platform** icon ![Open on Platform icon](Images/Open-on-platform.png) to open the app on Platform. From here, click **Run** to create a task to run the tool. Note that this doesn’t actually run the tool: it just creates a task from which the tool can be run.
 

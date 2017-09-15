@@ -9,6 +9,7 @@ This tutorial uses [SAMtools sort](https://cgc.sbgenomics.com/public/apps#admin/
 This tutorial walks you through editing and testing a Platform app locally and pushing it to the Platform as a new revision of the initial app.
 
 As part of this tutorial, you will:
+
 * Copy a Platform app to your Rabix Composer local workspace.
 * Use Rabix Composer to edit the Platform app.
 * Use Rabix Executor to test the app locally.
